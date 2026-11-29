@@ -13,7 +13,16 @@ export const revalidate = 0;
 
 // This walks every stale streak one row at a time and each step carries a retry
 // budget for a cold Neon compute, so the default allowance is far too tight.
-export const maxDuration = 60;
+// It matches the monitor's maxRuntime (5 minutes): at 60 seconds the platform
+// killed slow nights outright, no closing check-in was ever sent, and Sentry
+// could only report a bare "timeout" with no cause (WARSH-BACKEND-K, Nov 2026).
+export const maxDuration = 300;
+
+// Stop writing well before the platform's hard kill so the run throws on its
+// own and the monitor records an error that says how far it got. Rows left
+// unwritten stay in tomorrow's selection, and resolveMissedStreakDays charges
+// every missed day, so stopping early loses nothing.
+const RUN_BUDGET_MS = 270_000;
 
 const MONITOR_SLUG = "apicronreset-streaks";
 
@@ -40,6 +49,7 @@ export async function GET(request: Request) {
 }
 
 async function runResetStreaks() {
+  const startedAt = Date.now();
   const now = new Date();
   const previousBoundary = getPrevious4amPKTBoundary(now);
 
@@ -65,11 +75,21 @@ async function runResetStreaks() {
     }),
   );
 
+  const selectMs = Date.now() - startedAt;
   let reset = 0;
   let frozen = 0;
   let skipped = 0;
 
-  for (const streak of staleStreaks) {
+  for (const [index, streak] of staleStreaks.entries()) {
+    const elapsedMs = Date.now() - startedAt;
+    if (elapsedMs > RUN_BUDGET_MS) {
+      throw new Error(
+        `reset-streaks ran out of time after ${elapsedMs} ms: wrote ${index} of ${staleStreaks.length} ` +
+          `stale streaks (select took ${selectMs} ms; reset ${reset}, frozen ${frozen}, skipped ${skipped}). ` +
+          "The rest carry over to the next run.",
+      );
+    }
+
     const resolution = resolveMissedStreakDays(streak, now);
     if (!resolution) continue;
 
@@ -103,5 +123,15 @@ async function runResetStreaks() {
     else reset++;
   }
 
-  return NextResponse.json({ data: { processed: staleStreaks.length, reset, frozen, skipped } });
+  const totalMs = Date.now() - startedAt;
+  // One line per night in the Vercel logs, so a slow run shows whether the
+  // time went on waking the database or on the writes.
+  console.log(
+    `[cron/reset-streaks] processed ${staleStreaks.length} (reset ${reset}, frozen ${frozen}, skipped ${skipped}) ` +
+      `in ${totalMs} ms; select ${selectMs} ms`,
+  );
+
+  return NextResponse.json({
+    data: { processed: staleStreaks.length, reset, frozen, skipped, selectMs, totalMs },
+  });
 }
