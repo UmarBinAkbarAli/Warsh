@@ -946,6 +946,7 @@ export const ur = {
   "auth.or": "یا",
   "auth.password": "Warsh پاس ورڈ",
   "auth.googleError": "Google کے ساتھ جاری نہیں رکھا جا سکا۔ دوبارہ کوشش کریں۔",
+  "auth.googleNoAccount": "اس ڈیوائس پر کوئی Google اکاؤنٹ نہیں ملا۔ فون کی سیٹنگز میں اکاؤنٹ شامل کریں، یا ای میل کے ساتھ جاری رکھیں۔",
   "auth.googleLinkTitle": "Google کو اپنے Warsh اکاؤنٹ سے منسلک کریں",
   "auth.googleLinkBody": "{{email}} کے ساتھ پہلے سے Warsh اکاؤنٹ موجود ہے۔ اپنی پیش رفت محفوظ رکھتے ہوئے Google کو منسلک کرنے کے لیے ایک بار Warsh پاس ورڈ درج کریں۔",
   "auth.googleLinkAction": "Google منسلک کریں",

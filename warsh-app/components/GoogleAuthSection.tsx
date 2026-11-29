@@ -136,6 +136,19 @@ export function GoogleAuthSection({ showDivider = false }: Props) {
         setError("");
         return;
       }
+      // No Google account on the device at all — sign-in found none to offer
+      // and the create-account fallback came back empty too. That describes
+      // the device, not a bug (Play's pre-launch emulators have no account and
+      // filed WARSH-MOBILE-6 this way), so tell the learner what to do and keep
+      // it out of the issue stream.
+      if (
+        providerError instanceof Error &&
+        providerError.message === "google_sign_in_incomplete:noSavedCredentialFound"
+      ) {
+        addBreadcrumb("google_sign_in_no_account", { platform: Platform.OS });
+        setError(t("auth.googleNoAccount"));
+        return;
+      }
       captureError(providerError, {
         source: "google_sign_in_provider",
         platform: Platform.OS,

@@ -946,6 +946,7 @@ export const en = {
   "auth.or": "or",
   "auth.password": "Warsh password",
   "auth.googleError": "Unable to continue with Google. Please try again.",
+  "auth.googleNoAccount": "No Google account was found on this device. Add one in your phone's settings, or continue with email.",
   "auth.googleLinkTitle": "Link Google to your Warsh account",
   "auth.googleLinkBody": "{{email}} already has a Warsh account. Enter your Warsh password once to link Google securely without losing progress.",
   "auth.googleLinkAction": "Link Google",
