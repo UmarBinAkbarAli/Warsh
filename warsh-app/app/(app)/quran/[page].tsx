@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { activateKeepAwakeAsync, deactivateKeepAwake } from "expo-keep-awake";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { track } from "@services/analytics";
@@ -232,7 +232,7 @@ export default function QuranReaderScreen() {
           accessibilityRole="button"
           accessibilityLabel={t("common.back")}
         >
-          <Ionicons name="chevron-back" size={24} color={WarshPalette.navy} />
+          <Icon name="chevron-back" size={24} color={WarshPalette.navy} />
           <Text style={styles.title} numberOfLines={1}>
             {chapter.en}
           </Text>
@@ -245,7 +245,7 @@ export default function QuranReaderScreen() {
             accessibilityRole="button"
             accessibilityLabel={t("quran.indexButton")}
           >
-            <Ionicons name="list" size={16} color={WarshPalette.navy} />
+            <Icon name="list-outline" size={16} color={WarshPalette.navy} />
             <Text style={styles.indexButtonText}>{t("quran.indexButton")}</Text>
           </Pressable>
           {hasTajweed(layout) ? (
@@ -256,7 +256,7 @@ export default function QuranReaderScreen() {
               accessibilityState={{ checked: tajweed }}
               accessibilityLabel={t("quran.settings.tajweed")}
             >
-              <Ionicons
+              <Icon
                 name={tajweed ? "color-palette" : "color-palette-outline"}
                 size={22}
                 color={tajweed ? TajweedPalette.nasal : WarshPalette.navy}
@@ -270,7 +270,7 @@ export default function QuranReaderScreen() {
             accessibilityState={{ selected: bookmarked }}
             accessibilityLabel={t(bookmarked ? "quran.removeBookmark" : "quran.addBookmark")}
           >
-            <Ionicons
+            <Icon
               name={bookmarked ? "bookmark" : "bookmark-outline"}
               size={22}
               color={bookmarked ? WarshPalette.gold : WarshPalette.navy}
@@ -282,7 +282,7 @@ export default function QuranReaderScreen() {
             accessibilityRole="button"
             accessibilityLabel={t("quran.settings.title")}
           >
-            <Ionicons name="options-outline" size={22} color={WarshPalette.navy} />
+            <Icon name="options-outline" size={22} color={WarshPalette.navy} />
           </Pressable>
         </View>
       </View>
@@ -326,7 +326,7 @@ export default function QuranReaderScreen() {
           accessibilityRole="button"
           accessibilityLabel={t("quran.nextPage")}
         >
-          <Ionicons
+          <Icon
             name="chevron-back"
             size={16}
             color={currentPage >= lastPageNumber ? WarshPalette.disabledText : WarshPalette.subtleBrown}
@@ -347,7 +347,7 @@ export default function QuranReaderScreen() {
           <Text style={[styles.navText, currentPage <= 1 && styles.navTextDisabled]}>
             {currentPage <= 1 ? t("quran.startOfMushaf") : t("quran.page", { page: currentPage - 1 })}
           </Text>
-          <Ionicons
+          <Icon
             name="chevron-forward"
             size={16}
             color={currentPage <= 1 ? WarshPalette.disabledText : WarshPalette.subtleBrown}

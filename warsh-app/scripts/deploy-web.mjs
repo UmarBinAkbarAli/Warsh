@@ -112,8 +112,6 @@ function prepareDependencyAssetsForVercel() {
     file.replaceAll("\\", "/").includes("/node_modules/"),
   );
   const deployedDependencyFiles = walk(deployableDir);
-  const hasFeather = deployedDependencyFiles.some((file) => /[/\\]Feather\.[a-f0-9]+\.ttf$/i.test(file));
-  const hasIonicons = deployedDependencyFiles.some((file) => /[/\\]Ionicons\.[a-f0-9]+\.ttf$/i.test(file));
 
   if (stalePaths.length > 0) {
     throw new Error(
@@ -121,8 +119,8 @@ function prepareDependencyAssetsForVercel() {
     );
   }
 
-  if (!hasFeather || !hasIonicons) {
-    throw new Error("Refusing to deploy: required Feather or Ionicons font asset is missing.");
+  if (deployedDependencyFiles.length === 0) {
+    throw new Error("Refusing to deploy: no dependency assets were found in the web export.");
   }
 
   console.log(

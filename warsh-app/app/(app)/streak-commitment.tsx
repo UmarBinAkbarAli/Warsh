@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Alert, Pressable, StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -94,7 +94,7 @@ export default function StreakCommitmentScreen() {
 
         <View style={styles.dailyUnitCard}>
           <View style={styles.dailyUnitIcon}>
-            <Ionicons name="book-outline" size={20} color={WarshPalette.navy} />
+            <Icon name="book-outline" size={20} color={WarshPalette.navy} />
           </View>
           <View style={styles.dailyUnitCopy}>
             <Text style={styles.dailyUnitEyebrow}>{t("commitment.eachDay")}</Text>
@@ -147,7 +147,7 @@ export default function StreakCommitmentScreen() {
                     ]}
                   >
                     {isSelected ? (
-                      <Ionicons
+                      <Icon
                         name="checkmark"
                         size={16}
                         color={WarshPalette.navy}
@@ -161,7 +161,7 @@ export default function StreakCommitmentScreen() {
         </View>
 
         <View style={styles.tipCard}>
-          <Ionicons
+          <Icon
             name={
               selected !== null
                 ? "checkmark-circle-outline"

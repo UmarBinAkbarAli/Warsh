@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Platform, Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type ViewStyle } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { Audio } from "expo-av";
 import { ExpoSpeechRecognitionModule, useSpeechRecognitionEvent } from "expo-speech-recognition";
 import { useT } from "@i18n/index";
@@ -304,7 +304,7 @@ export function AnswerItConversation({
             {mode === "speech" && phase === "listening" ? (
               <View style={[styles.turnYou, rtl && styles.turnYouRtl]}>
                 <View style={[styles.bubble, styles.liveBubble, rtl ? styles.cornerRtl : styles.cornerLtr]}>
-                  <Ionicons name="radio-button-on" size={14} color={WarshPalette.recordingDot} />
+                  <Icon name="radio-button-on" size={14} color={WarshPalette.recordingDot} />
                   <ArabicText size="sm" style={styles.liveText}>{partial ? `${partial}…` : t("answerIt.listeningDots")}</ArabicText>
                 </View>
               </View>
@@ -344,7 +344,7 @@ export function AnswerItConversation({
             {mode === "speech" && (phase === "idle" || phase === "unheard") && !check ? (
               <View style={[styles.turnYou, rtl && styles.turnYouRtl]}>
                 <Pressable accessibilityRole="button" onPress={startListening} style={[styles.bubble, styles.slot, rtl ? styles.cornerRtl : styles.cornerLtr, rtl && styles.rowReverse]}>
-                  <Ionicons name="mic" size={16} color={WarshPalette.goldDeep} />
+                  <Icon name="mic-outline" size={16} color={WarshPalette.goldDeep} />
                   <Text style={styles.slotText}>{t("answerIt.answerSlot")}</Text>
                 </Pressable>
               </View>
@@ -376,7 +376,7 @@ export function AnswerItConversation({
               style={[styles.micRing, phase === "listening" && styles.micRingLive]}
             >
               <View style={[styles.micButton, phase === "listening" && styles.micButtonLive]}>
-                <Ionicons name={phase === "listening" ? "stop" : "mic"} size={24} color={WarshPalette.white} />
+                <Icon name={phase === "listening" ? "stop" : "mic-outline"} size={24} color={WarshPalette.white} />
               </View>
             </Pressable>
             <Text style={[styles.micLabel, phase === "listening" && styles.micLabelLive]}>
@@ -392,7 +392,7 @@ export function AnswerItConversation({
           <>
             <Pressable accessibilityRole="button" accessibilityLabel={t(recording ? "a11y.stopRecording" : "a11y.record")} onPress={toggleRecording} style={[styles.micRing, recording && styles.micRingLive]}>
               <View style={[styles.micButton, recording && styles.micButtonLive]}>
-                <Ionicons name={recording ? "stop" : "mic"} size={24} color={WarshPalette.white} />
+                <Icon name={recording ? "stop" : "mic-outline"} size={24} color={WarshPalette.white} />
               </View>
             </Pressable>
             <Text style={[styles.micLabel, recording && styles.micLabelLive]}>
@@ -425,7 +425,7 @@ function FriendBubble({ turn, row, language, rtl, autoPlay }: { turn: AnyRecord;
       <View style={[styles.bubble, styles.friendBubble, rtl ? styles.cornerLtr : styles.cornerRtl]}>
         {turn.cue ? (
           <View style={[styles.cue, rtl && styles.rowReverse]}>
-            <Ionicons name="image-outline" size={14} color={WarshPalette.goldDeep} />
+            <Icon name="image-outline" size={14} color={WarshPalette.goldDeep} />
             <Text style={[styles.cueText, rtl && styles.textRight]}>{directed(text(turn.cue, language), language)}</Text>
           </View>
         ) : null}
@@ -443,7 +443,7 @@ function AnswerBubble({ check, rtl, good, verdict, tip, language }: { check: Ans
   return (
     <View style={[styles.turnYou, rtl && styles.turnYouRtl]}>
       <View style={[styles.badge, good ? styles.badgeGood : styles.badgeBad]}>
-        <Ionicons name={good ? "checkmark" : "close"} size={13} color={WarshPalette.white} />
+        <Icon name={good ? "checkmark" : "close"} size={13} color={WarshPalette.white} />
       </View>
       <View style={[styles.bubble, good ? styles.answerGood : styles.answerBad, rtl ? styles.cornerRtl : styles.cornerLtr]}>
         {/* Spoken order reads right to left: first word on the right. */}
@@ -465,7 +465,7 @@ function AnswerBubble({ check, rtl, good, verdict, tip, language }: { check: Ans
           {!good
             ? check.missing.map((word) => (
                 <View key={word} style={styles.missingChip}>
-                  <Ionicons name="add" size={12} color={WarshPalette.wrongText} />
+                  <Icon name="add" size={12} color={WarshPalette.wrongText} />
                   <ArabicText size="sm" style={styles.missingText}>{word}</ArabicText>
                 </View>
               ))
@@ -524,15 +524,15 @@ function RecordingPlay({ uri }: { uri: string }) {
 
   return (
     <Pressable accessibilityRole="button" accessibilityLabel={t("answerIt.yourRecording")} onPress={play} hitSlop={8}>
-      <Ionicons name={playing ? "volume-high" : "play"} size={18} color={WarshPalette.white} />
+      <Icon name={playing ? "volume-high-outline" : "play"} size={18} color={WarshPalette.white} />
     </Pressable>
   );
 }
 
-function Note({ text: value, icon, rtl, good }: { text: string; icon: React.ComponentProps<typeof Ionicons>["name"]; rtl: boolean; good?: boolean }) {
+function Note({ text: value, icon, rtl, good }: { text: string; icon: IconName; rtl: boolean; good?: boolean }) {
   return (
     <View style={[styles.note, good && styles.noteGood, rtl && styles.rowReverse]}>
-      <Ionicons name={icon} size={14} color={good ? WarshPalette.sageDeep : WarshPalette.goldDeep} />
+      <Icon name={icon} size={14} color={good ? WarshPalette.sageDeep : WarshPalette.goldDeep} />
       <Text style={[styles.noteText, rtl && styles.textRight, good && styles.noteTextGood]}>{value}</Text>
     </View>
   );

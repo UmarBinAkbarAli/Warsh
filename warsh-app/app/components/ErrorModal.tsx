@@ -1,5 +1,5 @@
 import { Modal, View, Text, StyleSheet, Pressable } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { BrandButton } from "@components/BrandButton";
 import {
   FontSizes,
@@ -35,7 +35,7 @@ export function ErrorModal({ visible, message, onRetry, onDismiss }: ErrorModalP
         <View style={styles.card}>
           {/* Icon */}
           <View style={styles.iconWrap}>
-            <Ionicons name="cloud-offline-outline" size={28} color={WarshPalette.gold} />
+            <Icon name="cloud-offline-outline" size={28} color={WarshPalette.gold} />
           </View>
 
           {/* Title */}

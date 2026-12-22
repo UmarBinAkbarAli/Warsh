@@ -3,7 +3,7 @@ import { ActivityIndicator, Platform, Pressable, ScrollView, StyleSheet, Text, u
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { BrandButton } from "@components/BrandButton";
 import { PlayButton } from "@components/PlayButton";
@@ -168,7 +168,7 @@ export default function Core500SetScreen() {
             !!mark && !isRight && !isPicked && styles.optionTextMuted,
           ]}>{direction(option.text, testLanguage)}</Text>
           {isRight && (mark.correct
-            ? <Ionicons name="checkmark" size={20} color={WarshPalette.sageDeep} />
+            ? <Icon name="checkmark" size={20} color={WarshPalette.sageDeep} />
             : <Text style={[styles.optionTag, styles.optionTextRight]}>{t("core500.answerTag")}</Text>)}
           {isPicked && <Text style={[styles.optionTag, styles.optionTextPicked]}>{t("core500.yourPickTag")}</Text>}
         </Pressable>;
@@ -187,7 +187,7 @@ export default function Core500SetScreen() {
       <View style={styles.spacer} />
       {mark && (mark.correct
         ? <View accessibilityRole="alert" style={[styles.result, styles.resultRight]}>
-            <View style={styles.resultTick}><Ionicons name="checkmark" size={18} color={WarshPalette.white} /></View>
+            <View style={styles.resultTick}><Icon name="checkmark" size={18} color={WarshPalette.white} /></View>
             <Text style={[styles.resultTitle, styles.optionTextRight]}>{direction(t("core500.answerCorrect"))}</Text>
           </View>
         : <View accessibilityRole="alert" style={[styles.result, styles.resultWrong]}>
@@ -233,7 +233,7 @@ export default function Core500SetScreen() {
       {index > 0 && <BrandButton variant="secondary" title={t("core500.previousWord")} disabled={busy} onPress={() => { setIndex(index - 1); void AsyncStorage.setItem(storageKey, String(index - 1)); }} />}
     </>;
     if (stage === "intro") return <View style={styles.card}>
-      <Ionicons name="checkmark-circle-outline" size={48} color={WarshPalette.goldText} />
+      <Icon name="checkmark-circle-outline" size={48} color={WarshPalette.goldText} />
       <Text style={styles.title}>{direction(t("core500.testTitle"))}</Text>
       <Text style={styles.body}>{direction(t("core500.testIntro"))}</Text>
       {!ready && <Text style={styles.note}>{direction(t("core500.testNotReady"))}</Text>}
@@ -272,7 +272,7 @@ export default function Core500SetScreen() {
         <View style={styles.hero}>
           <View style={[styles.heroCorner, styles.heroCornerTop]} />
           <View style={[styles.heroCorner, styles.heroCornerBottom]} />
-          <View style={styles.heroTick}><Ionicons name="checkmark" size={30} color={WarshPalette.parchment} /></View>
+          <View style={styles.heroTick}><Icon name="checkmark" size={30} color={WarshPalette.parchment} /></View>
           <Text style={styles.heroTitle}>{direction(t("core500.setComplete", { set: setNumber }))}</Text>
           <Text style={styles.heroSub}>
             {direction(firstTimeRight !== null
@@ -285,7 +285,7 @@ export default function Core500SetScreen() {
           <View style={styles.coverageTrack}><View style={[styles.coverageFill, { width: `${Math.min(100, coverage)}%` as any }]} /></View>
         </View>
         {streak > 0 && <View style={styles.streakPill}>
-          <Ionicons name="flame-outline" size={18} color={WarshPalette.sageDeep} />
+          <Icon name="flame-outline" size={18} color={WarshPalette.sageDeep} />
           <Text style={styles.streakText}>{direction(streak === 1 ? t("core500.streakKeptOne") : t("core500.streakKept", { days: streak }))}</Text>
         </View>}
         <View style={styles.spacer} />
@@ -307,7 +307,7 @@ export default function Core500SetScreen() {
         onPress={() => router.back()}
         style={styles.headerButton}
       >
-        <Ionicons name={inTest || test?.phase === "REVIEW" ? "close" : "chevron-back"} size={24} color={WarshPalette.ink} />
+        <Icon name={inTest || test?.phase === "REVIEW" ? "close" : "chevron-back"} size={24} color={WarshPalette.ink} />
       </Pressable>
       <Text style={styles.headerText}>{direction(headerTitle)}</Text>
       {headerMeta ? <Text style={styles.headerMeta}>{direction(headerMeta)}</Text> : null}

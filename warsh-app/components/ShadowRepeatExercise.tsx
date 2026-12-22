@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Modal, Pressable, StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Audio } from "expo-av";
 import * as FileSystem from "expo-file-system/legacy";
 import { ArabicText } from "./ArabicText";
@@ -322,7 +322,7 @@ export function ShadowRepeatExercise({ arabic, transliteration, translation, ori
       <Modal statusBarTranslucent navigationBarTranslucent transparent animationType="fade" visible={showPermissionModal} onRequestClose={() => setShowPermissionModal(false)}>
         <View style={styles.modalOverlay}>
           <View style={styles.modalCard}>
-            <Ionicons name="mic-outline" size={40} color={WarshPalette.gold} style={styles.modalIcon} />
+            <Icon name="mic-outline" size={40} color={WarshPalette.gold} style={styles.modalIcon} />
             <Text style={styles.modalTitle}>{t("shadow.permissionTitle")}</Text>
             <Text style={styles.modalBody}>
               {t("shadow.permissionBody")}
@@ -367,7 +367,7 @@ export function ShadowRepeatExercise({ arabic, transliteration, translation, ori
             {originalPlaying ? (
               <ActivityIndicator size="small" color={WarshPalette.cream} />
             ) : (
-              <Ionicons name="volume-medium-outline" size={26} color={WarshPalette.cream} />
+              <Icon name="volume-medium-outline" size={26} color={WarshPalette.cream} />
             )}
             <Text style={styles.playBtnLabel}>{hasListened ? t("shadow.listenAgain") : t("shadow.listenFirst")}</Text>
           </Pressable>
@@ -377,7 +377,7 @@ export function ShadowRepeatExercise({ arabic, transliteration, translation, ori
             style={[styles.speakBtn, micEnabled ? styles.speakBtnEnabled : styles.speakBtnDisabled]}
             disabled={!micEnabled}
           >
-            <Ionicons name="mic-outline" size={26} color={micEnabled ? WarshPalette.cream : WarshPalette.disabledIcon} />
+            <Icon name="mic-outline" size={26} color={micEnabled ? WarshPalette.cream : WarshPalette.disabledIcon} />
             <Text style={[styles.speakBtnLabel, !micEnabled ? styles.speakBtnLabelDisabled : null]}>
               {permissionDenied ? t("shadow.enableInSettings") : t("shadow.speak")}
             </Text>
@@ -429,13 +429,13 @@ export function ShadowRepeatExercise({ arabic, transliteration, translation, ori
           <Pressable onPress={() => void playOriginal()} style={[styles.audioRow, originalPlaying ? styles.audioRowActive : null]}>
             <Text style={styles.audioLabel}>{t("shadow.original")}</Text>
             <WaveformBars color={originalPlaying ? WarshPalette.gold : WarshPalette.waveformGoldIdle} height={24} />
-            <Ionicons name={originalPlaying ? "stop-circle-outline" : "play-circle-outline"} size={28} color={WarshPalette.gold} />
+            <Icon name={originalPlaying ? "stop-circle-outline" : "play-circle-outline"} size={28} color={WarshPalette.gold} />
           </Pressable>
 
           <Pressable onPress={() => void playUserRecording()} style={[styles.audioRow, userPlaying ? styles.audioRowActive : null]}>
             <Text style={styles.audioLabel}>{t("shadow.you")}</Text>
             <WaveformBars color={userPlaying ? WarshPalette.sage : WarshPalette.waveformSageIdle} height={24} />
-            <Ionicons name={userPlaying ? "stop-circle-outline" : "play-circle-outline"} size={28} color={WarshPalette.sage} />
+            <Icon name={userPlaying ? "stop-circle-outline" : "play-circle-outline"} size={28} color={WarshPalette.sage} />
           </Pressable>
 
           <Pressable onPress={() => void playCompare()} style={styles.compareBtn}>

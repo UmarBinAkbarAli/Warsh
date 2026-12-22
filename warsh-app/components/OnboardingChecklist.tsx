@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { useT } from "@i18n/index";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
@@ -26,7 +26,7 @@ type OnboardingChecklistProps = {
   onStepPress: (key: OnboardingStepKey) => void;
 };
 
-const STEP_ICON: Record<OnboardingStepKey, keyof typeof Ionicons.glyphMap> = {
+const STEP_ICON: Record<OnboardingStepKey, IconName> = {
   account: "person-outline",
   language: "language-outline",
   commitment: "flag-outline",
@@ -82,7 +82,7 @@ export function OnboardingChecklist({
               accessibilityRole={tappable ? "button" : undefined}
             >
               <View style={[styles.iconCircle, step.done && styles.iconCircleDone]}>
-                <Ionicons
+                <Icon
                   name={step.done ? "checkmark" : STEP_ICON[step.key]}
                   size={16}
                   color={step.done ? WarshPalette.sageDeep : WarshPalette.goldDeep}
@@ -95,7 +95,7 @@ export function OnboardingChecklist({
                 {step.meta ? <Text style={styles.rowMeta}>{step.meta}</Text> : null}
               </View>
               {tappable ? (
-                <Ionicons
+                <Icon
                   name="chevron-forward"
                   size={16}
                   color={WarshPalette.subtleBrown}

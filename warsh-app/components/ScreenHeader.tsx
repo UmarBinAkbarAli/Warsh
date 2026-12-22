@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { useRouter } from "expo-router";
 
 import { useT } from "@i18n/index";
@@ -44,7 +44,7 @@ export function ScreenHeader({ title, onBack, showBack = true, right, style }: P
           hitSlop={4}
           style={({ pressed }) => [styles.back, pressed && styles.backPressed]}
         >
-          <Ionicons name="chevron-back" size={24} color={WarshPalette.ink} />
+          <Icon name="chevron-back" size={24} color={WarshPalette.ink} />
         </Pressable>
       ) : null}
       <Text style={styles.title} numberOfLines={1} accessibilityRole="header">

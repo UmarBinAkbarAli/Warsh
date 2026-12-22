@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { useT } from "@i18n/index";
 import { pickLocalized, useLanguage, useTranslationLanguage } from "@services/language";
 import { Pressable, StyleSheet, Text, View } from "react-native";
@@ -138,7 +138,7 @@ export function NewLessonsPrompt({ visible, notices, onOpen, onDismiss }: NewLes
           ) : null}
 
           <View style={[styles.reassurance, rtlRow]}>
-            <Ionicons name="lock-open-outline" size={19} color={WarshPalette.sageDeep} />
+            <Icon name="lock-open-outline" size={19} color={WarshPalette.sageDeep} />
             <Text style={[styles.reassuranceText, rtlText]}>{t("lessonNotice.reassurance")}</Text>
           </View>
 

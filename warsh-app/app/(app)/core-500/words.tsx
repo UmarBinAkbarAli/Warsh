@@ -12,7 +12,7 @@ import {
 import { TextInput } from "react-native-paper";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { getApiErrorMessage, getCore500Words } from "@services/api";
 import { useTranslationLanguage } from "@services/language";
@@ -105,7 +105,7 @@ export default function Core500WordsScreen() {
           value={search}
           onChangeText={setSearch}
           placeholder={t("core500.searchWords", { count: knownCount })}
-          left={<TextInput.Icon icon="magnify" />}
+          left={<TextInput.Icon icon={({ size, color }) => <Icon name="search-outline" size={size} color={color} />} />}
           outlineColor={WarshPalette.sageSoft}
           activeOutlineColor={WarshPalette.gold}
           style={styles.search}

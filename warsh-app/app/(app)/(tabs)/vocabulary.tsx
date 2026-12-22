@@ -12,7 +12,7 @@ import { TextInput } from "react-native-paper";
 import { useRouter } from "expo-router";
 import { useFocusEffect } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Image } from "expo-image";
 import { ArabicText } from "@components/ArabicText";
 import { PlayButton } from "@components/PlayButton";
@@ -300,7 +300,7 @@ export default function VocabularyScreen() {
         activeOpacity={0.8}
       >
         <View style={styles.reviewCardLeft}>
-          <Ionicons name="repeat-outline" size={22} color={WarshPalette.sage} />
+          <Icon name="repeat-outline" size={22} color={WarshPalette.sage} />
           <View style={{ marginLeft: Spacing.sm }}>
             <Text style={styles.reviewCardTitle}>{t("vocabulary.review")}</Text>
             <Text style={styles.reviewCardCount}>{t("vocabulary.reviewReady", { count: srsDueCount, suffix: srsDueCount !== 1 ? "s" : "" })}</Text>
@@ -328,7 +328,7 @@ export default function VocabularyScreen() {
       activeOpacity={0.8}
     >
       <View style={styles.myWordsLeft}>
-        <Ionicons name="bookmark-outline" size={22} color={WarshPalette.gold} />
+        <Icon name="bookmark-outline" size={22} color={WarshPalette.gold} />
         <View style={{ marginLeft: Spacing.sm, flexShrink: 1 }}>
           <Text style={styles.myWordsTitle}>{t("vocabulary.myWords")}</Text>
           <Text style={styles.myWordsSub}>{t("vocabulary.myWordsSub")}</Text>
@@ -374,7 +374,7 @@ export default function VocabularyScreen() {
               mode="outlined"
               dense
               editable={false}
-              left={<TextInput.Icon icon="magnify" />}
+              left={<TextInput.Icon icon={({ size, color }) => <Icon name="search-outline" size={size} color={color} />} />}
               style={[styles.searchInput, { backgroundColor: Colors.bg.surface }]}
             />
           </View>

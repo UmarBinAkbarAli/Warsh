@@ -15,7 +15,7 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 
 import { GoogleAuthSection } from "@components/GoogleAuthSection";
 import { useIsDesktopWeb, WebAuthLayout } from "@components/WebAuthLayout";
@@ -144,7 +144,7 @@ export default function OnboardingScreen() {
             accessibilityRole="button"
             style={({ pressed }) => [styles.emailBtn, pressed ? styles.emailBtnPressed : null]}
           >
-            <Ionicons name="mail-outline" size={24} color={WarshPalette.ink} />
+            <Icon name="mail-outline" size={24} color={WarshPalette.ink} />
             <Text style={styles.emailLabel}>{t("auth.continueEmail")}</Text>
           </Pressable>
         </View>

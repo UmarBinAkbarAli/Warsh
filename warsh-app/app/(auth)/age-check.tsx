@@ -9,7 +9,7 @@ import {
 } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 
 import { useAuth } from "@hooks/useAuth";
 import { useAuthStore } from "@stores/authStore";
@@ -327,7 +327,7 @@ export default function AgeCheckScreen() {
             hitSlop={12}
             style={[styles.backSlot, isUrdu ? styles.backSlotRtl : null]}
           >
-            <Ionicons name={isUrdu ? "chevron-forward" : "chevron-back"} size={24} color={WarshPalette.ink} />
+            <Icon name={isUrdu ? "chevron-forward" : "chevron-back"} size={24} color={WarshPalette.ink} />
           </Pressable>
         )}
 
@@ -371,7 +371,7 @@ export default function AgeCheckScreen() {
                   {field.value || t("ageCheck.placeholder")}
                 </Text>
               </View>
-              <Ionicons name="chevron-down" size={18} color={WarshPalette.subtleBrown} />
+              <Icon name="chevron-down" size={18} color={WarshPalette.subtleBrown} />
             </Pressable>
           ))}
         </View>
@@ -429,7 +429,7 @@ export default function AgeCheckScreen() {
                   ]}
                 >
                   <Text style={[styles.optionLabel, isUrdu ? styles.rtlText : null]}>{String(item)}</Text>
-                  {selected ? <Ionicons name="checkmark" size={20} color={WarshPalette.gold} /> : null}
+                  {selected ? <Icon name="checkmark" size={20} color={WarshPalette.gold} /> : null}
                 </Pressable>
               );
             }}

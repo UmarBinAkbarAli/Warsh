@@ -12,7 +12,7 @@ import {
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useFocusEffect } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { PlayButton } from "@components/PlayButton";
 import { Colors, FontSizes, Fonts, LineHeights, Radii, Spacing, WarshPalette, WarshAlpha } from "../../constants/theme";
@@ -352,7 +352,7 @@ export default function TadabburScreen() {
                   <Text style={styles.surahRowEn}>{s.nameEn}</Text>
                 </View>
                 <View style={styles.surahRowRight}>
-                  <Ionicons name="checkmark-circle" size={20} color={WarshPalette.gold} />
+                  <Icon name="checkmark-circle-outline" size={20} color={WarshPalette.gold} />
                   {s.completedAt ? (
                     <Text style={styles.surahRowDate}>
                       {new Date(s.completedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}
@@ -374,7 +374,7 @@ export default function TadabburScreen() {
                   <ArabicText size="sm" style={StyleSheet.flatten([styles.surahRowAr, { color: WarshPalette.subtleBrown }])}>{s.nameAr}</ArabicText>
                   <Text style={styles.surahRowEn}>{s.nameEn} · {s.meaningEn}</Text>
                 </View>
-                <Ionicons name="lock-closed-outline" size={16} color={WarshPalette.subtleBrown} />
+                <Icon name="lock-closed-outline" size={16} color={WarshPalette.subtleBrown} />
               </View>
             ))}
           </View>

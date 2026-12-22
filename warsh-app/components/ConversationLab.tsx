@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type ViewStyle } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { Audio } from "expo-av";
 import { useT } from "@i18n/index";
 import { getCachedCatalogAudioUri, getCachedRemoteAudioUri } from "@services/audioCache";
@@ -59,7 +59,7 @@ function StepHeader({ step, onClose }: { step: number; onClose: () => void }) {
   return (
     <View style={[styles.header, rtl && styles.rowReverse]}>
       <Pressable accessibilityRole="button" accessibilityLabel={t("player.leaveLesson")} onPress={onClose} hitSlop={10}>
-        <Ionicons name="close" size={22} color={WarshPalette.navy} />
+        <Icon name="close" size={22} color={WarshPalette.navy} />
       </Pressable>
       <View style={styles.headerTrack}>
         <View style={[styles.headerFill, { width: `${(step / LAB_STEP_COUNT) * 100}%` }, rtl && styles.headerFillRtl]} />
@@ -69,11 +69,11 @@ function StepHeader({ step, onClose }: { step: number; onClose: () => void }) {
   );
 }
 
-function Pill({ label, icon }: { label: string; icon?: React.ComponentProps<typeof Ionicons>["name"] }) {
+function Pill({ label, icon }: { label: string; icon?: IconName }) {
   const rtl = useRtl();
   return (
     <View style={[styles.pill, rtl && styles.selfEnd, rtl && styles.rowReverse]}>
-      {icon ? <Ionicons name={icon} size={13} color={WarshPalette.goldDeep} /> : null}
+      {icon ? <Icon name={icon} size={13} color={WarshPalette.goldDeep} /> : null}
       <Text style={styles.pillText}>{label}</Text>
     </View>
   );
@@ -124,7 +124,7 @@ export function LabIntroScreen({
 
         <View style={[styles.missionCard, rtl && styles.rowReverse]}>
           <View style={styles.missionIcon}>
-            <Ionicons name="flag-outline" size={18} color={WarshPalette.navy} />
+            <Icon name="flag-outline" size={18} color={WarshPalette.navy} />
           </View>
           <View style={styles.flex}>
             <Text style={[styles.missionLabel, align]}>{t("lab.missionLabel")}</Text>
@@ -156,11 +156,11 @@ export function LabIntroScreen({
   );
 }
 
-function Meta({ icon, label }: { icon: React.ComponentProps<typeof Ionicons>["name"]; label: string }) {
+function Meta({ icon, label }: { icon: IconName; label: string }) {
   const rtl = useRtl();
   return (
     <View style={[styles.metaItem, rtl && styles.rowReverse]}>
-      <Ionicons name={icon} size={13} color={WarshPalette.sageDeep} />
+      <Icon name={icon} size={13} color={WarshPalette.sageDeep} />
       <Text style={styles.metaText}>{label}</Text>
     </View>
   );
@@ -310,7 +310,7 @@ function ListenFirst({
           onPress={togglePlay}
           style={styles.playbackButton}
         >
-          <Ionicons name={playing ? "pause" : "play"} size={18} color={WarshPalette.navy} />
+          <Icon name={playing ? "pause" : "play"} size={18} color={WarshPalette.navy} />
         </Pressable>
         <View style={styles.flex}>
           <View style={styles.track}>
@@ -327,7 +327,7 @@ function ListenFirst({
           onPress={() => setShowTranslation((value) => !value)}
           hitSlop={8}
         >
-          <Ionicons name="language-outline" size={20} color={showTranslation ? WarshPalette.sageDeep : WarshPalette.disabledIcon} />
+          <Icon name="language-outline" size={20} color={showTranslation ? WarshPalette.sageDeep : WarshPalette.disabledIcon} />
         </Pressable>
       </View>
       {!heardAll ? <Text style={styles.gateNote}>{t("lab.listenGate")}</Text> : null}
@@ -380,7 +380,7 @@ function PhraseDiscovery({
         <View style={styles.phraseCard}>
           {row.heard_only ? (
             <View style={[styles.heardTag, rtl && styles.rowReverse]}>
-              <Ionicons name="ear-outline" size={12} color={WarshPalette.sageDeep} />
+              <Icon name="ear-outline" size={12} color={WarshPalette.sageDeep} />
               <Text style={styles.heardTagText}>{t("lab.heardOnly")}</Text>
             </View>
           ) : null}
@@ -571,7 +571,7 @@ function Mission({
             const done = doneGoals.has(index) || finished;
             return (
               <View key={index} style={[styles.goalRow, rtl && styles.rowReverse]}>
-                <Ionicons name={done ? "checkmark-circle" : "ellipse-outline"} size={16} color={done ? WarshPalette.gold : WarshAlpha.goldBorder} />
+                <Icon name={done ? "checkmark-circle-outline" : "ellipse-outline"} size={16} color={done ? WarshPalette.gold : WarshAlpha.goldBorder} />
                 <Text style={[styles.goalText, done && styles.goalTextDone]}>{text(goal, language)}</Text>
               </View>
             );
@@ -592,7 +592,7 @@ function Mission({
                 </View>
                 {answered[index] ? (
                   <View style={[styles.turn, styles.turnYou]}>
-                    <Ionicons name="checkmark" size={14} color={WarshPalette.sageDeep} />
+                    <Icon name="checkmark" size={14} color={WarshPalette.sageDeep} />
                     <View style={[styles.bubble, styles.bubbleYou]}>
                       <ArabicText size="sm" style={StyleSheet.flatten([styles.bubbleArabic, styles.bubbleArabicYou])}>{answered[index]}</ArabicText>
                     </View>
@@ -607,7 +607,7 @@ function Mission({
           <>
             {turn.cue ? (
               <View style={[styles.cueCard, rtl && styles.rowReverse]}>
-                <Ionicons name="image-outline" size={18} color={WarshPalette.goldDeep} />
+                <Icon name="image-outline" size={18} color={WarshPalette.goldDeep} />
                 <Text style={[styles.cueText, rtl && styles.textRight]}>{directed(`${text(turn.cue, language)} ${t("lab.answerInArabic")}`, language)}</Text>
               </View>
             ) : null}
@@ -670,7 +670,7 @@ function Mission({
 
             {result ? (
               <View style={[styles.feedback, result === "right" ? styles.feedbackRight : styles.feedbackWrong, rtl && styles.rowReverse]}>
-                <Ionicons name={result === "right" ? "checkmark-circle" : "refresh"} size={18} color={result === "right" ? WarshPalette.sageDeep : WarshPalette.wrongText} />
+                <Icon name={result === "right" ? "checkmark-circle-outline" : "refresh-outline"} size={18} color={result === "right" ? WarshPalette.sageDeep : WarshPalette.wrongText} />
                 <Text style={[styles.feedbackText, result === "wrong" && styles.feedbackTextWrong]}>
                   {result === "right" ? t("lab.missionRight") : t("lab.missionTryAgain")}
                 </Text>
@@ -703,7 +703,7 @@ export function LabCanDoCard({ content, language }: { content: AnyRecord; langua
       <Text style={[styles.sectionLabel, rtl && styles.textRight]}>{t("lab.canDoLabel")}</Text>
       {items.map((item, index) => (
         <View key={index} style={[styles.canDoRow, rtl && styles.rowReverse]}>
-          <Ionicons name={item.kind === "UNDERSTAND" ? "ear-outline" : "checkmark-circle-outline"} size={16} color={WarshPalette.sageDeep} />
+          <Icon name={item.kind === "UNDERSTAND" ? "ear-outline" : "checkmark-circle-outline"} size={16} color={WarshPalette.sageDeep} />
           <Text style={[styles.canDoLabel, rtl && styles.textRight]}>{text(item.label, language)}</Text>
           <ArabicText size="sm" style={styles.canDoArabic}>{item.ar}</ArabicText>
         </View>

@@ -1,4 +1,4 @@
-import { Feather } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { type BottomTabBarProps } from "@react-navigation/bottom-tabs";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
@@ -27,12 +27,12 @@ import { track } from "@services/analytics";
 import { useQuranStore } from "../../stores/quranStore";
 import { webShellMode } from "../WebPage";
 
-const TAB_ICONS: Record<string, keyof typeof Feather.glyphMap> = {
-  index: "book-open",
-  vocabulary: "layers",
-  quran: "book",
-  chat: "message-circle",
-  profile: "user",
+const TAB_ICONS: Record<string, IconName> = {
+  index: "book-outline",
+  vocabulary: "layers-outline",
+  quran: "book-closed-outline",
+  chat: "chatbubble-outline",
+  profile: "person-outline",
 };
 
 export function FloatingTabBar({
@@ -141,7 +141,7 @@ export function FloatingTabBar({
                 onLongPress={onLongPress}
                 style={styles.activePill}
               >
-                <Feather
+                <Icon
                   name={iconName}
                   size={18}
                   color={WarshPalette.navy}
@@ -165,7 +165,7 @@ export function FloatingTabBar({
               style={styles.inactiveTab}
               hitSlop={8}
             >
-              <Feather
+              <Icon
                 name={iconName}
                 size={20}
                 color={WarshAlpha.onNavyMuted}

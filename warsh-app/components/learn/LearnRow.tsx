@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import type { ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
@@ -11,7 +11,6 @@ import {
   WarshPalette,
 } from "../../constants/theme";
 
-type IconName = React.ComponentProps<typeof Ionicons>["name"];
 
 /**
  * A calm white row on the Learn tab (Pen section 31, Rows C and E): leading
@@ -62,7 +61,7 @@ export function LearnRow({
       {leading ??
         (icon ? (
           <View style={[styles.iconWell, compact && styles.iconWellCompact]}>
-            <Ionicons name={icon} size={20} color={WarshPalette.goldText} />
+            <Icon name={icon} size={20} color={WarshPalette.goldText} />
           </View>
         ) : null)}
       <View style={styles.copy}>
@@ -83,7 +82,7 @@ export function LearnRow({
       {trailing}
       {compact ? (
         <View style={styles.trailingIconWell}>
-          <Ionicons
+          <Icon
             name={
               locked
                 ? "lock-closed-outline"
@@ -94,7 +93,7 @@ export function LearnRow({
           />
         </View>
       ) : (
-        <Ionicons
+        <Icon
           name={locked ? "lock-closed-outline" : trailingIcon ?? "chevron-forward"}
           size={locked ? 16 : trailingIcon ? 14 : 18}
           color={WarshPalette.subtleBrown}

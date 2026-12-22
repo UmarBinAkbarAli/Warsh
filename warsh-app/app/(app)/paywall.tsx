@@ -18,7 +18,7 @@ import { useFocusEffect, useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import * as Crypto from "expo-crypto";
 import { useAuthStore } from "@stores/authStore";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Colors, FontSizes, Fonts, LineHeights, Radii, Spacing, WarshPalette, WarshAlpha } from "../../constants/theme";
 import { WEB_BASE_URL, verifyPurchase, getSubscriptionStatus, redeemPromoCode, getApiErrorMessage } from "@services/api";
 import { ArabicText } from "@components/ArabicText";
@@ -535,7 +535,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
             onPress={() => (router.canGoBack() ? router.back() : router.replace("/(app)/(tabs)"))}
             hitSlop={8}
           >
-            <Ionicons name="close" size={20} color={WarshPalette.ink} />
+            <Icon name="close" size={20} color={WarshPalette.ink} />
           </TouchableOpacity>
         ) : null}
         <ArabicText size="sm" style={styles.headerArabic}>وَرْش</ArabicText>
@@ -550,7 +550,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
         ]}
       >
         <View style={styles.trialChip}>
-          <Ionicons name="timer-outline" size={13} color={WarshPalette.navy} />
+          <Icon name="timer-outline" size={13} color={WarshPalette.navy} />
           <Text style={[styles.trialChipText, isUrdu && styles.urduText]}>{trialChipText}</Text>
         </View>
 
@@ -563,7 +563,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
           {benefitItems.map((item) => (
             <View key={item.label} style={[styles.benefitRow, isUrdu && styles.rowRtl]}>
               <View style={styles.benefitIcon}>
-                <Ionicons name={item.icon} size={15} color={WarshPalette.sageDeep} />
+                <Icon name={item.icon} size={15} color={WarshPalette.sageDeep} />
               </View>
               <Text style={[styles.benefitText, isUrdu && styles.urduText]}>{item.label}</Text>
             </View>
@@ -573,7 +573,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
 
         {isWeb ? (
           <View style={[styles.webNote, isUrdu && styles.rowRtl]}>
-            <Ionicons name="phone-portrait-outline" size={18} color={WarshPalette.sageDeep} />
+            <Icon name="phone-portrait-outline" size={18} color={WarshPalette.sageDeep} />
             <Text style={[styles.webNoteText, isUrdu && styles.urduText]}>{t("paywall.webInstruction")}</Text>
           </View>
         ) : (
@@ -585,7 +585,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
               onPress={() => { setSelected("annual"); track("subscription_plan_selected", { plan: "annual" }); }}
               activeOpacity={0.82}
             >
-              <Ionicons
+              <Icon
                 name={selected === "annual" ? "radio-button-on" : "radio-button-off"}
                 size={24}
                 color={selected === "annual" ? WarshPalette.gold : WarshPalette.sageSoft}
@@ -612,7 +612,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
               onPress={() => { setSelected("monthly"); track("subscription_plan_selected", { plan: "monthly" }); }}
               activeOpacity={0.82}
             >
-              <Ionicons
+              <Icon
                 name={selected === "monthly" ? "radio-button-on" : "radio-button-off"}
                 size={24}
                 color={selected === "monthly" ? WarshPalette.gold : WarshPalette.sageSoft}
@@ -648,7 +648,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
               style={styles.primaryButton}
             />
             <View style={[styles.reassuranceRow, isUrdu && styles.rowRtl]}>
-              <Ionicons name="shield-checkmark-outline" size={13} color={WarshPalette.subtleBrown} />
+              <Icon name="shield-checkmark-outline" size={13} color={WarshPalette.subtleBrown} />
               <Text style={[styles.reassuranceText, isUrdu && styles.urduText]}>{t("paywall.playReassurance")}</Text>
             </View>
             <TouchableOpacity

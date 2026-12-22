@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { View, Text, ScrollView, Pressable, ActivityIndicator, Platform, TouchableOpacity, Alert, StyleSheet, TextInput } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import * as Crypto from "expo-crypto";
 import api, { isSubscriptionRequiredError, subscriptionRequiredRoute, purchaseNoorPack, updateUserVocabularyWord } from "@services/api";
 import { BottomSheetModal } from "@components/BottomSheetModal";
@@ -444,7 +444,7 @@ export default function ChatScreen() {
                 style={styles.wordAction}
                 hitSlop={6}
               >
-                <Ionicons name={saved ? "bookmark" : "bookmark-outline"} size={16} color={WarshPalette.goldText} />
+                <Icon name={saved ? "bookmark" : "bookmark-outline"} size={16} color={WarshPalette.goldText} />
                 <Text style={styles.wordActionText}>{saved ? t("chat.savedWord") : t("chat.saveWord")}</Text>
               </Pressable>
             </View>
@@ -472,13 +472,13 @@ export default function ChatScreen() {
             style={({ pressed }) => [styles.starter, pressed && styles.starterPressed]}
           >
             <View style={styles.starterIcon}>
-              <Ionicons name={starter.icon} size={20} color={WarshPalette.goldText} />
+              <Icon name={starter.icon} size={20} color={WarshPalette.goldText} />
             </View>
             <View style={styles.starterCopy}>
               <Text style={styles.starterText}>{starter.text}</Text>
               <Text style={styles.starterMeta}>{starter.meta}</Text>
             </View>
-            <Ionicons name="chevron-forward" size={16} color={WarshPalette.metaGrey} />
+            <Icon name="chevron-forward" size={16} color={WarshPalette.metaGrey} />
           </Pressable>
         ))}
       </View>
@@ -499,7 +499,7 @@ export default function ChatScreen() {
           <View style={styles.titleRow}>
             <Text style={styles.title}>{t("tabs.noor")}</Text>
             <View style={styles.meter} accessible accessibilityLabel={meterA11y}>
-              <Ionicons name="chatbubble-outline" size={16} color={WarshPalette.goldText} />
+              <Icon name="chatbubble-outline" size={16} color={WarshPalette.goldText} />
               <Text style={styles.meterText}>{meterLabel}</Text>
             </View>
           </View>
@@ -595,7 +595,7 @@ export default function ChatScreen() {
             {sending ? (
               <ActivityIndicator size="small" color={WarshPalette.gold} />
             ) : (
-              <Ionicons name="arrow-up" size={20} color={WarshPalette.gold} />
+              <Icon name="arrow-up" size={20} color={WarshPalette.gold} />
             )}
           </Pressable>
         </View>
@@ -614,7 +614,7 @@ export default function ChatScreen() {
               <DialogHeading
                 icon={
                   <View style={[styles.modalIcon, styles.modalIconDialog]}>
-                    <Ionicons name="chatbubbles-outline" size={28} color={WarshPalette.goldText} />
+                    <Icon name="chatbubbles-outline" size={28} color={WarshPalette.goldText} />
                   </View>
                 }
                 title={t("chat.packTitle")}
@@ -623,7 +623,7 @@ export default function ChatScreen() {
             ) : <>
             <View style={styles.handleBar} />
             <View style={styles.modalIcon}>
-              <Ionicons name="chatbubbles-outline" size={28} color={WarshPalette.goldText} />
+              <Icon name="chatbubbles-outline" size={28} color={WarshPalette.goldText} />
             </View>
             <Text style={styles.modalTitle}>{t("chat.packTitle")}</Text>
             <Text style={styles.modalBody}>

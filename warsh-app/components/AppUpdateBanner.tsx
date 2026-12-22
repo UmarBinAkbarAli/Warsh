@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { useCallback, useEffect, useState } from "react";
 import {
   AppState,
@@ -88,7 +88,7 @@ export function AppUpdateBanner() {
     >
       <View style={styles.headingRow}>
         <View style={styles.icon}>
-          <Ionicons
+          <Icon
             name="download-outline"
             size={22}
             color={WarshPalette.parchment}
@@ -105,7 +105,7 @@ export function AppUpdateBanner() {
           onPress={dismiss}
           style={styles.close}
         >
-          <Ionicons name="close" size={22} color={WarshPalette.subtleBrown} />
+          <Icon name="close" size={22} color={WarshPalette.subtleBrown} />
         </Pressable>
       </View>
       <View style={styles.actions}>

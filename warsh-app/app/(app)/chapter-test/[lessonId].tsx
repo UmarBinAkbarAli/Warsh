@@ -11,7 +11,7 @@ import {
 } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import api from "@services/api";
 import { track } from "@services/analytics";
 import { ArabicText } from "@components/ArabicText";
@@ -168,7 +168,7 @@ export default function ChapterTestScreen() {
     return (
       <View style={styles.header}>
         <TouchableOpacity accessibilityRole="button" accessibilityLabel={t("common.back")} onPress={() => router.back()} style={styles.headerBack}>
-          <Ionicons name="arrow-back" size={21} color={WarshPalette.navy} />
+          <Icon name="arrow-back" size={21} color={WarshPalette.navy} />
         </TouchableOpacity>
         <View style={styles.headerText}>
           <Text style={styles.headerTitle}>{t("chapterTest.finalTest", { chapter: assessment!.chapter_order })}</Text>
@@ -184,7 +184,7 @@ export default function ChapterTestScreen() {
         {renderHeader(t("chapterTest.beforeBegin"))}
         <ScrollView contentContainerStyle={styles.introContent} showsVerticalScrollIndicator={false}>
           <View style={styles.hero}>
-            <View style={styles.heroIcon}><Ionicons name="clipboard-outline" size={28} color={WarshPalette.navy} /></View>
+            <View style={styles.heroIcon}><Icon name="clipboard-outline" size={28} color={WarshPalette.navy} /></View>
             <Text style={styles.heroTitle}>{t("chapterTest.heroTitle")}</Text>
             {chapterTitleAr ? <ArabicText size="md" style={styles.heroArabic}>{chapterTitleAr}</ArabicText> : null}
           </View>
@@ -211,7 +211,7 @@ export default function ChapterTestScreen() {
         <ScrollView contentContainerStyle={styles.resultContent} showsVerticalScrollIndicator={false}>
           <View style={[styles.resultHero, result.passed ? styles.resultHeroPassed : styles.resultHeroRetry]}>
             <View style={[styles.resultIcon, !result.passed && styles.resultIconRetry]}>
-              <Ionicons name={result.passed ? "trophy-outline" : "refresh-outline"} size={30} color={result.passed ? WarshPalette.navy : WarshPalette.wrongText} />
+              <Icon name={result.passed ? "trophy-outline" : "refresh-outline"} size={30} color={result.passed ? WarshPalette.navy : WarshPalette.wrongText} />
             </View>
             <Text style={[styles.resultTitle, result.passed && styles.resultTitlePassed]}>
               {result.passed ? t("chapterTest.passed") : t("chapterTest.almost")}
@@ -264,7 +264,7 @@ export default function ChapterTestScreen() {
   return (
     <View style={[styles.screen, shellStyle]}>
       <View style={styles.questionHeader}>
-        <TouchableOpacity accessibilityRole="button" accessibilityLabel={t("a11y.close")} onPress={() => router.back()}><Ionicons name="close" size={22} color={WarshPalette.navy} /></TouchableOpacity>
+        <TouchableOpacity accessibilityRole="button" accessibilityLabel={t("a11y.close")} onPress={() => router.back()}><Icon name="close" size={22} color={WarshPalette.navy} /></TouchableOpacity>
         <View style={styles.progressTrack}>
           <View style={[styles.progressFill, { width: `${((questionIndex + 1) / assessment.questions.length) * 100}%` }]} />
         </View>
@@ -284,7 +284,7 @@ export default function ChapterTestScreen() {
                 onPress={() => setAnswers((current) => ({ ...current, [question.id]: index }))}
               >
                 <View style={[styles.radio, selected && styles.radioSelected]}>
-                  {selected ? <Ionicons name="checkmark" size={14} color={WarshPalette.navy} /> : null}
+                  {selected ? <Icon name="checkmark" size={14} color={WarshPalette.navy} /> : null}
                 </View>
                 <View style={styles.optionTextWrap}>
                   {option.arabic ? <ArabicText size="md" style={styles.optionArabic}>{option.arabic}</ArabicText> : null}
@@ -295,7 +295,7 @@ export default function ChapterTestScreen() {
           })}
         </View>
         <View style={styles.privateResultNote}>
-          <Ionicons name="shield-checkmark-outline" size={16} color={WarshPalette.sageDeep} />
+          <Icon name="shield-checkmark-outline" size={16} color={WarshPalette.sageDeep} />
           <Text style={styles.privateResultText}>{t("chapterTest.resultAfterFinish")}</Text>
         </View>
         {error ? <Text style={styles.errorText}>{error}</Text> : null}
@@ -311,10 +311,10 @@ export default function ChapterTestScreen() {
   );
 }
 
-function Metric({ icon, value, label }: { icon: React.ComponentProps<typeof Ionicons>["name"]; value: string; label: string }) {
+function Metric({ icon, value, label }: { icon: IconName; value: string; label: string }) {
   return (
     <View style={styles.metric}>
-      <Ionicons name={icon} size={18} color={WarshPalette.gold} />
+      <Icon name={icon} size={18} color={WarshPalette.gold} />
       <Text style={styles.metricValue}>{value}</Text>
       <Text style={styles.metricLabel}>{label}</Text>
     </View>

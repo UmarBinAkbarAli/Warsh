@@ -1,5 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { StatusBarBacking } from "@components/StatusBarBacking";
 import { BrandButton } from "@components/BrandButton";
@@ -594,7 +594,7 @@ export default function HomeScreen() {
         <View style={styles.modalOverlay}>
           <View style={styles.modalCard}>
             <View style={styles.modalIcon}>
-              <Ionicons
+              <Icon
                 name="leaf-outline"
                 size={28}
                 color={WarshPalette.sageDeep}
@@ -662,7 +662,7 @@ export default function HomeScreen() {
             onPress={() => router.push({ pathname: "/(app)/paywall", params: { source: "learn_expired_banner" } })}
             activeOpacity={0.85}
           >
-            <Ionicons
+            <Icon
               name="lock-closed-outline"
               size={16}
               color={WarshPalette.white}
@@ -679,7 +679,7 @@ export default function HomeScreen() {
             onPress={() => router.push({ pathname: "/(app)/paywall", params: { source: "learn_expired_banner" } })}
             activeOpacity={0.85}
           >
-            <Ionicons
+            <Icon
               name="lock-closed-outline"
               size={16}
               color={WarshPalette.white}
@@ -723,7 +723,7 @@ export default function HomeScreen() {
                 hitSlop={8}
                 accessibilityLabel={t("common.close")}
               >
-                <Ionicons
+                <Icon
                   name="close"
                   size={14}
                   color={WarshPalette.bodyBrown}
@@ -735,8 +735,8 @@ export default function HomeScreen() {
 
         {showFreezeBanner ? (
           <View style={styles.freezeBanner}>
-            <Ionicons
-              name="shield-checkmark"
+            <Icon
+              name="shield-checkmark-outline"
               size={20}
               color={WarshPalette.sageDeep}
             />
@@ -752,7 +752,7 @@ export default function HomeScreen() {
               onPress={dismissFreezeBanner}
               accessibilityLabel={t("common.close")}
             >
-              <Ionicons name="close" size={18} color={WarshPalette.bodyBrown} />
+              <Icon name="close" size={18} color={WarshPalette.bodyBrown} />
             </TouchableOpacity>
           </View>
         ) : null}
@@ -794,7 +794,7 @@ export default function HomeScreen() {
               { count: currentStreak },
             )}
           >
-            <Ionicons
+            <Icon
               name="flame-outline"
               size={android ? 14 : 17}
               color={android ? WarshPalette.goldText : WarshPalette.goldDeep}
@@ -831,7 +831,7 @@ export default function HomeScreen() {
             activeChapter &&
             lessonsCompleted === 0 ? (
               <View style={styles.coachMarkBubble}>
-                <Ionicons
+                <Icon
                   name="information-circle-outline"
                   size={16}
                   color={WarshPalette.white}
@@ -893,7 +893,7 @@ export default function HomeScreen() {
                     <Text style={[styles.sectionActionText, android && styles.sectionActionTextAndroid]}>
                       {t("learn.allChapters", { count: chapters.length })}
                     </Text>
-                    <Ionicons
+                    <Icon
                       name={translationLanguage === "ur" ? "arrow-back" : "arrow-forward"}
                       size={12}
                       color={WarshPalette.goldText}
@@ -1014,7 +1014,7 @@ export default function HomeScreen() {
               <View style={[styles.statCard, !webLayout.isWide && styles.statCardInRow]}>
                 <View style={styles.statTop}>
                   <Text style={styles.statLabel}>POINTS</Text>
-                  <Ionicons
+                  <Icon
                     name="sparkles-outline"
                     size={17}
                     color={WarshPalette.goldDeep}
@@ -1026,7 +1026,7 @@ export default function HomeScreen() {
               <View style={[styles.statCard, !webLayout.isWide && styles.statCardInRow]}>
                 <View style={styles.statTop}>
                   <Text style={styles.statLabel}>LESSONS</Text>
-                  <Ionicons
+                  <Icon
                     name="book-outline"
                     size={17}
                     color={WarshPalette.goldDeep}

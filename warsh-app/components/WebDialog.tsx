@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Pressable, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 
 import { useT } from "@i18n/index";
@@ -55,7 +55,7 @@ export function DialogHeader({ title, body, eyebrow, onClose, closeDisabled = fa
           accessibilityLabel={t("common.close")}
           style={({ pressed }) => [styles.close, pressed && styles.pressed]}
         >
-          <Ionicons name="close" size={22} color={WarshPalette.ink} />
+          <Icon name="close" size={22} color={WarshPalette.ink} />
         </Pressable>
       ) : null}
     </View>

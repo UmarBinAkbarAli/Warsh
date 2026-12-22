@@ -76,11 +76,9 @@ function relocateDependencyAssets() {
   renameSync(generatedDirectory, deployableDirectory);
 
   const deployedAssets = walk(deployableDirectory);
-  const hasFeather = deployedAssets.some((file) => /[/\\]Feather\.[a-f0-9]+\.ttf$/i.test(file));
-  const hasIonicons = deployedAssets.some((file) => /[/\\]Ionicons\.[a-f0-9]+\.ttf$/i.test(file));
 
-  if (!hasFeather || !hasIonicons) {
-    throw new Error("Required Feather or Ionicons font asset is missing from the web export.");
+  if (deployedAssets.length === 0) {
+    throw new Error("No dependency assets were found in the web export.");
   }
 
   console.log(`[build:web] relocated ${deployedAssets.length} dependency assets`);

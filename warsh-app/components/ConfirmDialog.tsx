@@ -1,6 +1,6 @@
 import type { ComponentProps, ReactNode } from "react";
 import { Modal, Pressable, StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 
 import { BrandButton } from "./BrandButton";
 import { Colors, FontSizes, Fonts, Radii, Spacing, WarshPalette } from "../constants/theme";
@@ -17,7 +17,7 @@ type ConfirmDialogProps = {
   destructive?: boolean;
   loading?: boolean;
   /** Icon in the disc above the title: navy disc, or a terracotta tint when destructive. */
-  icon?: ComponentProps<typeof Ionicons>["name"];
+  icon?: IconName;
   /** Extra content between the body and the buttons (a note, a link). */
   children?: ReactNode;
 };
@@ -53,7 +53,7 @@ export function ConfirmDialog({
         <View style={styles.dialog} accessibilityViewIsModal>
           {icon ? (
             <View style={[styles.icon, destructive && styles.iconDestructive]}>
-              <Ionicons name={icon} size={26} color={destructive ? WarshPalette.wrongText : WarshPalette.parchment} />
+              <Icon name={icon} size={26} color={destructive ? WarshPalette.wrongText : WarshPalette.parchment} />
             </View>
           ) : null}
           <Text style={styles.title} accessibilityRole="header">{title}</Text>

@@ -1,11 +1,11 @@
 import type { ComponentProps } from "react";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { StyleSheet, View } from "react-native";
 
 import { Shadows, WarshPalette } from "../constants/theme";
 
 type CelebrationEmblemProps = {
-  icon: ComponentProps<typeof Ionicons>["name"];
+  icon: IconName;
   tone?: "light" | "dark";
   size?: "sm" | "lg";
 };
@@ -42,7 +42,7 @@ export function CelebrationEmblem({
           },
         ]}
       >
-        <Ionicons
+        <Icon
           name={icon}
           size={size === "sm" ? 24 : 32}
           color={isDark ? WarshPalette.parchment : WarshPalette.goldDeep}
