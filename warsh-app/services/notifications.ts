@@ -150,6 +150,11 @@ function localDateTag(date: Date) {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
+// Study days start at 04:00 PKT, which is 23:00 UTC.
+function studyDay(date: Date) {
+  return Math.floor((date.getTime() + 3600000) / 86400000);
+}
+
 const DAILY_REMINDER_DAYS = 7;
 
 async function cancelDailyReminders(Notifications: NotificationsModule) {
@@ -178,11 +183,11 @@ async function scheduleDailyReminders(
 ) {
   await cancelDailyReminders(Notifications);
   const now = new Date();
+  const today = studyDay(now);
   for (let offset = 0; offset < DAILY_REMINDER_DAYS; offset++) {
     const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 20, 0, 0);
-    // 04:00 PKT is 23:00 UTC. Never carry today's streak count into a later study day.
-    const studyDay = (date: Date) => Math.floor((date.getTime() + 3600000) / 86400000);
-    const sameDay = studyDay(now) === studyDay(at);
+    // Never carry today's streak count into a later study day.
+    const sameDay = today === studyDay(at);
     const warning = sameDay ? risk : undefined;
     if (at <= now || (skipToday && sameDay) || (!daily && !warning)) continue;
     await Notifications.scheduleNotificationAsync({
@@ -261,7 +266,8 @@ const SETTINGS_PREFS_KEY = "warsh_settings";
 // once per device; after a "no", the Settings switches can still ask.
 const REMINDER_PROMPTED_KEY = "warsh_reminder_prompted_v1";
 
-// Serialize foreground, lesson, settings and logout updates to the OS queue.
+// Serialize changes to the OS alarms. Only scheduling runs in this queue, never
+// a network request, so logout cannot be held up by a slow backend.
 let pending = Promise.resolve();
 function enqueue(task: () => Promise<void>) {
   const next = pending.then(task);
@@ -269,11 +275,44 @@ function enqueue(task: () => Promise<void>) {
   return next;
 }
 
-export function enableReminders(options: { ask: boolean }) {
-  return enqueue(() => refreshReminders(options.ask));
+// Logout advances the session, which drops any refresh still in flight. Among
+// refreshes, one that started earlier never overwrites a later one.
+let session = 0;
+let lastStarted = 0;
+let lastApplied = 0;
+
+// Last known progress, so a refresh without a connection rebuilds the same
+// reminders instead of dropping tonight's.
+const REMINDER_PROGRESS_KEY = "warsh_reminder_progress_v1";
+
+interface ReminderProgress {
+  day: number;
+  streak: number;
+  streakGoalDays: number | null;
+  dailyGoalMet: boolean;
 }
 
-async function refreshReminders(ask: boolean) {
+// What the saved progress still tells us today. A streak carries over only from
+// today, or from yesterday when that day's goal was met.
+function savedProgressToday(raw: string | null, today: number): ReminderProgress {
+  const saved: ReminderProgress | null = raw ? JSON.parse(raw) : null;
+  const sameDay = saved?.day === today;
+  const streakHolds = sameDay || (saved?.day === today - 1 && saved.dailyGoalMet);
+  return {
+    day: today,
+    streak: saved && streakHolds ? saved.streak : 0,
+    streakGoalDays: saved?.streakGoalDays ?? null,
+    dailyGoalMet: Boolean(saved && sameDay && saved.dailyGoalMet),
+  };
+}
+
+// `goalMet`: the caller already knows today's goal is met (a lesson was just
+// completed), so tonight stays quiet even if the progress request fails.
+export async function enableReminders({ ask, goalMet = false }: { ask: boolean; goalMet?: boolean }): Promise<void> {
+  const startedSession = session;
+  const order = ++lastStarted;
+  const user = useAuthStore.getState().user;
+
   const [{ default: AsyncStorage }, { default: api }] = await Promise.all([
     import("@react-native-async-storage/async-storage"),
     import("./api"),
@@ -285,25 +324,45 @@ async function refreshReminders(ask: boolean) {
   }
   if (!granted) return;
 
-  const [rawPrefs, progressRes] = await Promise.all([
-    AsyncStorage.getItem(SETTINGS_PREFS_KEY),
-    api.get("/api/progress").catch(() => null),
-  ]);
-  const prefs = rawPrefs ? JSON.parse(rawPrefs) : {};
-  // On failure respect opt-outs and suppress potentially stale reminders today.
-  const progress = progressRes?.data.data;
-  await setupNotificationSchedules(
-    {
-      dailyReminderEnabled: prefs.dailyReminderEnabled !== false,
-      streakRiskEnabled: prefs.streakRiskEnabled !== false,
-      milestoneEnabled: prefs.milestoneEnabled !== false,
-      wordOfDayEnabled: prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled !== false,
-    },
-    progress?.userName ?? "",
-    progress?.streak ?? 0,
-    progress?.streakGoalDays ?? null,
-    progress?.dailyGoalMet !== false
-  );
+  const progressRes = await api.get("/api/progress").catch(() => null);
+
+  return enqueue(async () => {
+    if (startedSession !== session || order < lastApplied) return;
+    lastApplied = order;
+
+    const progressKey = `${REMINDER_PROGRESS_KEY}_${user?.id ?? ""}`;
+    const today = studyDay(new Date());
+    const fresh = progressRes?.data.data;
+    const progress: ReminderProgress = fresh
+      ? {
+          day: today,
+          streak: fresh.streak ?? 0,
+          streakGoalDays: fresh.streakGoalDays ?? null,
+          dailyGoalMet: fresh.dailyGoalMet === true,
+        }
+      : savedProgressToday(await AsyncStorage.getItem(progressKey).catch(() => null), today);
+    if (goalMet) progress.dailyGoalMet = true;
+    if (fresh || goalMet) {
+      await AsyncStorage.setItem(progressKey, JSON.stringify(progress)).catch(() => {});
+    }
+
+    // Read preferences here, not before the request, so a switch changed while
+    // it was in flight is respected.
+    const rawPrefs = await AsyncStorage.getItem(SETTINGS_PREFS_KEY);
+    const prefs = rawPrefs ? JSON.parse(rawPrefs) : {};
+    await setupNotificationSchedules(
+      {
+        dailyReminderEnabled: prefs.dailyReminderEnabled !== false,
+        streakRiskEnabled: prefs.streakRiskEnabled !== false,
+        milestoneEnabled: prefs.milestoneEnabled !== false,
+        wordOfDayEnabled: prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled !== false,
+      },
+      fresh?.userName ?? user?.name ?? "",
+      progress.streak,
+      progress.streakGoalDays,
+      progress.dailyGoalMet
+    );
+  });
 }
 
 // App entry: keep existing reminders current, and ask learners who already
@@ -349,6 +408,7 @@ export async function fireMilestoneNotification(milestoneTitle: string): Promise
 }
 
 export function cancelAllNotifications() {
+  session++;
   return enqueue(cancelSchedules);
 }
 

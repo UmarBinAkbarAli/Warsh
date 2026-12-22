@@ -863,7 +863,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         // The first finished lesson is when the reminder prompt is shown;
         // afterwards this renews the week of reminders and skips tonight's
         // once the daily goal is met.
-        enableReminders({ ask: true }).catch(() => {});
+        enableReminders({ ask: true, goalMet: dailyGoalMet }).catch(() => {});
         for (const achievement of achievements as { key: string; title: string; xpReward: number }[]) {
           fireMilestoneNotification(achievement.title).catch(() => {});
           trackMilestoneUnlocked(achievement.key ?? "", achievement.title, achievement.xpReward ?? 0);
