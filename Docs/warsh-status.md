@@ -547,6 +547,21 @@ Urdu-interface accounts keep Urdu; no data was changed. `i18n/ur.ts` and the
 Settings sheet's app branch stay so the picker can return. Android picks this up
 in the next Play release; web is live on push.
 
+### Web dialogs — 2026-12-22
+
+**Built on `feat/web-centred-dialogs`; not merged, not live.** Design approved in the
+Warsh Figma file (Components › "Web dialog").
+
+- On web from 768px up, `BottomSheetModal` opens as a centred dialog instead of a
+  full-width sheet. Phones and native keep the bottom sheets.
+- Two types, set with the `dialog` prop: `confirm` (420px, centred copy) and
+  `content` (560px, left-aligned title); `dialogWidth` overrides the width.
+  Shared parts are in `components/WebDialog.tsx`.
+- The lesson exit and promo code popups have their own `Modal` and follow the same
+  design.
+- Checked in Chromium against a local database at 1440, 1024, 768 and 390px wide.
+  Not checked: Android, and the interface in Urdu.
+
 ### Web layout and design-system tokens — 2026-10-29
 
 **Implemented, merged to `main` (`4ca8e57`, `515a96f`, `7406cf2`) and live on

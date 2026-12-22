@@ -20,6 +20,7 @@ import {
   type ScrollViewProps,
   StyleSheet,
   useWindowDimensions,
+  View,
   type NativeScrollEvent,
   type NativeSyntheticEvent,
   type StyleProp,
@@ -28,7 +29,8 @@ import {
 
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
-import { WarshAlpha } from "../constants/theme";
+import { DIALOG_WIDTH, useWebDialog, type DialogType } from "./WebDialog";
+import { Radii, Spacing, WarshAlpha, WarshPalette } from "../constants/theme";
 
 const ENTER_MS = 300;
 const EXIT_MS = 220;
@@ -93,7 +95,7 @@ export function SheetFlatList<T>(props: FlatListProps<T>) {
 type Props = {
   visible: boolean;
   onClose: () => void;
-  /** Card styling: background, radius, padding. The component adds no chrome of its own. */
+  /** Sheet styling: background, radius, padding. Not used when the popup opens as a web dialog. */
   sheetStyle?: StyleProp<ViewStyle>;
   scrimStyle?: StyleProp<ViewStyle>;
   /** Turn off tap-outside and drag-down closing (the Android back button still calls onClose). */
@@ -105,11 +107,18 @@ type Props = {
    */
   ownSafeArea?: boolean;
   closeLabel?: string;
+  /** Layout of the centred dialog this becomes on web from the tablet breakpoint. */
+  dialog?: DialogType;
+  /** Dialog width, when it differs from the type's own. */
+  dialogWidth?: number;
   children: ReactNode;
 };
 
 /**
- * Shared bottom sheet. The dimmed backdrop fades in and out in place; only the
+ * Shared popup. On phones and native it is a bottom sheet; on web from the
+ * tablet breakpoint it is a centred dialog that fades in (see WebDialog.tsx).
+ *
+ * As a sheet: The dimmed backdrop fades in and out in place; only the
  * card slides up from the bottom. Tapping the backdrop or dragging the card
  * down closes it, and the card tracks the finger while it is dragged.
  */
@@ -121,9 +130,12 @@ export function BottomSheetModal({
   dismissible = true,
   ownSafeArea = false,
   closeLabel,
+  dialog = "content",
+  dialogWidth,
   children,
 }: Props) {
   const { height: screenHeight } = useWindowDimensions();
+  const asDialog = useWebDialog();
   const [mounted, setMounted] = useState(visible);
   const translateY = useRef(new Animated.Value(screenHeight)).current;
   const fade = useRef(new Animated.Value(0)).current;
@@ -204,7 +216,31 @@ export function BottomSheetModal({
     if (dismissibleRef.current) onCloseRef.current();
   }, []);
 
-  const body = (
+  const body = asDialog ? (
+    // The scrim and the card fade as one layer. Fading them separately makes
+    // Chrome draw the scrim twice behind the card's rounded corners.
+    <Animated.View style={[StyleSheet.absoluteFill, { opacity: fade }]} pointerEvents="box-none">
+      <View pointerEvents="none" style={styles.scrim} />
+      <Pressable
+        style={StyleSheet.absoluteFill}
+        onPress={handleClose}
+        accessibilityRole="button"
+        accessibilityLabel={closeLabel}
+      />
+      <View style={styles.dialogArea} pointerEvents="box-none">
+        <View
+          style={[
+            styles.dialog,
+            { maxWidth: dialogWidth ?? DIALOG_WIDTH[dialog], maxHeight: screenHeight - Spacing.xl * 2 },
+          ]}
+        >
+          <View style={[styles.dialogBody, dialog === "confirm" ? styles.dialogConfirm : styles.dialogContent]}>
+            <SheetScrollContext.Provider value={scrollOffset}>{children}</SheetScrollContext.Provider>
+          </View>
+        </View>
+      </View>
+    </Animated.View>
+  ) : (
     <>
       <Animated.View pointerEvents="none" style={[styles.scrim, scrimStyle, { opacity: scrimOpacity }]} />
       <Pressable
@@ -248,4 +284,20 @@ export function BottomSheetModal({
 const styles = StyleSheet.create({
   scrim: { ...StyleSheet.absoluteFillObject, backgroundColor: WarshAlpha.scrim },
   sheet: { position: "absolute", left: 0, right: 0, bottom: 0 },
+  dialogArea: {
+    ...StyleSheet.absoluteFillObject,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: Spacing.xl,
+  },
+  dialog: {
+    width: "100%",
+    borderRadius: Radii.xl,
+    backgroundColor: WarshPalette.parchmentBg,
+    overflow: "hidden",
+  },
+  // A short window scrolls the content instead of cutting off its buttons.
+  dialogBody: { flexShrink: 1, ...({ overflowY: "auto" } as ViewStyle) },
+  dialogConfirm: { paddingTop: 28, paddingHorizontal: Spacing.gutter, paddingBottom: Spacing.lg },
+  dialogContent: { paddingTop: Spacing.xl, paddingHorizontal: Spacing.gutter, paddingBottom: Spacing.gutter },
 });
