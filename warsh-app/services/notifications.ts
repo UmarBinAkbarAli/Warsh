@@ -12,10 +12,6 @@ type NotificationsModule = typeof import("expo-notifications");
 let notificationsModule: NotificationsModule | null | undefined;
 let handlerConfigured = false;
 
-function todayTag() {
-  return new Date().toISOString().slice(0, 10);
-}
-
 function isExpoGo() {
   return Constants.appOwnership === "expo";
 }
@@ -60,7 +56,7 @@ const IDS = {
   // Before 1.0.22 the daily reminder was one repeating alarm under this id.
   legacyDailyReminder: "warsh-daily-reminder",
   dailyReminderPrefix: "warsh-daily-reminder-",
-  streakRisk: () => `warsh-streak-risk-${todayTag()}`,
+  riskPrefix: "warsh-streak-risk-",
   wordOfDay: "warsh-word-of-day",
 };
 
@@ -154,6 +150,11 @@ function localDateTag(date: Date) {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
+// Study days start at 04:00 PKT, which is 23:00 UTC.
+function studyDay(date: Date) {
+  return Math.floor((date.getTime() + 3600000) / 86400000);
+}
+
 const DAILY_REMINDER_DAYS = 7;
 
 async function cancelDailyReminders(Notifications: NotificationsModule) {
@@ -161,7 +162,7 @@ async function cancelDailyReminders(Notifications: NotificationsModule) {
   await Promise.all([
     Notifications.cancelScheduledNotificationAsync(IDS.legacyDailyReminder).catch(() => {}),
     ...scheduled
-      .filter((item) => item.identifier.startsWith(IDS.dailyReminderPrefix))
+      .filter((item) => item.identifier.startsWith(IDS.dailyReminderPrefix) || item.identifier.startsWith(IDS.riskPrefix))
       .map((item) => Notifications.cancelScheduledNotificationAsync(item.identifier).catch(() => {})),
   ]);
 }
@@ -176,16 +177,22 @@ async function scheduleDailyReminders(
   Notifications: NotificationsModule,
   title: string,
   body: string,
-  skipToday: boolean
+  skipToday: boolean,
+  daily: boolean,
+  risk?: { title: string; body: string }
 ) {
   await cancelDailyReminders(Notifications);
   const now = new Date();
+  const today = studyDay(now);
   for (let offset = 0; offset < DAILY_REMINDER_DAYS; offset++) {
     const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 20, 0, 0);
-    if (offset === 0 && (skipToday || at <= now)) continue;
+    // Never carry today's streak count into a later study day.
+    const sameDay = today === studyDay(at);
+    const warning = sameDay ? risk : undefined;
+    if (at <= now || (skipToday && sameDay) || (!daily && !warning)) continue;
     await Notifications.scheduleNotificationAsync({
       identifier: `${IDS.dailyReminderPrefix}${localDateTag(at)}`,
-      content: { title, body, data: { screen: "learn" }, sound: false },
+      content: { title: warning?.title ?? title, body: warning?.body ?? body, data: { screen: "learn" }, sound: false },
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at, channelId: REMINDER_CHANNEL_ID },
     });
   }
@@ -214,20 +221,8 @@ export async function setupNotificationSchedules(
 
   await ensureReminderChannel(Notifications);
 
-  if (prefs.dailyReminderEnabled) {
-    await scheduleDailyReminders(
-      Notifications,
-      t("notifications.dailyTitle", { name: userName.trim() || t("notifications.friend") }),
-      t("notifications.dailyBody"),
-      skipToday
-    );
-  } else {
-    await cancelDailyReminders(Notifications);
-  }
-
-  if (skipToday) {
-    await Notifications.cancelScheduledNotificationAsync(IDS.streakRisk()).catch(() => {});
-  } else if (prefs.streakRiskEnabled && currentStreak >= 3) {
+  let risk;
+  if (!skipToday && prefs.streakRiskEnabled && currentStreak >= 3) {
     const daysToGoal = streakGoalDays ? streakGoalDays - currentStreak : 0;
     const streakRiskBody =
       streakGoalDays && daysToGoal > 0
@@ -236,17 +231,18 @@ export async function setupNotificationSchedules(
             goal: streakGoalDays,
           })
         : t("notifications.streakBody");
-    await scheduleDailyAt(
-      IDS.streakRisk(),
-      20,
-      0,
-      t("notifications.streakTitle", { count: currentStreak }),
-      streakRiskBody,
-      { screen: "learn" }
-    );
+    risk = { title: t("notifications.streakTitle", { count: currentStreak }), body: streakRiskBody };
   }
+  await scheduleDailyReminders(
+    Notifications,
+    t("notifications.dailyTitle", { name: userName.trim() || t("notifications.friend") }),
+    t("notifications.dailyBody"),
+    skipToday,
+    prefs.dailyReminderEnabled,
+    risk
+  );
 
-  if (prefs.wordOfDayEnabled !== false) {
+  if (prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled) {
     await scheduleDailyAt(
       IDS.wordOfDay,
       9,
@@ -270,7 +266,53 @@ const SETTINGS_PREFS_KEY = "warsh_settings";
 // once per device; after a "no", the Settings switches can still ask.
 const REMINDER_PROMPTED_KEY = "warsh_reminder_prompted_v1";
 
-export async function enableReminders({ ask }: { ask: boolean }): Promise<void> {
+// Serialize changes to the OS alarms. Only scheduling runs in this queue, never
+// a network request, so logout cannot be held up by a slow backend.
+let pending = Promise.resolve();
+function enqueue(task: () => Promise<void>) {
+  const next = pending.then(task);
+  pending = next.catch(() => {});
+  return next;
+}
+
+// Logout advances the session, which drops any refresh still in flight. Among
+// refreshes, one that started earlier never overwrites a later one.
+let session = 0;
+let lastStarted = 0;
+let lastApplied = 0;
+
+// Last known progress, so a refresh without a connection rebuilds the same
+// reminders instead of dropping tonight's.
+const REMINDER_PROGRESS_KEY = "warsh_reminder_progress_v1";
+
+interface ReminderProgress {
+  day: number;
+  streak: number;
+  streakGoalDays: number | null;
+  dailyGoalMet: boolean;
+}
+
+// What the saved progress still tells us today. A streak carries over only from
+// today, or from yesterday when that day's goal was met.
+function savedProgressToday(raw: string | null, today: number): ReminderProgress {
+  const saved: ReminderProgress | null = raw ? JSON.parse(raw) : null;
+  const sameDay = saved?.day === today;
+  const streakHolds = sameDay || (saved?.day === today - 1 && saved.dailyGoalMet);
+  return {
+    day: today,
+    streak: saved && streakHolds ? saved.streak : 0,
+    streakGoalDays: saved?.streakGoalDays ?? null,
+    dailyGoalMet: Boolean(saved && sameDay && saved.dailyGoalMet),
+  };
+}
+
+// `goalMet`: the caller already knows today's goal is met (a lesson was just
+// completed), so tonight stays quiet even if the progress request fails.
+export async function enableReminders({ ask, goalMet = false }: { ask: boolean; goalMet?: boolean }): Promise<void> {
+  const startedSession = session;
+  const order = ++lastStarted;
+  const user = useAuthStore.getState().user;
+
   const [{ default: AsyncStorage }, { default: api }] = await Promise.all([
     import("@react-native-async-storage/async-storage"),
     import("./api"),
@@ -282,24 +324,45 @@ export async function enableReminders({ ask }: { ask: boolean }): Promise<void> 
   }
   if (!granted) return;
 
-  const [rawPrefs, progressRes] = await Promise.all([
-    AsyncStorage.getItem(SETTINGS_PREFS_KEY),
-    api.get("/api/progress"),
-  ]);
-  const prefs = rawPrefs ? JSON.parse(rawPrefs) : {};
-  const progress = progressRes.data.data;
-  await setupNotificationSchedules(
-    {
-      dailyReminderEnabled: prefs.dailyReminderEnabled !== false,
-      streakRiskEnabled: prefs.streakRiskEnabled !== false,
-      milestoneEnabled: prefs.milestoneEnabled !== false,
-      wordOfDayEnabled: prefs.wordOfDayEnabled !== false,
-    },
-    progress.userName ?? "",
-    progress.streak ?? 0,
-    progress.streakGoalDays ?? null,
-    progress.dailyGoalMet === true
-  );
+  const progressRes = await api.get("/api/progress").catch(() => null);
+
+  return enqueue(async () => {
+    if (startedSession !== session || order < lastApplied) return;
+    lastApplied = order;
+
+    const progressKey = `${REMINDER_PROGRESS_KEY}_${user?.id ?? ""}`;
+    const today = studyDay(new Date());
+    const fresh = progressRes?.data.data;
+    const progress: ReminderProgress = fresh
+      ? {
+          day: today,
+          streak: fresh.streak ?? 0,
+          streakGoalDays: fresh.streakGoalDays ?? null,
+          dailyGoalMet: fresh.dailyGoalMet === true,
+        }
+      : savedProgressToday(await AsyncStorage.getItem(progressKey).catch(() => null), today);
+    if (goalMet) progress.dailyGoalMet = true;
+    if (fresh || goalMet) {
+      await AsyncStorage.setItem(progressKey, JSON.stringify(progress)).catch(() => {});
+    }
+
+    // Read preferences here, not before the request, so a switch changed while
+    // it was in flight is respected.
+    const rawPrefs = await AsyncStorage.getItem(SETTINGS_PREFS_KEY);
+    const prefs = rawPrefs ? JSON.parse(rawPrefs) : {};
+    await setupNotificationSchedules(
+      {
+        dailyReminderEnabled: prefs.dailyReminderEnabled !== false,
+        streakRiskEnabled: prefs.streakRiskEnabled !== false,
+        milestoneEnabled: prefs.milestoneEnabled !== false,
+        wordOfDayEnabled: prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled !== false,
+      },
+      fresh?.userName ?? user?.name ?? "",
+      progress.streak,
+      progress.streakGoalDays,
+      progress.dailyGoalMet
+    );
+  });
 }
 
 // App entry: keep existing reminders current, and ask learners who already
@@ -328,6 +391,9 @@ export async function fireMilestoneNotification(milestoneTitle: string): Promise
   if (permitted !== "granted") return;
 
   await ensureReminderChannel(Notifications);
+  const { default: storage } = await import("@react-native-async-storage/async-storage");
+  const raw = await storage.getItem(SETTINGS_PREFS_KEY);
+  if (raw && JSON.parse(raw).milestoneEnabled === false) return;
   await Notifications.scheduleNotificationAsync({
     content: {
       title: t("notifications.milestoneTitle", { title: milestoneTitle }),
@@ -341,7 +407,12 @@ export async function fireMilestoneNotification(milestoneTitle: string): Promise
   });
 }
 
-export async function cancelAllNotifications(): Promise<void> {
+export function cancelAllNotifications() {
+  session++;
+  return enqueue(cancelSchedules);
+}
+
+async function cancelSchedules(): Promise<void> {
   const Notifications = await getNotifications();
   if (!Notifications) return;
 

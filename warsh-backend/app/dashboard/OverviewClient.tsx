@@ -150,10 +150,10 @@ export default function OverviewClient() {
             </section>
 
             {/* Lesson drop-off */}
-            <Card title="Lesson drop-off — where learners start but don't finish">
+            <Card title="Lesson outcomes after submission">
               <p style={s.hint}>
-                {data.learning.completedLessons} lesson completions · {data.learning.inProgressLessons} in progress.
-                Highest drop-off first — good candidates to review or simplify.
+                {data.learning.completedLessons} lesson completions · {data.learning.inProgressLessons} incomplete.
+                 Placement skips are excluded. Use Mixpanel for exits before submission.
               </p>
               <div style={{ overflowX: "auto" }}>
                 <table style={s.table}>
@@ -161,10 +161,10 @@ export default function OverviewClient() {
                     <tr>
                       <th style={s.th}>Lesson</th>
                       <th style={s.th}>Chapter</th>
-                      <th style={{ ...s.th, textAlign: "right" }}>Started</th>
+                      <th style={{ ...s.th, textAlign: "right" }}>Attempted</th>
                       <th style={{ ...s.th, textAlign: "right" }}>Completed</th>
-                      <th style={{ ...s.th, textAlign: "right" }}>Dropped</th>
-                      <th style={{ ...s.th, textAlign: "right" }}>Drop rate</th>
+                      <th style={{ ...s.th, textAlign: "right" }}>Incomplete</th>
+                      <th style={{ ...s.th, textAlign: "right" }}>Incomplete %</th>
                     </tr>
                   </thead>
                   <tbody>

@@ -17,12 +17,7 @@ interface StreakData {
   lastActiveDate: string | null;
 }
 
-const MILESTONES = [
-  { days: 3, xp: 50, label: "3 day streak" },
-  { days: 7, xp: 150, label: "7 day streak" },
-  { days: 30, xp: 500, label: "30 day streak" },
-  { days: 100, xp: 2000, label: "100 day streak" },
-];
+type Award = { key: string; xpReward: number; earned: boolean };
 
 export default function StreakDetailScreen() {
   const insets = useSafeAreaInsets();
@@ -33,9 +28,17 @@ export default function StreakDetailScreen() {
   const t = useT();
 
   const [data, setData] = useState<StreakData | null>(null);
+  const [milestones, setMilestones] = useState<(Award & { days: number })[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    api.get("/api/achievements").then((res) => {
+      const awards: Award[] = res.data.data.achievements;
+      setMilestones(awards
+        .filter(a => /^streak_(3|7|30)$/.test(a.key))
+        .map(a => ({ ...a, days: Number(a.key.slice(7)) }))
+        .sort((a, b) => a.days - b.days));
+    }).catch(() => setMilestones([]));
     api
       .get("/api/progress")
       .then((res) => {
@@ -96,10 +99,11 @@ export default function StreakDetailScreen() {
         </View>
 
         {/* Streak Milestones */}
+        {milestones.length > 0 && <>
         <Text style={styles.sectionHeader}>Streak Milestones</Text>
         <View style={styles.card}>
-          {MILESTONES.map((m, idx) => {
-            const achieved = currentStreak >= m.days;
+          {milestones.map((m, idx) => {
+            const achieved = m.earned;
             return (
               <View key={m.days}>
                 {idx > 0 ? <View style={styles.divider} /> : null}
@@ -111,10 +115,10 @@ export default function StreakDetailScreen() {
                 >
                   <Ionicons name="flame-outline" size={18} color={achieved ? WarshPalette.gold : WarshPalette.subtleBrown} style={styles.milestoneEmoji} />
                   <Text style={[styles.milestoneLabel, achieved ? styles.milestoneLabelAchieved : null]}>
-                    {m.label}
+                    {m.days} day streak
                   </Text>
                   <Text style={[styles.milestoneXp, achieved ? styles.milestoneXpAchieved : null]}>
-                    +{m.xp} points
+                    {t("milestones.points", { count: m.xpReward })}
                   </Text>
                 </View>
               </View>
@@ -122,6 +126,7 @@ export default function StreakDetailScreen() {
           })}
         </View>
 
+        </>}
         {/* How streaks work */}
         <View style={styles.infoCard}>
           <Text style={styles.infoTitle}>How streaks work</Text>

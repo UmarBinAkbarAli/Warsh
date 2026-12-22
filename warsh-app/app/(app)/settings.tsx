@@ -23,7 +23,7 @@ import { useAuthStore } from "@stores/authStore";
 import { useAuth } from "@hooks/useAuth";
 import {
   requestNotificationPermission,
-  setupNotificationSchedules,
+  enableReminders,
   cancelAllNotifications,
 } from "@services/notifications";
 import { isSentrySmokeTestEnabled, sendSentrySmokeTest } from "@services/sentry";
@@ -54,6 +54,7 @@ const displayedAppVersion = appBuildVersion
 interface Prefs {
   dailyReminderEnabled: boolean;
   streakRiskEnabled: boolean;
+  wordOfDayEnabled: boolean;
   milestoneEnabled: boolean;
   audioEnabled: boolean;
   autoPlayEnabled: boolean;
@@ -65,6 +66,7 @@ interface Prefs {
 const DEFAULT_PREFS: Prefs = {
   dailyReminderEnabled: true,
   streakRiskEnabled: true,
+  wordOfDayEnabled: true,
   milestoneEnabled: true,
   audioEnabled: true,
   autoPlayEnabled: true,
@@ -76,7 +78,10 @@ const DEFAULT_PREFS: Prefs = {
 async function loadPrefs(): Promise<Prefs> {
   try {
     const raw = await AsyncStorage.getItem(PREFS_KEY);
-    return raw ? { ...DEFAULT_PREFS, ...JSON.parse(raw) } : DEFAULT_PREFS;
+    const saved = raw ? JSON.parse(raw) : {};
+    return { ...DEFAULT_PREFS, ...saved,
+      wordOfDayEnabled: saved.wordOfDayEnabled ?? saved.dailyReminderEnabled ?? true,
+    };
   } catch {
     return DEFAULT_PREFS;
   }
@@ -195,8 +200,6 @@ export default function SettingsScreen() {
       Alert.alert(t("settings.errorTitle"), "Could not open this link. Please try again.");
     });
   }
-  const [currentStreak, setCurrentStreak] = useState(0);
-  const [userName, setUserName] = useState("");
   const [saving, setSaving] = useState(false);
   const [languageSheet, setLanguageSheet] = useState<"app" | "translation" | null>(null);
   const [languageSaving, setLanguageSaving] = useState(false);
@@ -211,8 +214,6 @@ export default function SettingsScreen() {
         .then((res) => {
           const d = res.data.data;
           setStreakGoalDays(d.streakGoalDays ?? null);
-          setCurrentStreak(d.streak ?? 0);
-          setUserName(d.userName ?? "");
         })
         .catch(() => {});
 
@@ -222,7 +223,7 @@ export default function SettingsScreen() {
     }, [open])
   );
 
-  const NOTIFICATION_PREFS: (keyof Prefs)[] = ["dailyReminderEnabled", "streakRiskEnabled", "milestoneEnabled"];
+  const NOTIFICATION_PREFS: (keyof Prefs)[] = ["dailyReminderEnabled", "streakRiskEnabled", "wordOfDayEnabled", "milestoneEnabled"];
 
   async function updatePref<K extends keyof Prefs>(key: K, value: Prefs[K]) {
     const updated = { ...prefs, [key]: value };
@@ -232,23 +233,9 @@ export default function SettingsScreen() {
 
     // Re-schedule notifications whenever a notification pref changes
     if (NOTIFICATION_PREFS.includes(key as keyof Prefs)) {
-      await rescheduleNotifications(updated);
+      if (value) await requestNotificationPermission();
+      await enableReminders({ ask: false }).catch(() => {});
     }
-  }
-
-  async function rescheduleNotifications(current: Prefs) {
-    const granted = await requestNotificationPermission();
-    if (!granted) return;
-    await setupNotificationSchedules(
-      {
-        dailyReminderEnabled: current.dailyReminderEnabled,
-        streakRiskEnabled: current.streakRiskEnabled,
-        milestoneEnabled: current.milestoneEnabled,
-      },
-      userName,
-      currentStreak,
-      streakGoalDays
-    );
   }
 
   async function changeStreakGoal(days: number) {
@@ -280,7 +267,7 @@ export default function SettingsScreen() {
       // Reminder copy and the Android channel name follow the interface
       // language, so rebuild the schedules instead of waiting for next launch.
       if (languageSheet === "app") {
-        void rescheduleNotifications(prefs);
+        void enableReminders({ ask: false }).catch(() => {});
       }
       setLanguageSheet(null);
     } catch {
@@ -374,6 +361,21 @@ export default function SettingsScreen() {
               <Switch
                 value={prefs.streakRiskEnabled}
                 onValueChange={(v) => updatePref("streakRiskEnabled", v)}
+                trackColor={{ true: WarshPalette.sage, false: WarshPalette.cream }}
+                thumbColor={WarshPalette.white}
+              />
+            }
+          />
+          <View style={styles.divider} />
+          <SettingRow
+            icon="book-outline"
+            label={t("settings.wordOfDay")}
+            sublabel={t("settings.wordOfDaySub")}
+            right={
+              <Switch
+                accessibilityLabel={t("settings.wordOfDay")}
+                value={prefs.wordOfDayEnabled}
+                onValueChange={(v) => updatePref("wordOfDayEnabled", v)}
                 trackColor={{ true: WarshPalette.sage, false: WarshPalette.cream }}
                 thumbColor={WarshPalette.white}
               />
