@@ -13,7 +13,7 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Image } from "expo-image";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import api from "@services/api";
@@ -152,7 +152,7 @@ export default function VocabularySearchScreen() {
             <Text style={styles.translit}>{item.transliteration}</Text>
             <Text style={styles.translation}>{pickTranslation(item, language)}</Text>
           </View>
-          <Ionicons
+          <Icon
             name="volume-medium-outline"
             size={18}
             color={WarshPalette.gold}
@@ -203,7 +203,7 @@ export default function VocabularySearchScreen() {
               activeOpacity={0.75}
               style={styles.recentRow}
             >
-              <Ionicons
+              <Icon
                 name="time-outline"
                 size={14}
                 color={WarshPalette.subtleBrown}

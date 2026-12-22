@@ -14,7 +14,7 @@ import { Image } from "expo-image";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useFocusEffect } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { PlayButton } from "@components/PlayButton";
 import { ScreenHeader } from "@components/ScreenHeader";
@@ -320,7 +320,7 @@ export default function WordDetailScreen() {
         {/* Frequency */}
         {word.frequencyInQuran ? (
           <View style={styles.frequencyRow}>
-            <Ionicons name="book-outline" size={14} color={WarshPalette.gold} />
+            <Icon name="book-outline" size={14} color={WarshPalette.gold} />
             <Text style={styles.frequencyText}>
               {t("vocabulary.frequency", {
                 count: word.frequencyInQuran,
@@ -332,7 +332,7 @@ export default function WordDetailScreen() {
 
         {/* Chapter introduced */}
         <View style={styles.frequencyRow}>
-          <Ionicons name="layers-outline" size={14} color={WarshPalette.subtleBrown} />
+          <Icon name="layers-outline" size={14} color={WarshPalette.subtleBrown} />
           <Text style={styles.chapterText}>{t("vocabulary.introducedInChapter", { count: word.chapterIntroduced })}</Text>
         </View>
 
@@ -345,7 +345,7 @@ export default function WordDetailScreen() {
             accessibilityRole="button"
             accessibilityState={{ checked: Boolean(userWord?.isFavorite) }}
           >
-            <Ionicons
+            <Icon
               name={userWord?.isFavorite ? "bookmark" : "bookmark-outline"}
               size={20}
               color={userWord?.isFavorite ? WarshPalette.gold : WarshPalette.sageDeep}
@@ -361,7 +361,7 @@ export default function WordDetailScreen() {
           </TouchableOpacity>
           <View style={styles.actionDivider} />
           <TouchableOpacity style={styles.actionRow} onPress={toggleHidden} disabled={saving}>
-            <Ionicons
+            <Icon
               name={userWord?.isHidden ? "eye-outline" : "eye-off-outline"}
               size={20}
               color={WarshPalette.bodyBrown}
@@ -369,7 +369,7 @@ export default function WordDetailScreen() {
             <Text style={styles.actionText}>
               {userWord?.isHidden ? t("vocabulary.unhideFromReview") : t("vocabulary.hideFromReview")}
             </Text>
-            <Ionicons name="chevron-forward" size={16} color={WarshPalette.subtleBrown} />
+            <Icon name="chevron-forward" size={16} color={WarshPalette.subtleBrown} />
           </TouchableOpacity>
         </View>
 
@@ -389,7 +389,7 @@ export default function WordDetailScreen() {
                   <Text style={styles.relatedMeaning}>{pickTranslation(rw, language)}</Text>
                   <Text style={styles.relatedTranslit}>{rw.transliteration}</Text>
                 </View>
-                <Ionicons name="chevron-forward" size={14} color={WarshPalette.subtleBrown} />
+                <Icon name="chevron-forward" size={14} color={WarshPalette.subtleBrown} />
               </TouchableOpacity>
             ))}
           </View>

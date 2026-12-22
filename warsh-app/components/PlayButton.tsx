@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Audio } from "expo-av";
 import { getCachedCatalogAudioUri, getCachedRemoteAudioUri, getVocabWordAudioUri } from "@services/audioCache";
 import { track } from "@services/analytics";
@@ -129,7 +129,7 @@ export function PlayButton({ text, cacheKey, category = "words", wordId, audioUr
 
   const iconColor = playState === "error" ? WarshPalette.wrongBorder : color;
   const icon = (
-    <Ionicons
+    <Icon
       name={playState === "playing" ? "stop-circle-outline" : playState === "error" ? "alert-circle-outline" : "volume-medium-outline"}
       size={size}
       color={iconColor}

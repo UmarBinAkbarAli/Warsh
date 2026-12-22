@@ -13,7 +13,7 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import api from "@services/api";
 import { useAuthStore } from "@stores/authStore";
 import { BrandButton } from "@components/BrandButton";
@@ -101,7 +101,7 @@ export default function ChangePasswordScreen() {
             placeholderTextColor={WarshPalette.subtleBrown}
           />
           <TouchableOpacity accessibilityRole="button" accessibilityLabel={showCurrent ? "Hide password" : "Show password"} onPress={() => setShowCurrent((v) => !v)} hitSlop={8}>
-            <Ionicons
+            <Icon
               name={showCurrent ? "eye-off-outline" : "eye-outline"}
               size={20}
               color={WarshPalette.subtleBrown}
@@ -122,7 +122,7 @@ export default function ChangePasswordScreen() {
             placeholderTextColor={WarshPalette.subtleBrown}
           />
           <TouchableOpacity accessibilityRole="button" accessibilityLabel={showNew ? "Hide password" : "Show password"} onPress={() => setShowNew((v) => !v)} hitSlop={8}>
-            <Ionicons
+            <Icon
               name={showNew ? "eye-off-outline" : "eye-outline"}
               size={20}
               color={WarshPalette.subtleBrown}
@@ -143,7 +143,7 @@ export default function ChangePasswordScreen() {
             placeholderTextColor={WarshPalette.subtleBrown}
           />
           <TouchableOpacity accessibilityRole="button" accessibilityLabel={showConfirm ? "Hide password" : "Show password"} onPress={() => setShowConfirm((v) => !v)} hitSlop={8}>
-            <Ionicons
+            <Icon
               name={showConfirm ? "eye-off-outline" : "eye-outline"}
               size={20}
               color={WarshPalette.subtleBrown}

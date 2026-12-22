@@ -1,7 +1,7 @@
 import type { ComponentProps } from "react";
 import { useEffect, useRef, useState } from "react";
 import { Animated, StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -28,7 +28,6 @@ type Achievement = {
   xpReward: number;
 };
 
-type IconName = ComponentProps<typeof Ionicons>["name"];
 
 const BADGE_MAP: Record<string, IconName> = {
   first_lesson: "book-outline",
@@ -148,7 +147,7 @@ export default function MilestoneCelebrationScreen() {
           ) : null}
           <Text style={styles.titleEn}>{current.title}</Text>
           <View style={styles.xpBadge}>
-            <Ionicons name="sparkles" size={14} color={WarshPalette.navy} />
+            <Icon name="sparkles-outline" size={14} color={WarshPalette.navy} />
             <Text style={styles.xpText}>+{current.xpReward} points</Text>
           </View>
         </Animated.View>

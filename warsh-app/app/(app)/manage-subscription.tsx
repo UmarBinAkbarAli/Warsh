@@ -14,7 +14,7 @@ import {
 } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Colors, FontSizes, Fonts, LineHeights, Radii, Spacing, WarshPalette } from "../../constants/theme";
 import { getSubscriptionStatus } from "@services/api";
 import { useLanguage } from "@services/language";
@@ -227,7 +227,7 @@ export default function ManageSubscriptionScreen() {
           {/* Noor balance, if any */}
           {(state?.noorOverageBalance ?? 0) > 0 ? (
             <View style={styles.infoRow}>
-              <Ionicons name="chatbubbles-outline" size={18} color={WarshPalette.sage} />
+              <Icon name="chatbubbles-outline" size={18} color={WarshPalette.sage} />
               <Text style={styles.infoText}>
                 {t("manageSub.noorBalance", { count: state?.noorOverageBalance ?? 0 })}
               </Text>
@@ -244,7 +244,7 @@ export default function ManageSubscriptionScreen() {
 
             {showManage ? (
               <TouchableOpacity style={styles.secondaryBtn} onPress={openPlayStore}>
-                <Ionicons name="logo-google-playstore" size={16} color={WarshPalette.ink} />
+                <Icon name="play-outline" size={16} color={WarshPalette.ink} />
                 <Text style={styles.secondaryBtnText}>{t("manageSub.manageOrCancel")}</Text>
               </TouchableOpacity>
             ) : null}

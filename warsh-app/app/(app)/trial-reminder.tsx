@@ -1,7 +1,7 @@
 import { View, Text, StyleSheet, Platform, useWindowDimensions } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { BrandButton } from "@components/BrandButton";
 import { useLanguage } from "@services/language";
 import { useT } from "@i18n/index";
@@ -37,13 +37,13 @@ export default function TrialReminderScreen() {
         {/* An hourglass, not a face: no Warsh image shows facial features. */}
         <View style={styles.emblemOuter} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
           <View style={styles.emblemInner}>
-            <Ionicons name="hourglass-outline" size={52} color={WarshPalette.parchment} />
+            <Icon name="gift-outline" size={52} color={WarshPalette.parchment} />
           </View>
         </View>
 
         <View style={styles.messageCard}>
           <View style={styles.messageIcon}>
-            <Ionicons name="mail-outline" size={20} color={WarshPalette.parchment} />
+            <Icon name="mail-outline" size={20} color={WarshPalette.parchment} />
           </View>
           <Text style={styles.messageText}>{t("trialReminder.reminder", { days: Math.max(1, trialDays - 2) })}</Text>
         </View>

@@ -10,7 +10,7 @@ import {
 } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import ViewShot, { captureRef } from "react-native-view-shot";
 import * as Sharing from "expo-sharing";
 import { track } from "@services/analytics";
@@ -164,7 +164,7 @@ export default function ShareStatsScreen() {
               <ActivityIndicator color={WarshPalette.white} size="small" />
             ) : (
               <>
-                <Ionicons name="share-social-outline" size={20} color={WarshPalette.white} />
+                <Icon name="share-social-outline" size={20} color={WarshPalette.white} />
                 <Text style={styles.shareBtnText}>Share card</Text>
               </>
             )}

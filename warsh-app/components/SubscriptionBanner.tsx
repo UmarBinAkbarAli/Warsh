@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { useT } from "@i18n/index";
 import { useLanguage } from "@services/language";
 import { Alert, Linking, Pressable, StyleSheet, Text, View } from "react-native";
@@ -17,7 +17,7 @@ type SubscriptionBannerProps = {
 type Tone = {
   background: string;
   border: string;
-  icon: keyof typeof Ionicons.glyphMap;
+  icon: IconName;
   iconColor: string;
   title: string;
   body: string;
@@ -110,7 +110,7 @@ export function SubscriptionBanner({ state, activeUntil, onCtaPress }: Subscript
       accessibilityRole="alert"
     >
       <View style={[styles.top, rtl && styles.rtlRow]}>
-        <Ionicons name={tone.icon} size={20} color={tone.iconColor} style={styles.icon} />
+        <Icon name={tone.icon} size={20} color={tone.iconColor} style={styles.icon} />
         <View style={styles.copy}>
           <Text style={[styles.title, { color: tone.title }, rtl && styles.rtlText]}>
             {t(`subscriptionBanner.${state}Title`)}
@@ -132,7 +132,7 @@ export function SubscriptionBanner({ state, activeUntil, onCtaPress }: Subscript
             accessibilityLabel={ctaLabel}
           >
             <Text style={[styles.ctaLabel, { color: tone.ctaText }]}>{ctaLabel}</Text>
-            <Ionicons
+            <Icon
               name="open-outline"
               size={12}
               color={state === "on_hold" ? WarshPalette.ink : WarshPalette.parchment}

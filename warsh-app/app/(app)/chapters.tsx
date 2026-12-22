@@ -11,7 +11,7 @@ import {
 } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import Svg, { Circle } from "react-native-svg";
 import api from "@services/api";
 import { BottomSheetModal, SheetScrollView } from "@components/BottomSheetModal";
@@ -152,7 +152,7 @@ export default function ChaptersScreen() {
     if (tone === "done") {
       return (
         <View style={styles.doneDisc}>
-          <Ionicons name="checkmark" size={18} color={WarshPalette.sageDeep} />
+          <Icon name="checkmark" size={18} color={WarshPalette.sageDeep} />
         </View>
       );
     }
@@ -184,7 +184,7 @@ export default function ChaptersScreen() {
           ) : null}
         </Svg>
         {tone === "locked" ? (
-          <Ionicons name="lock-closed-outline" size={15} color={WarshPalette.lockedText} />
+          <Icon name="lock-closed-outline" size={15} color={WarshPalette.lockedText} />
         ) : (
           <Text style={styles.ringNumber}>{chapter.order}</Text>
         )}
@@ -236,7 +236,7 @@ export default function ChaptersScreen() {
           <Text style={styles.count}>{chapter.completedLessonCount}/{total}</Text>
         ) : null}
         {tone !== "locked" ? (
-          <Ionicons name="chevron-forward" size={20} color={WarshPalette.subtleBrown} />
+          <Icon name="chevron-forward" size={20} color={WarshPalette.subtleBrown} />
         ) : null}
       </Pressable>
     );
@@ -300,7 +300,7 @@ export default function ChaptersScreen() {
                   <Text style={styles.groupDone}>
                     {t("chapters.groupDone", { done: groupDone, total: members.length })}
                   </Text>
-                  <Ionicons name={open ? "chevron-up" : "chevron-down"} size={20} color={WarshPalette.subtleBrown} />
+                  <Icon name={open ? "chevron-up" : "chevron-down"} size={20} color={WarshPalette.subtleBrown} />
                 </Pressable>
                 {open ? <WebGrid gap={Spacing.sm}>{members.map(renderRow)}</WebGrid> : null}
               </View>
@@ -319,7 +319,7 @@ export default function ChaptersScreen() {
         <View>
           <View style={styles.handle} />
           <View style={styles.lockDisc}>
-            <Ionicons name="lock-closed-outline" size={26} color={WarshPalette.lockedText} />
+            <Icon name="lock-closed-outline" size={26} color={WarshPalette.lockedText} />
           </View>
           <Text style={styles.sheetTitle}>
             {t("chapters.lockedTitle", { count: lockedChapter?.order ?? 0 })}
@@ -362,11 +362,11 @@ export default function ChaptersScreen() {
               onPress={() => setJumpOpen(false)}
               style={styles.iconButton}
             >
-              <Ionicons name="close" size={22} color={WarshPalette.ink} />
+              <Icon name="close" size={22} color={WarshPalette.ink} />
             </Pressable>
           </View>
           <View style={styles.jumpInput}>
-            <Ionicons name="search" size={18} color={WarshPalette.subtleBrown} />
+            <Icon name="search-outline" size={18} color={WarshPalette.subtleBrown} />
             <TextInput
               value={jumpQuery}
               onChangeText={(value) => setJumpQuery(value.replace(/[^0-9]/g, ""))}

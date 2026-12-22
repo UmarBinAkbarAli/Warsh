@@ -1,6 +1,6 @@
 import { View, Text, StyleSheet, Pressable } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { BottomSheetModal } from "@components/BottomSheetModal";
 import { BrandButton } from "@components/BrandButton";
 import { requestNotificationPermission } from "@services/notifications";
@@ -38,7 +38,7 @@ export function NotificationPermissionModal({ visible, onGranted, onDismiss }: P
 
           {/* Bell icon */}
           <View style={styles.iconWrap}>
-            <Ionicons name="notifications-outline" size={36} color={WarshPalette.gold} />
+            <Icon name="notifications-outline" size={36} color={WarshPalette.gold} />
           </View>
 
           {/* Title */}

@@ -1,5 +1,5 @@
 import { ArabicText } from "@components/ArabicText";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { useT } from "@i18n/index";
 import { pickLocalized, type AppLanguage } from "@services/language";
 import { useState } from "react";
@@ -42,7 +42,6 @@ export type PathChapter = {
   lessons: PathLesson[];
 };
 
-type IconName = React.ComponentProps<typeof Ionicons>["name"];
 
 // The compact Android path keeps the current lesson in view with two nearby
 // lessons for context. Other platforms retain their existing three-item path.
@@ -227,7 +226,7 @@ export function ChapterPath({
             <Text style={styles.continueButtonTextAndroid}>
               {t("learn.continueLesson")}
             </Text>
-            <Ionicons
+            <Icon
               name={language === "ur" ? "arrow-back" : "arrow-forward"}
               size={18}
               color={WarshPalette.navy}
@@ -354,7 +353,7 @@ export function ChapterPath({
               count: compactAndroid ? regular.length : items.length,
             })}
           </Text>
-          <Ionicons
+          <Icon
             name="chevron-down"
             size={compactAndroid ? 14 : 16}
             color={WarshPalette.goldText}
@@ -416,7 +415,7 @@ function LessonRow({
           finished && !compactAndroid && styles.pictureDone,
         ]}
       >
-        <Ionicons
+        <Icon
           name={lessonIcon(lesson)}
           size={compactAndroid ? 20 : 24}
           color={compactAndroid ? WarshPalette.goldText : finished ? WarshPalette.sageDeep : WarshPalette.goldText}
@@ -480,7 +479,7 @@ function LessonRow({
                 : styles.actionOpen,
         ]}
       >
-        <Ionicons
+        <Icon
           name={
             rowLocked
               ? "lock-closed-outline"
@@ -556,7 +555,7 @@ function TestRow({
       accessibilityRole="button"
     >
       <View style={[styles.medal, compactAndroid && styles.medalAndroid]}>
-        <Ionicons
+        <Icon
           name={lesson.isCompleted ? "trophy-outline" : "ribbon-outline"}
           size={compactAndroid ? 20 : 26}
           color={compactAndroid ? WarshPalette.goldText : WarshPalette.navy}
@@ -584,7 +583,7 @@ function TestRow({
           compactAndroid && !lesson.isCompleted && !testLocked && styles.actionUpNext,
         ]}
       >
-        <Ionicons
+        <Icon
           name={
             lesson.isCompleted
               ? "checkmark"

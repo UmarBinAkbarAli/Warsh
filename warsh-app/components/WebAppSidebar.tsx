@@ -1,4 +1,4 @@
-import { Feather } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { usePathname, useRouter } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
@@ -9,7 +9,7 @@ import { Fonts, Radii, Spacing, WarshPalette, WebLayout, desktopFontSize } from 
 type NavItem = {
   /** i18n key — the same labels as the phone tab bar. */
   labelKey: string;
-  icon: keyof typeof Feather.glyphMap;
+  icon: IconName;
   href: string;
   active: (pathname: string) => boolean;
 };
@@ -17,7 +17,7 @@ type NavItem = {
 const NAV_ITEMS: NavItem[] = [
   {
     labelKey: "tabs.learn",
-    icon: "book-open",
+    icon: "book-outline",
     href: "/(app)/(tabs)",
     active: (path) =>
       path === "/" ||
@@ -27,25 +27,25 @@ const NAV_ITEMS: NavItem[] = [
   },
   {
     labelKey: "tabs.vocabulary",
-    icon: "layers",
+    icon: "layers-outline",
     href: "/(app)/(tabs)/vocabulary",
     active: (path) => path.includes("/vocabulary"),
   },
   {
     labelKey: "tabs.quran",
-    icon: "book",
+    icon: "book-closed-outline",
     href: "/(app)/(tabs)/quran",
     active: (path) => path.includes("/quran"),
   },
   {
     labelKey: "tabs.noor",
-    icon: "message-circle",
+    icon: "chatbubble-outline",
     href: "/(app)/(tabs)/chat",
     active: (path) => path.includes("/chat"),
   },
   {
     labelKey: "tabs.profile",
-    icon: "user",
+    icon: "person-outline",
     href: "/(app)/(tabs)/profile",
     active: (path) =>
       path.includes("/profile") ||
@@ -93,7 +93,7 @@ export function WebAppSidebar({ compact = false }: { compact?: boolean }) {
                 !selected && pressed && styles.navItemHovered,
               ]}
             >
-              <Feather
+              <Icon
                 name={item.icon}
                 size={19}
                 color={selected ? WarshPalette.white : WarshPalette.subtleBrown}
@@ -129,7 +129,7 @@ export function WebAppSidebar({ compact = false }: { compact?: boolean }) {
               </Text>
               <Text style={styles.footerMeta}>{t("webSidebar.meta")}</Text>
             </View>
-            <Feather name="settings" size={17} color={WarshPalette.subtleBrown} />
+            <Icon name="settings-outline" size={17} color={WarshPalette.subtleBrown} />
           </>
         )}
       </Pressable>

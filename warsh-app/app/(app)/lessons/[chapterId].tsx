@@ -12,7 +12,7 @@ import {
 } from "react-native";
 import { useFocusEffect, useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import api from "@services/api";
 import { ArabicText } from "@components/ArabicText";
 import { ScreenHeader } from "@components/ScreenHeader";
@@ -86,11 +86,11 @@ function lessonKindLabel(lesson: any, t: ReturnType<typeof useT>) {
   return key ? t(key) : "";
 }
 
-function lessonKindIcon(lesson: any): React.ComponentProps<typeof Ionicons>["name"] {
+function lessonKindIcon(lesson: any): IconName {
   return lesson.isConversationLab ? "chatbubbles-outline" : lessonTypeIcon(lesson.type);
 }
 
-function lessonTypeIcon(type: string): React.ComponentProps<typeof Ionicons>["name"] {
+function lessonTypeIcon(type: string): IconName {
   switch (type) {
     case "LISTENING":
     case "AUDIO_LESSON":
@@ -105,7 +105,7 @@ function lessonTypeIcon(type: string): React.ComponentProps<typeof Ionicons>["na
     case "VOCABULARY":
       return "book-outline";
     case "VERB_PATTERN":
-      return "code-slash-outline";
+      return "code-outline";
     default:
       return "school-outline";
   }
@@ -167,7 +167,7 @@ function LessonPreviewSheet({
 
           {/* Lesson type pill */}
           <View style={styles.typePill}>
-            <Ionicons name={lessonKindIcon(lesson)} size={14} color={WarshPalette.gold} />
+            <Icon name={lessonKindIcon(lesson)} size={14} color={WarshPalette.gold} />
             <Text style={styles.typePillText}>{lessonKindLabel(lesson, t)}</Text>
           </View>
 
@@ -180,17 +180,17 @@ function LessonPreviewSheet({
           {/* XP row */}
           <View style={styles.sheetMetaRow}>
             <View style={styles.sheetMetaItem}>
-              <Ionicons name="flash-outline" size={16} color={WarshPalette.gold} />
+              <Icon name="flash-outline" size={16} color={WarshPalette.gold} />
               <Text style={styles.sheetMetaText}>{t("chapter.xp", { count: lesson.xpReward })}</Text>
             </View>
             {lesson.isCompleted ? (
               <View style={styles.sheetMetaItem}>
-                <Ionicons name="checkmark-circle" size={16} color={WarshPalette.sage} />
+                <Icon name="checkmark-circle-outline" size={16} color={WarshPalette.sage} />
                 <Text style={[styles.sheetMetaText, { color: WarshPalette.sage }]}>{t("chapter.completedStatus")}</Text>
               </View>
             ) : skipped ? (
               <View style={styles.sheetMetaItem}>
-                <Ionicons name="play-skip-forward-outline" size={16} color={WarshPalette.subtleBrown} />
+                <Icon name="play-skip-forward-outline" size={16} color={WarshPalette.subtleBrown} />
                 <Text style={[styles.sheetMetaText, { color: WarshPalette.subtleBrown }]}>{t("chapter.skippedStatus")}</Text>
               </View>
             ) : null}
@@ -312,7 +312,7 @@ export default function ChapterScreen() {
         {/* A title, the reason, and two ways on: retry (a network failure
             may clear) and All chapters (a locked or missing chapter won't). */}
         <View style={styles.errorScreen}>
-          <Ionicons name="alert-circle-outline" size={40} color={WarshPalette.subtleBrown} accessibilityElementsHidden importantForAccessibility="no" />
+          <Icon name="alert-circle-outline" size={40} color={WarshPalette.subtleBrown} />
           <Text style={styles.errorTitle} accessibilityRole="header">{t("chapter.errorTitle")}</Text>
           <Text style={styles.errorText}>{error ?? t("chapter.notFound")}</Text>
           <View style={styles.errorActions}>
@@ -417,7 +417,7 @@ export default function ChapterScreen() {
                 <View style={[styles.androidLessonCardTop, isUrduUi && styles.androidLessonCardTopRtl]}>
                   <View style={[styles.androidLessonIndex, done && styles.androidLessonIndexDone, upNext && styles.androidLessonIndexUpNext]}>
                     {done ? (
-                      <Ionicons name="checkmark" size={15} color={WarshPalette.sageDeep} />
+                      <Icon name="checkmark" size={15} color={WarshPalette.sageDeep} />
                     ) : (
                       <Text style={[styles.androidLessonIndexText, upNext && styles.androidLessonIndexTextUpNext]}>{idx + 1}</Text>
                     )}
@@ -447,7 +447,7 @@ export default function ChapterScreen() {
                       )}
                     </Text>
                   </View>
-                  <Ionicons
+                  <Icon
                     name={done ? "checkmark-circle-outline" : isUrduUi ? "chevron-back" : "chevron-forward"}
                     size={18}
                     color={done ? WarshPalette.sageDeep : WarshPalette.subtleBrown}
@@ -462,7 +462,7 @@ export default function ChapterScreen() {
                   <View style={styles.lessonCardTop}>
                     <View style={[styles.lessonIndex, upNext && styles.lessonIndexUpNext]}>
                       {done ? (
-                        <Ionicons name="checkmark" size={14} color={WarshPalette.sage} />
+                        <Icon name="checkmark" size={14} color={WarshPalette.sage} />
                       ) : (
                         <Text style={[styles.lessonIndexText, upNext && styles.lessonIndexTextUpNext]}>{idx + 1}</Text>
                       )}
@@ -475,14 +475,14 @@ export default function ChapterScreen() {
                         </ArabicText>
                       ) : null}
                       <View style={styles.lessonMeta}>
-                        <Ionicons name={lessonKindIcon(lesson)} size={12} color={WarshPalette.gold} />
+                        <Icon name={lessonKindIcon(lesson)} size={12} color={WarshPalette.gold} />
                         <Text style={styles.lessonMetaText}>{lessonKindLabel(lesson, t)}</Text>
                         <Text style={styles.lessonMetaDot}>·</Text>
                         <Text style={styles.lessonMetaText}>{t("chapter.xp", { count: lesson.xpReward })}</Text>
                       </View>
                     </View>
-                    <Ionicons
-                      name={done ? "checkmark-circle" : "chevron-forward"}
+                    <Icon
+                      name={done ? "checkmark-circle-outline" : "chevron-forward"}
                       size={20}
                       color={done ? WarshPalette.sage : WarshPalette.subtleBrown}
                     />
@@ -518,7 +518,7 @@ export default function ChapterScreen() {
             androidMinimal && chapterTest.isLocked && styles.androidChapterTestIconLocked,
             androidMinimal && chapterTest.isCompleted && styles.androidChapterTestIconCompleted,
           ]}>
-            <Ionicons
+            <Icon
               name={chapterTest.isCompleted ? "trophy-outline" : chapterTest.isLocked ? "lock-closed-outline" : "clipboard-outline"}
               size={androidMinimal ? 16 : 20}
               color={chapterTest.isLocked ? WarshPalette.goldText : chapterTest.isCompleted ? WarshPalette.sageDeep : WarshPalette.navy}
@@ -539,8 +539,8 @@ export default function ChapterScreen() {
             </Text>
           </View>
           {!chapterTest.isLocked ? (
-            <Ionicons
-              name={chapterTest.isCompleted ? "checkmark-circle" : isUrduUi ? "chevron-back" : "chevron-forward"}
+            <Icon
+              name={chapterTest.isCompleted ? "checkmark-circle-outline" : isUrduUi ? "chevron-back" : "chevron-forward"}
               size={20}
               color={chapterTest.isCompleted ? WarshPalette.sage : androidMinimal ? WarshPalette.subtleBrown : WarshPalette.white}
             />
@@ -604,7 +604,7 @@ export default function ChapterScreen() {
           accessibilityRole="alert"
           style={[styles.savedNote, desktopWeb && styles.savedNoteWeb, { bottom: insets.bottom + Spacing.xl }]}
         >
-          <Ionicons name="checkmark" size={20} color={WarshPalette.parchment} />
+          <Icon name="checkmark" size={20} color={WarshPalette.parchment} />
           <Text style={styles.savedNoteText}>{t("player.leaveSavedNote")}</Text>
           <Pressable
             accessibilityRole="button"

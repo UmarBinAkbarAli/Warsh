@@ -12,7 +12,7 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Image } from "expo-image";
 import api from "@services/api";
 import { useTranslationLanguage, pickTranslation } from "@services/language";
@@ -119,7 +119,7 @@ export default function MyWordsScreen() {
           </View>
           {/* Right: icons + badge */}
           <View style={styles.wordRight}>
-            <Ionicons
+            <Icon
               name="volume-medium-outline"
               size={18}
               color={WarshPalette.gold}

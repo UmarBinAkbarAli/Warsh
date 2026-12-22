@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 
 import { useT } from "@i18n/index";
@@ -35,7 +35,7 @@ export function TranslationPeek({ translation, onPress }: { translation: QuranTr
       accessibilityLabel={t("quran.translation.peekTitle", { name: t(NAME_KEY[translation]) })}
       style={[styles.peek, rtl && styles.rowRtl]}
     >
-      <Ionicons name="language-outline" size={18} color={WarshPalette.sageDeep} />
+      <Icon name="language-outline" size={18} color={WarshPalette.sageDeep} />
       <View style={styles.peekCopy}>
         <Text style={[styles.peekTitle, rtl && styles.textRtl]} numberOfLines={1}>
           {t("quran.translation.peekTitle", { name: t(NAME_KEY[translation]) })}
@@ -44,7 +44,7 @@ export function TranslationPeek({ translation, onPress }: { translation: QuranTr
           {t("quran.translation.peekSub")}
         </Text>
       </View>
-      <Ionicons name="chevron-down" size={18} color={Colors.text.muted} />
+      <Icon name="chevron-down" size={18} color={Colors.text.muted} />
     </Pressable>
   );
 }

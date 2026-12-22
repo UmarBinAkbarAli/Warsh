@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { useState, type ReactNode } from "react";
 import { Pressable, StyleSheet, Switch, Text, useWindowDimensions, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -67,7 +67,7 @@ export function QuranSettingsSheet({ visible, onClose }: { visible: boolean; onC
       <View style={styles.headRow}>
         <Text style={styles.title}>{t("quran.settings.title")}</Text>
         <Pressable onPress={onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.close")}>
-          <Ionicons name="close" size={22} color={WarshPalette.subtleBrown} />
+          <Icon name="close" size={22} color={WarshPalette.subtleBrown} />
         </Pressable>
       </View>
 
@@ -160,7 +160,7 @@ export function QuranSettingsSheet({ visible, onClose }: { visible: boolean; onC
           accessibilityState={{ expanded: aboutOpen }}
         >
           <Text style={styles.aboutText}>{t("quran.settings.about")}</Text>
-          <Ionicons name={aboutOpen ? "chevron-down" : "chevron-forward"} size={18} color={WarshPalette.navy} />
+          <Icon name={aboutOpen ? "chevron-down" : "chevron-forward"} size={18} color={WarshPalette.navy} />
         </Pressable>
         {aboutOpen ? <Text style={styles.sources}>{t("quran.settings.sources")}</Text> : null}
       </SheetScrollView>

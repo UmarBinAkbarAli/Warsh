@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { useEffect, useState, type ReactNode } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -72,7 +72,7 @@ export function LanguageChoiceSheet({
               accessibilityRole="button"
               accessibilityLabel={t("common.close")}
             >
-              <Ionicons name="close" size={22} color={WarshPalette.subtleBrown} />
+              <Icon name="close" size={22} color={WarshPalette.subtleBrown} />
             </Pressable>
           </View>
           <Text style={styles.body}>{body}</Text>

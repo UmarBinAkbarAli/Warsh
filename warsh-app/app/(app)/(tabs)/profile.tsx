@@ -3,7 +3,7 @@ import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View } from
 import type { DimensionValue } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import api from "@services/api";
 import { useAuth } from "@hooks/useAuth";
 import { useLanguage } from "@services/language";
@@ -14,7 +14,7 @@ import { useT } from "@i18n/index";
 import { useWebLayout, useWebPageStyle } from "@components/WebPage";
 
 // You tab, redesigned on the Claude Design canvas (owner-approved 2026-10-22).
-// Icon rules for this screen: Ionicons outline only, 16 inline / 20 in cards /
+// Icon rules for this screen: `Icon` outline only, 16 inline / 20 in cards /
 // 22 for header actions; gold-text on light surfaces, sage-deep only for "done",
 // subtle brown for meta. Log out lives in Settings.
 
@@ -88,7 +88,7 @@ export default function ProfileScreen() {
             onPress={() => router.push("/(app)/share-stats")}
             style={styles.iconButton}
           >
-            <Ionicons name="share-social-outline" size={22} color={Theme.WarshPalette.navy} />
+            <Icon name="share-social-outline" size={22} color={Theme.WarshPalette.navy} />
           </Pressable>
           <Pressable
             accessibilityRole="button"
@@ -96,7 +96,7 @@ export default function ProfileScreen() {
             onPress={() => router.push("/(app)/settings")}
             style={styles.iconButton}
           >
-            <Ionicons name="settings-outline" size={22} color={Theme.WarshPalette.navy} />
+            <Icon name="settings-outline" size={22} color={Theme.WarshPalette.navy} />
           </Pressable>
         </View>
       </View>
@@ -113,7 +113,7 @@ export default function ProfileScreen() {
             hitSlop={6}
           >
             <Text style={styles.userName} numberOfLines={1}>{displayName}</Text>
-            <Ionicons name="create-outline" size={16} color={Theme.WarshPalette.goldText} />
+            <Icon name="create-outline" size={16} color={Theme.WarshPalette.goldText} />
           </Pressable>
           {memberSince ? (
             <Text style={styles.memberSince}>{t("profile.memberSince", { date: memberSince })}</Text>
@@ -126,7 +126,7 @@ export default function ProfileScreen() {
             hitSlop={6}
           >
             <Text style={styles.subPillText} numberOfLines={1}>{subPill}</Text>
-            <Ionicons name="chevron-forward" size={16} color={Theme.WarshPalette.goldText} />
+            <Icon name="chevron-forward" size={16} color={Theme.WarshPalette.goldText} />
           </Pressable>
           ) : null}
         </View>
@@ -147,7 +147,7 @@ export default function ProfileScreen() {
         </View>
         {freezes > 0 ? (
           <View style={styles.freezeRow}>
-            <Ionicons name="shield-checkmark-outline" size={16} color={Theme.WarshPalette.sageDeep} />
+            <Icon name="shield-checkmark-outline" size={16} color={Theme.WarshPalette.sageDeep} />
             <Text style={styles.freezeText}>
               {t("profile.freezeCount", { count: freezes, suffix: freezes === 1 ? "" : "s" })}
             </Text>
@@ -171,7 +171,7 @@ export default function ProfileScreen() {
                   day.done ? styles.weekDotDone : day.today ? styles.weekDotToday : styles.weekDotFuture,
                 ]}
               >
-                {day.done ? <Ionicons name="checkmark" size={16} color={Theme.WarshPalette.white} /> : null}
+                {day.done ? <Icon name="checkmark" size={16} color={Theme.WarshPalette.white} /> : null}
               </View>
             </View>
           );
@@ -251,20 +251,20 @@ export default function ProfileScreen() {
             hitSlop={6}
           >
             <Text style={styles.seeAllText}>{t("profile.seeAllMilestones", { count: earned.length })}</Text>
-            <Ionicons name="chevron-forward" size={16} color={Theme.WarshPalette.goldText} />
+            <Icon name="chevron-forward" size={16} color={Theme.WarshPalette.goldText} />
           </Pressable>
         ) : null}
       </View>
       <View style={styles.badgeRow}>
         {earned.slice(-(next ? 4 : 5)).map((a) => (
           <View key={a.key} style={styles.badge}>
-            <Ionicons name={a.icon as any} size={20} color={Theme.WarshPalette.goldText} />
+            <Icon name={a.icon as IconName} size={20} color={Theme.WarshPalette.goldText} />
             <ArabicText size="sm" style={styles.badgeTitle}>{a.title}</ArabicText>
           </View>
         ))}
         {next ? (
           <View style={[styles.badge, styles.badgeNext]}>
-            <Ionicons name={next.icon as any} size={20} color={Theme.WarshPalette.subtleBrown} />
+            <Icon name={next.icon as IconName} size={20} color={Theme.WarshPalette.subtleBrown} />
             <ArabicText size="sm" style={styles.badgeTitle}>{next.title}</ArabicText>
           </View>
         ) : null}
@@ -312,7 +312,7 @@ export default function ProfileScreen() {
         hitSlop={6}
       >
         <Text style={styles.noorLinkText}>{reviewNudge ? t("profile.noorReviewCta") : t("profile.noorAskCta")}</Text>
-        <Ionicons name="chevron-forward" size={16} color={Theme.WarshPalette.gold} />
+        <Icon name="chevron-forward" size={16} color={Theme.WarshPalette.gold} />
       </Pressable>
     </View>
   ) : null;

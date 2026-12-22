@@ -8,7 +8,7 @@ import {
   View,
   ViewStyle,
 } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 
 import { useLanguage } from "@services/language";
 import { Fonts, FontSizes, Radii, Spacing, WarshPalette } from "../constants/theme";
@@ -54,7 +54,7 @@ export function AuthInput({ secure = false, containerStyle, error, ...props }: A
           accessibilityRole="button"
           accessibilityLabel={visible ? "Hide password" : "Show password"}
         >
-          <Ionicons
+          <Icon
             name={visible ? "eye-off-outline" : "eye-outline"}
             size={20}
             color={WarshPalette.subtleBrown}

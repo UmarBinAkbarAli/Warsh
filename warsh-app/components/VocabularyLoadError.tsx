@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { useLanguage } from "@services/language";
 import { useT } from "@i18n/index";
@@ -17,7 +17,7 @@ export function VocabularyLoadError({ kind, onRetry }: {
     <ScrollView keyboardShouldPersistTaps="handled" keyboardDismissMode="on-drag"
       contentContainerStyle={styles.content}>
       <View style={styles.badge}>
-        <Ionicons name={symbols[kind === "missing" ? "word" : kind]} size={24} color={WarshPalette.goldText} />
+        <Icon name={symbols[kind === "missing" ? "word" : kind]} size={24} color={WarshPalette.goldText} />
       </View>
       <Text accessibilityRole="alert" style={[styles.title, urdu && styles.urduTitle]}>{t(`vocabulary.failure.${kind}`)}</Text>
       <Text style={[styles.hint, urdu && styles.urduHint]}>{t(kind === "missing" ? "vocabulary.missingHelp" : "vocabulary.retryHelp")}</Text>

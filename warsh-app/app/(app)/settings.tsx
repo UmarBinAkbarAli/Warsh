@@ -16,7 +16,7 @@ import * as Application from "expo-application";
 import Constants from "expo-constants";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import { Colors, FontSizes, Fonts, LineHeights, Radii, Spacing, WarshPalette, WarshAlpha } from "../../constants/theme";
 import api, { WEB_BASE_URL, updateUserProfile, deleteAccount } from "@services/api";
 import { useAuthStore } from "@stores/authStore";
@@ -118,7 +118,7 @@ function SettingRow({
     <View style={styles.row}>
       {icon ? (
         <View style={styles.rowIcon}>
-          <Ionicons name={icon as any} size={18} color={danger ? WarshPalette.wrongText : WarshPalette.sage} />
+          <Icon name={icon as IconName} size={18} color={danger ? WarshPalette.wrongText : WarshPalette.sage} />
         </View>
       ) : null}
       <View style={styles.rowLabel}>
@@ -126,7 +126,7 @@ function SettingRow({
         {sublabel ? <Text style={styles.rowSub}>{sublabel}</Text> : null}
       </View>
       {right ?? null}
-      {showChevron ? <Ionicons name="chevron-forward" size={16} color={WarshPalette.subtleBrown} /> : null}
+      {showChevron ? <Icon name="chevron-forward" size={16} color={WarshPalette.subtleBrown} /> : null}
     </View>
   );
 
@@ -624,7 +624,7 @@ export default function SettingsScreen() {
                   style={[styles.languageChoice, selected ? styles.languageChoiceSelected : null]}
                 >
                   <View style={[styles.choiceIcon, selected ? styles.choiceIconSelected : null]}>
-                    <Ionicons name={selected ? "checkmark" : "book-outline"} size={21} color={selected ? WarshPalette.white : WarshPalette.subtleBrown} />
+                    <Icon name={selected ? "checkmark" : "book-outline"} size={21} color={selected ? WarshPalette.white : WarshPalette.subtleBrown} />
                   </View>
                   <View style={styles.choiceCopy}>
                     <Text style={[styles.choiceTitle, selected ? styles.choiceTitleSelected : null]}>
@@ -668,7 +668,7 @@ export default function SettingsScreen() {
       >
         {Platform.OS === "android" ? (
           <View style={styles.deleteNote}>
-            <Ionicons name="information-circle-outline" size={20} color={WarshPalette.goldText} />
+            <Icon name="information-circle-outline" size={20} color={WarshPalette.goldText} />
             <Text style={styles.deleteNoteText}>
               {t("settings.deletePlayNote")}{" "}
               <Text

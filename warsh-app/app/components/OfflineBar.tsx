@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Animated, StyleSheet, Text } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import api from "@services/api";
 import { FontSizes, Fonts, Spacing, WarshPalette } from "../../constants/theme";
 
@@ -69,8 +69,8 @@ export function OfflineBar() {
 
   return (
     <Animated.View style={[styles.bar, { transform: [{ translateY }] }]}>
-      <Ionicons
-        name="wifi-outline"
+      <Icon
+        name="wifi-off-outline"
         size={14}
         color={WarshPalette.white}
         style={styles.icon}

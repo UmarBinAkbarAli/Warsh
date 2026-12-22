@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Platform, ScrollView, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Colors, FontSizes, Fonts, LineHeights, Radii, Spacing, WarshPalette, WarshAlpha } from "../../constants/theme";
 import api from "@services/api";
 import { useT } from "@i18n/index";
@@ -71,7 +71,7 @@ export default function StreakDetailScreen() {
       >
         {/* Hero */}
         <View style={styles.heroSection}>
-          <Ionicons name="flame-outline" size={40} color={WarshPalette.gold} accessibilityElementsHidden importantForAccessibility="no" />
+          <Icon name="flame-outline" size={40} color={WarshPalette.gold} />
           <Text style={styles.heroNumber}>{loading ? "—" : currentStreak}</Text>
           <Text style={styles.heroSubtitle}>day streak</Text>
         </View>
@@ -113,7 +113,7 @@ export default function StreakDetailScreen() {
                     achieved ? styles.milestoneRowAchieved : null,
                   ]}
                 >
-                  <Ionicons name="flame-outline" size={18} color={achieved ? WarshPalette.gold : WarshPalette.subtleBrown} style={styles.milestoneEmoji} />
+                  <Icon name="flame-outline" size={18} color={achieved ? WarshPalette.gold : WarshPalette.subtleBrown} style={styles.milestoneEmoji} />
                   <Text style={[styles.milestoneLabel, achieved ? styles.milestoneLabelAchieved : null]}>
                     {m.days} day streak
                   </Text>

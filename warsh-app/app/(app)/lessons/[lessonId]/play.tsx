@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { ActivityIndicator, Animated, BackHandler, Modal, PanResponder, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, TextStyle, useWindowDimensions, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { Image } from "expo-image";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -1292,7 +1292,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         {!isAnswered && (exType(currentExercise ?? {}) === "BUILD_SENTENCE" || exType(currentExercise ?? {}) === "WORD_ORDER") ? (
           <View style={styles.tileNote}>
             {exType(currentExercise ?? {}) === "WORD_ORDER" ? (
-              <Ionicons name="arrow-back" size={14} color={WarshPalette.subtleBrown} />
+              <Icon name="arrow-back" size={14} color={WarshPalette.subtleBrown} />
             ) : null}
             <Text style={styles.tileNoteText}>
               {exType(currentExercise ?? {}) === "WORD_ORDER" ? t("player.wordOrderNote") : t("player.buildSentenceNote")}
@@ -1446,7 +1446,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         </ScrollView>
         {!isAnswered && pairs.length > 0 ? (
           <View style={styles.matchCount}>
-            <Ionicons name="checkmark" size={16} color={WarshPalette.sageDeep} />
+            <Icon name="checkmark" size={16} color={WarshPalette.sageDeep} />
             <Text style={styles.matchCountText}>
               {t("player.pairsMatched", { count: Object.keys(selectedMap).length, total: pairs.length })}
             </Text>
@@ -1631,7 +1631,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             onPress={requestExit}
             style={styles.backButton}
           >
-            <Ionicons name="close" size={24} color={WarshPalette.ink} />
+            <Icon name="close" size={24} color={WarshPalette.ink} />
           </Pressable>
           <View
             accessibilityRole="progressbar"
@@ -1750,7 +1750,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           <Pressable style={StyleSheet.absoluteFill} onPress={() => setShowExitConfirm(false)} />
           <View style={styles.exitDialog} accessibilityRole="alert">
             <View style={styles.exitIcon}>
-              <Ionicons name="log-out-outline" size={26} color={WarshPalette.parchment} />
+              <Icon name="log-out-outline" size={26} color={WarshPalette.parchment} />
             </View>
             <Text style={styles.exitTitle}>{lab ? t("lab.leaveTitle") : t("player.leaveLessonTitle")}</Text>
             <Text style={styles.exitBody}>
@@ -1827,7 +1827,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             onPress={requestExit}
             style={styles.backButton}
           >
-            <Ionicons name="close" size={24} color={WarshPalette.ink} />
+            <Icon name="close" size={24} color={WarshPalette.ink} />
           </Pressable>
           <View style={styles.practiceProgressWrap}>{renderProgressBar()}</View>
           <View style={styles.backButtonSpacer} />
@@ -2035,7 +2035,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             onPress={() => leaveLesson(false)}
             style={styles.backButton}
           >
-            <Ionicons name="close" size={24} color={WarshPalette.ink} />
+            <Icon name="close" size={24} color={WarshPalette.ink} />
           </Pressable>
         </View>
         <ScrollView
@@ -2045,7 +2045,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         >
           <View style={styles.retryCard}>
             <View style={styles.retryIcon}>
-              <Ionicons name="refresh" size={24} color={WarshPalette.wrongBorder} />
+              <Icon name="refresh-outline" size={24} color={WarshPalette.wrongBorder} />
             </View>
             <View style={styles.retryCardText}>
               <Text style={styles.retryHeading} accessibilityRole="header">{t("player.retryTitle")}</Text>
@@ -2146,7 +2146,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           onPress={currentBeat === 1 ? () => leaveLesson(false) : requestExit}
           style={styles.backButton}
         >
-          <Ionicons name="close" size={24} color={WarshPalette.ink} />
+          <Icon name="close" size={24} color={WarshPalette.ink} />
         </Pressable>
         {renderStepDots(currentBeat - 1, LESSON_BEATS)}
         <View style={styles.backButtonSpacer} />
@@ -2212,7 +2212,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           <View style={styles.completionCornerBottom} />
           <View style={styles.celebrateRingOuter}>
             <View style={styles.celebrateRingInner}>
-              <Ionicons name="checkmark" size={44} color={WarshPalette.parchment} />
+              <Icon name="checkmark" size={44} color={WarshPalette.parchment} />
             </View>
           </View>
           <Text style={styles.celebrateTitle} accessibilityRole="header">
@@ -2248,7 +2248,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           ) : null}
           {completionResult && !completionResult.streakCelebration ? (
             <View style={styles.streakSafeRow}>
-              <Ionicons name="flame-outline" size={14} color={WarshPalette.gold} />
+              <Icon name="flame-outline" size={14} color={WarshPalette.gold} />
               <Text style={styles.streakSafeText}>{t("player.streakAlreadySafe")}</Text>
             </View>
           ) : null}
@@ -2324,7 +2324,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         {renderStepDots(index, total)}
         <View style={styles.streakStepBody}>
           <View style={styles.streakFlameCircle}>
-            <Ionicons name="flame-outline" size={56} color={WarshPalette.gold} />
+            <Icon name="flame-outline" size={56} color={WarshPalette.gold} />
           </View>
           <Text style={styles.streakStepNumber}>{streak}</Text>
           <Text style={styles.streakStepLabel} accessibilityRole="header">{t("player.completionStreak")}</Text>
@@ -2455,7 +2455,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
               onPress={requestExit}
               style={styles.backButton}
             >
-              <Ionicons name="close" size={24} color={WarshPalette.ink} />
+              <Icon name="close" size={24} color={WarshPalette.ink} />
             </Pressable>
             <View
               style={styles.spProgressTrack}
@@ -2468,7 +2468,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           </View>
           <View style={styles.spMetaRow}>
             <View style={styles.spChip}>
-              <Ionicons name="mic-outline" size={13} color={WarshPalette.sageDeep} />
+              <Icon name="mic-outline" size={13} color={WarshPalette.sageDeep} />
               <Text style={styles.spChipText}>{t("player.speaking")}</Text>
             </View>
             <Text style={styles.spMetaText}>{t("player.phrasesLearnedCount", { current: spPhraseIdx, total })}</Text>
@@ -2594,12 +2594,12 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             onPress={requestExit}
             style={styles.backButton}
           >
-            <Ionicons name="close" size={24} color={WarshPalette.ink} />
+            <Icon name="close" size={24} color={WarshPalette.ink} />
           </Pressable>
         </View>
         <View style={styles.dialogueHeader}>
           <View style={styles.dialogueHeaderIcon}>
-            <Ionicons name="chatbubble-outline" size={16} color={WarshPalette.sageDeep} />
+            <Icon name="chatbubble-outline" size={16} color={WarshPalette.sageDeep} />
           </View>
           <Text style={styles.dialogueTitle} accessibilityRole="header">{t("player.miniDialogue")}</Text>
         </View>

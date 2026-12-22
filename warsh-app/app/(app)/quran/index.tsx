@@ -1,4 +1,4 @@
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { useRouter } from "expo-router";
 import { useMemo, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
@@ -148,7 +148,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
             accessibilityRole="button"
             accessibilityLabel={t("common.back")}
           >
-            <Ionicons name="chevron-back" size={24} color={WarshPalette.navy} />
+            <Icon name="chevron-back" size={24} color={WarshPalette.navy} />
             <Text style={styles.title}>{t("quran.title")}</Text>
           </Pressable>
         )}
@@ -163,7 +163,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
             accessibilityRole="button"
             accessibilityLabel={t("common.search")}
           >
-            <Ionicons name={searching ? "close" : "search"} size={22} color={WarshPalette.navy} />
+            <Icon name={searching ? "close" : "search-outline"} size={22} color={WarshPalette.navy} />
           </Pressable>
           <Pressable
             onPress={() => setSettingsOpen(true)}
@@ -171,7 +171,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
             accessibilityRole="button"
             accessibilityLabel={t("quran.settings.title")}
           >
-            <Ionicons name="options-outline" size={22} color={WarshPalette.navy} />
+            <Icon name="options-outline" size={22} color={WarshPalette.navy} />
           </Pressable>
         </View>
       </View>
@@ -200,7 +200,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
             {searching ? (
               <View style={styles.searchRow}>
                 <View style={styles.searchField}>
-                  <Ionicons name="search" size={18} color={WarshPalette.subtleBrown} />
+                  <Icon name="search-outline" size={18} color={WarshPalette.subtleBrown} />
                   <TextInput
                     value={query}
                     onChangeText={setQuery}
@@ -226,14 +226,14 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
                 style={({ pressed }) => [styles.continueStrip, pressed && styles.pressed]}
                 accessibilityRole="button"
               >
-                <Ionicons name="bookmark" size={18} color={WarshPalette.parchment} />
+                <Icon name="bookmark" size={18} color={WarshPalette.parchment} />
                 <View style={styles.continueCopy}>
                   <Text style={styles.continueLabel}>{t("quran.continueReading")}</Text>
                   <Text style={styles.continueValue}>
                     {t("quran.surahPage", { surah: lastChapter.en, page: lastPage })}
                   </Text>
                 </View>
-                <Ionicons name="arrow-forward" size={18} color={WarshPalette.white} />
+                <Icon name="arrow-forward" size={18} color={WarshPalette.white} />
               </Pressable>
             ) : null}
 
@@ -263,7 +263,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
           tab === "bookmarks" && !searching ? (
             <View style={styles.emptyState}>
               <View style={styles.emptyIcon}>
-                <Ionicons name="bookmark-outline" size={28} color={WarshPalette.goldText} />
+                <Icon name="bookmark-outline" size={28} color={WarshPalette.goldText} />
               </View>
               <Text style={styles.emptyTitle}>{t("quran.noBookmarksTitle")}</Text>
               <Text style={styles.emptyBody}>{t("quran.noBookmarks")}</Text>
@@ -289,7 +289,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
           >
             <View style={styles.badge}>
               {item.bookmarkAyah ? (
-                <Ionicons name="bookmark" size={16} color={WarshPalette.goldText} />
+                <Icon name="bookmark" size={16} color={WarshPalette.goldText} />
               ) : (
                 <Text style={styles.badgeText}>{item.badge}</Text>
               )}
@@ -318,7 +318,7 @@ export default function QuranIndexScreen({ isTab = false }: { isTab?: boolean })
               accessibilityRole="button"
               accessibilityLabel={t("quran.removeBookmark", { surah: item.title, page: item.page })}
             >
-              <Ionicons name="trash-outline" size={20} color={WarshPalette.subtleBrown} />
+              <Icon name="trash-outline" size={20} color={WarshPalette.subtleBrown} />
             </Pressable>
           ) : null}
           </View>

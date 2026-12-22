@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ActivityIndicator, Platform, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon, type IconName } from "@components/Icon";
 import api from "@services/api";
 import { ArabicText } from "@components/ArabicText";
 import { ScreenHeader } from "@components/ScreenHeader";
@@ -80,7 +80,7 @@ export default function MilestonesScreen() {
             {earned.map((a) => (
               <View key={a.key} style={[styles.card, styles.cardEarned]}>
                 <View style={styles.iconWrap}>
-                  <Ionicons name={a.icon as any} size={28} color={WarshPalette.gold} />
+                  <Icon name={a.icon as IconName} size={28} color={WarshPalette.gold} />
                 </View>
                 <View style={styles.cardBody}>
                   <ArabicText size="sm" style={styles.cardTitle}>{a.title}</ArabicText>
@@ -101,7 +101,7 @@ export default function MilestonesScreen() {
             {remaining.map((a) => (
               <View key={a.key} style={[styles.card, styles.cardLocked]}>
                 <View style={[styles.iconWrap, styles.iconWrapLocked]}>
-                  <Ionicons name={a.icon as any} size={28} color={WarshPalette.subtleBrown} />
+                  <Icon name={a.icon as IconName} size={28} color={WarshPalette.subtleBrown} />
                 </View>
                 <View style={styles.cardBody}>
                   <ArabicText size="sm" style={styles.cardTitleLocked}>{a.title}</ArabicText>

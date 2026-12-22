@@ -1,4 +1,3 @@
-import { Feather, Ionicons } from "@expo/vector-icons";
 import * as Sentry from "@sentry/react-native";
 import { initSentry } from "@services/sentry";
 import { useFonts } from "expo-font";
@@ -89,11 +88,6 @@ class ErrorBoundary extends Component<
 
 function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
-    // Icon fonts must be bundled explicitly so they resolve on the web
-    // export; without this @expo/vector-icons 404s on web and every glyph
-    // renders as a missing-glyph square.
-    ...Feather.font,
-    ...Ionicons.font,
     "Inter-Regular": require("../assets/fonts/Inter-Regular.ttf"),
     "Inter-Medium": require("../assets/fonts/Inter-Medium.ttf"),
     "Inter-SemiBold": require("../assets/fonts/Inter-SemiBold.ttf"),

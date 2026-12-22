@@ -14,6 +14,7 @@ import { Image } from "expo-image";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useFocusEffect } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { PlayButton } from "@components/PlayButton";
 import { Colors, FontSizes, Fonts, LineHeights, Radii, Spacing, WarshPalette } from "../../../constants/theme";
@@ -110,7 +111,7 @@ export default function TopicDetailScreen() {
           placeholder={t("vocabulary.searchWithinTopic")}
           mode="outlined"
           dense
-          left={<TextInput.Icon icon="magnify" />}
+          left={<TextInput.Icon icon={({ size, color }) => <Icon name="search-outline" size={size} color={color} />} />}
           style={[styles.searchInput, { backgroundColor: Colors.bg.surface }]}
         />
       </View>

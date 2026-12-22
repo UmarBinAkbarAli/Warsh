@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 
 import { useT } from "@i18n/index";
 import { getStreakWeek } from "@services/streakWeek";
@@ -32,7 +32,7 @@ export function StreakWeekRow({ streak, lastActiveDate, showUpcoming = false }: 
             accessibilityLabel={`${label}${isDone ? `, ${t("streak.dayDone")}` : ""}`}
           >
             <View style={[styles.circle, isDone ? styles.circleDone : null, isToday && !isDone ? styles.circleToday : null, isUpcoming ? styles.circleUpcoming : null]}>
-              {isDone ? <Ionicons name="checkmark" size={16} color={WarshPalette.parchment} /> : isUpcoming ? null : <View style={styles.dot} />}
+              {isDone ? <Icon name="checkmark" size={16} color={WarshPalette.parchment} /> : isUpcoming ? null : <View style={styles.dot} />}
             </View>
             <Text style={[styles.label, isToday ? styles.labelToday : null]}>{label}</Text>
           </View>

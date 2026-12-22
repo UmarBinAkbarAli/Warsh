@@ -13,7 +13,7 @@ import {
 import { useRouter } from "expo-router";
 import { useFocusEffect } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
+import { Icon } from "@components/Icon";
 import { ArabicText } from "@components/ArabicText";
 import { getCore500Overview, getApiErrorMessage } from "@services/api";
 import { useT } from "@i18n/index";
@@ -203,7 +203,7 @@ export default function Core500Screen() {
                 ]}
               >
                 {set.completed ? (
-                  <Ionicons name="checkmark" size={16} color={WarshPalette.white} />
+                  <Icon name="checkmark" size={16} color={WarshPalette.white} />
                 ) : (
                   <Text
                     style={[
@@ -238,7 +238,7 @@ export default function Core500Screen() {
                 </Text>
               </View>
 
-              <Ionicons
+              <Icon
                 name={set.unlocked ? "chevron-forward" : "lock-closed-outline"}
                 size={18}
                 color={set.unlocked ? WarshPalette.goldDeep : WarshPalette.disabledIcon}
@@ -257,7 +257,7 @@ export default function Core500Screen() {
               {t("core500.wordsYouKnowSub", { count: overview.knownCount })}
             </Text>
           </View>
-          <Ionicons name="chevron-forward" size={18} color={WarshPalette.goldDeep} />
+          <Icon name="chevron-forward" size={18} color={WarshPalette.goldDeep} />
         </Pressable>
       </ScrollView>
     </View>
