@@ -32,6 +32,7 @@ import { DAILY_UNIT_MINUTES, STREAK_GOAL_OPTIONS } from "../../constants/commitm
 import { useT } from "@i18n/index";
 import { BottomSheetModal } from "@components/BottomSheetModal";
 import { ConfirmDialog } from "@components/ConfirmDialog";
+import { DialogHeader, useWebDialog } from "@components/WebDialog";
 import { type AppLanguage } from "@services/language";
 import { ScreenHeader } from "@components/ScreenHeader";
 import { useWebLayout, useWebPageStyle } from "@components/WebPage";
@@ -176,6 +177,7 @@ function OptionPicker({
 // ─── main screen ─────────────────────────────────────────────────────────────
 
 export default function SettingsScreen() {
+  const dialog = useWebDialog();
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleting, setDeleting] = useState(false);
   // Log out moved here from the You tab (You redesign, 2026-10-22).
@@ -597,7 +599,16 @@ export default function SettingsScreen() {
         scrimStyle={styles.sheetScrim}
         sheetStyle={[styles.languageSheet, { paddingBottom: insets.bottom + Spacing.lg }]}
       >
+          {dialog ? (
+            <DialogHeader
+              eyebrow={t("settings.languageContent")}
+              title={languageSheet === "app" ? t("settings.chooseAppLanguage") : t("settings.chooseMeaningLanguage")}
+              onClose={() => setLanguageSheet(null)}
+              closeDisabled={languageSaving}
+            />
+          ) : null}
           <View style={styles.languageSheetBody}>
+            {dialog ? null : <>
             <View style={styles.sheetHandle} />
             <View style={styles.sheetHeader}>
               <View>
@@ -608,6 +619,7 @@ export default function SettingsScreen() {
               </View>
               {languageSaving ? <ActivityIndicator color={WarshPalette.gold} /> : null}
             </View>
+            </>}
             {(["ur", "en"] as AppLanguage[]).map((value) => {
               const current = languageSheet === "app"
                 ? user?.nativeLanguage

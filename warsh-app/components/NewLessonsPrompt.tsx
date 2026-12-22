@@ -14,6 +14,7 @@ import {
   WarshPalette,
 } from "../constants/theme";
 import { BottomSheetModal } from "./BottomSheetModal";
+import { DialogHeader, DialogTextButton, useWebDialog } from "./WebDialog";
 import { BrandButton } from "./BrandButton";
 
 /** One entry of `lessonNotices` from GET /api/chapters. */
@@ -50,6 +51,7 @@ const MAX_ROWS = 3;
 export function NewLessonsPrompt({ visible, notices, onOpen, onDismiss }: NewLessonsPromptProps) {
   const insets = useSafeAreaInsets();
   const t = useT();
+  const dialog = useWebDialog();
   const isUrdu = useLanguage() === "ur";
   const translationLanguage = useTranslationLanguage();
 
@@ -81,6 +83,14 @@ export function NewLessonsPrompt({ visible, notices, onOpen, onDismiss }: NewLes
       sheetStyle={[styles.sheet, { paddingBottom: insets.bottom + Spacing.lg }]}
     >
       <View>
+        {dialog ? (
+          <DialogHeader
+            eyebrow={t("lessonNotice.eyebrow")}
+            title={t(titleKey, { count })}
+            body={t("lessonNotice.body")}
+          />
+        ) : (
+          <>
           <View style={styles.handleArea}>
             <View style={styles.handle} />
           </View>
@@ -93,8 +103,10 @@ export function NewLessonsPrompt({ visible, notices, onOpen, onDismiss }: NewLes
           </View>
 
           <Text style={[styles.body, rtlText]}>{t("lessonNotice.body")}</Text>
+          </>
+        )}
 
-          <View style={styles.list}>
+          <View style={[styles.list, dialog && styles.listDialog]}>
             {rows.map((notice, index) => {
               const isNew = notice.kind === "new";
               return (
@@ -132,7 +144,7 @@ export function NewLessonsPrompt({ visible, notices, onOpen, onDismiss }: NewLes
 
           <BrandButton title={t("lessonNotice.open")} onPress={() => onOpen(notices[0])} />
 
-          <Pressable
+          {dialog ? <DialogTextButton title={t("lessonNotice.later")} onPress={onDismiss} /> : <Pressable
             onPress={onDismiss}
             hitSlop={8}
             accessibilityRole="button"
@@ -140,7 +152,7 @@ export function NewLessonsPrompt({ visible, notices, onOpen, onDismiss }: NewLes
             style={styles.laterButton}
           >
             <Text style={styles.laterText}>{t("lessonNotice.later")}</Text>
-          </Pressable>
+          </Pressable>}
       </View>
     </BottomSheetModal>
   );
@@ -206,6 +218,7 @@ const styles = StyleSheet.create({
     backgroundColor: WarshPalette.white,
     overflow: "hidden",
   },
+  listDialog: { marginTop: 0 },
   row: {
     minHeight: 60,
     flexDirection: "row",

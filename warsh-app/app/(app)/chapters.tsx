@@ -15,6 +15,8 @@ import { Icon } from "@components/Icon";
 import Svg, { Circle } from "react-native-svg";
 import api from "@services/api";
 import { BottomSheetModal, SheetScrollView } from "@components/BottomSheetModal";
+import { BrandButton } from "@components/BrandButton";
+import { DIALOG_WIDTH, DialogHeader, DialogHeading, DialogTextButton, useWebDialog } from "@components/WebDialog";
 import { ScreenHeader } from "@components/ScreenHeader";
 import { useTranslationLanguage, pickLocalized } from "@services/language";
 import { useT } from "@i18n/index";
@@ -72,6 +74,7 @@ export default function ChaptersScreen() {
   const insets = useSafeAreaInsets();
   const language = useTranslationLanguage();
   const t = useT();
+  const dialog = useWebDialog();
   const [chapters, setChapters] = useState<Chapter[]>([]);
   const [loading, setLoading] = useState(true);
   const [openGroups, setOpenGroups] = useState<Record<number, boolean>>({});
@@ -243,6 +246,11 @@ export default function ChaptersScreen() {
   }
 
   const blocker = lockedChapter ? blockerOf(lockedChapter) : null;
+  function openBlocker() {
+    if (!blocker) return;
+    setLockedChapter(null);
+    router.push(`/lessons/${blocker.id}`);
+  }
   const jumpNumber = Number.parseInt(jumpQuery, 10);
   const jumpList = Number.isFinite(jumpNumber)
     ? sorted.filter((c) => String(c.order).startsWith(String(jumpNumber)))
@@ -313,10 +321,27 @@ export default function ChaptersScreen() {
         visible={lockedChapter !== null}
         onClose={() => setLockedChapter(null)}
         closeLabel={t("common.close")}
+        dialog="confirm"
         scrimStyle={styles.scrim}
         sheetStyle={[styles.sheet, { paddingBottom: insets.bottom + Spacing.xxl }]}
       >
-        <View>
+        {dialog ? (
+          <View>
+            <DialogHeading
+              icon={
+                <View style={[styles.lockDisc, styles.lockDiscDialog]}>
+                  <Icon name="lock-closed-outline" size={26} color={WarshPalette.lockedText} />
+                </View>
+              }
+              title={t("chapters.lockedTitle", { count: lockedChapter?.order ?? 0 })}
+              body={blocker ? t("chapters.lockedBody", { count: blocker.order }) : undefined}
+            />
+            {blocker ? (
+              <BrandButton title={t("chapters.lockedCta", { count: blocker.order })} onPress={openBlocker} />
+            ) : null}
+            <DialogTextButton title={t("chapters.notNow")} onPress={() => setLockedChapter(null)} />
+          </View>
+        ) : <View>
           <View style={styles.handle} />
           <View style={styles.lockDisc}>
             <Icon name="lock-closed-outline" size={26} color={WarshPalette.lockedText} />
@@ -330,10 +355,7 @@ export default function ChaptersScreen() {
           {blocker ? (
             <Pressable
               accessibilityRole="button"
-              onPress={() => {
-                setLockedChapter(null);
-                router.push(`/lessons/${blocker.id}`);
-              }}
+              onPress={openBlocker}
               style={({ pressed }) => [styles.sheetCta, pressed && styles.sheetCtaPressed]}
             >
               <Text style={styles.sheetCtaText}>{t("chapters.lockedCta", { count: blocker.order })}</Text>
@@ -342,17 +364,21 @@ export default function ChaptersScreen() {
           <Pressable accessibilityRole="button" onPress={() => setLockedChapter(null)} style={styles.sheetSecondary}>
             <Text style={styles.sheetSecondaryText}>{t("chapters.notNow")}</Text>
           </Pressable>
-        </View>
+        </View>}
       </BottomSheetModal>
 
       <BottomSheetModal
         visible={jumpOpen}
         onClose={() => setJumpOpen(false)}
         closeLabel={t("common.close")}
+        dialogWidth={DIALOG_WIDTH.wide}
         scrimStyle={styles.scrim}
         sheetStyle={[styles.sheet, styles.jumpSheet, { paddingBottom: insets.bottom + Spacing.xxl }]}
       >
         <View style={styles.jumpBody}>
+          {dialog ? (
+            <DialogHeader title={t("chapters.jump")} body={t("chapters.jumpLockedHint")} onClose={() => setJumpOpen(false)} />
+          ) : <>
           <View style={styles.handle} />
           <View style={styles.jumpHeader}>
             <Text style={styles.jumpTitle}>{t("chapters.jump")}</Text>
@@ -365,6 +391,7 @@ export default function ChaptersScreen() {
               <Icon name="close" size={22} color={WarshPalette.ink} />
             </Pressable>
           </View>
+          </>}
           <View style={styles.jumpInput}>
             <Icon name="search-outline" size={18} color={WarshPalette.subtleBrown} />
             <TextInput
@@ -388,6 +415,7 @@ export default function ChaptersScreen() {
                   onPress={() => jumpTo(chapter)}
                   style={[
                     styles.jumpTile,
+                    dialog && styles.jumpTileDialog,
                     current && styles.jumpTileCurrent,
                     chapter.isLocked && styles.jumpTileLocked,
                   ]}
@@ -399,7 +427,7 @@ export default function ChaptersScreen() {
               );
             })}
           </SheetScrollView>
-          <Text style={styles.jumpHint}>{t("chapters.jumpLockedHint")}</Text>
+          {dialog ? null : <Text style={styles.jumpHint}>{t("chapters.jumpLockedHint")}</Text>}
         </View>
       </BottomSheetModal>
     </View>
@@ -580,6 +608,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     marginBottom: Spacing.md,
   },
+  lockDiscDialog: { marginBottom: 0 },
   sheetTitle: {
     textAlign: "center",
     fontFamily: Fonts.bold,
@@ -670,6 +699,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  // Eight to a row in the 720px dialog, so all 72 chapters show at once.
+  jumpTileDialog: { width: 78, maxWidth: 78, flexGrow: 0 },
   jumpTileCurrent: { backgroundColor: WarshPalette.gold, borderColor: WarshPalette.gold },
   jumpTileLocked: { backgroundColor: WarshPalette.lockedChip, borderColor: WarshPalette.lockedChip },
   jumpTileText: {

@@ -7,6 +7,7 @@ import { useT } from "@i18n/index";
 import type { AppLanguage } from "@services/language";
 import { BottomSheetModal } from "./BottomSheetModal";
 import { BrandButton } from "./BrandButton";
+import { DialogHeader, useWebDialog } from "./WebDialog";
 import { Fonts, FontSizes, Radii, Spacing, WarshPalette } from "../constants/theme";
 
 export type LanguageChoice = { value: AppLanguage; title: string; subtitle: string };
@@ -47,6 +48,7 @@ export function LanguageChoiceSheet({
 }: Props) {
   const insets = useSafeAreaInsets();
   const t = useT();
+  const dialog = useWebDialog();
   const [picked, setPicked] = useState<AppLanguage>(current);
 
   useEffect(() => {
@@ -62,6 +64,10 @@ export function LanguageChoiceSheet({
       sheetStyle={[styles.sheet, { paddingBottom: Math.max(insets.bottom, 16) + Spacing.xl }]}
     >
       <View>
+        {dialog ? (
+          <DialogHeader title={title} body={body} onClose={onClose} closeDisabled={saving} />
+        ) : (
+          <>
           <View style={styles.handle} />
           <View style={styles.header}>
             <Text style={styles.title} accessibilityRole="header">{title}</Text>
@@ -76,8 +82,10 @@ export function LanguageChoiceSheet({
             </Pressable>
           </View>
           <Text style={styles.body}>{body}</Text>
+          </>
+        )}
 
-          <View style={styles.options} accessibilityRole="radiogroup">
+          <View style={[styles.options, dialog && styles.optionsDialog]} accessibilityRole="radiogroup">
             {options.map((option) => {
               const selected = picked === option.value;
               return (
@@ -158,6 +166,7 @@ const styles = StyleSheet.create({
     lineHeight: 22,
   },
   options: { marginTop: 18, gap: 10 },
+  optionsDialog: { marginTop: 0 },
   option: {
     minHeight: 64,
     flexDirection: "row",

@@ -18,6 +18,7 @@ import { ArabicText } from "@components/ArabicText";
 import { BottomSheetModal, SheetFlatList } from "@components/BottomSheetModal";
 import { BrandButton } from "@components/BrandButton";
 import { WebAuthLayout } from "@components/WebAuthLayout";
+import { DialogHeader, DialogHeading, useWebDialog } from "@components/WebDialog";
 import api, { deleteAccount, getApiErrorCode, getApiErrorMessage, updateUserProfile } from "@services/api";
 import { trackAccountDeleted, trackSignupCompleted } from "@services/analytics";
 import { cancelAllNotifications } from "@services/notifications";
@@ -100,6 +101,7 @@ export default function AgeCheckScreen() {
   const [day, setDay] = useState<number | null>(null);
   const [month, setMonth] = useState<number | null>(null);
   const [year, setYear] = useState<number | null>(null);
+  const dialog = useWebDialog();
   const [open, setOpen] = useState<Field | null>(null);
   const [whyOpen, setWhyOpen] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -283,6 +285,8 @@ export default function AgeCheckScreen() {
   // Urdu reads Year · Month · Day right-to-left.
   const orderedFields = isUrdu ? [...fields].reverse() : fields;
 
+  const pickerTitle =
+    open === "day" ? t("ageCheck.pickDay") : open === "month" ? t("ageCheck.pickMonth") : t("ageCheck.pickYear");
   const sheetItems: (number | string)[] =
     open === "day" ? days : open === "month" ? monthNames : open === "year" ? years : [];
   const selectedIndex =
@@ -392,18 +396,23 @@ export default function AgeCheckScreen() {
       <BottomSheetModal
         visible={open !== null}
         onClose={() => setOpen(null)}
+        dialogWidth={420}
         scrimStyle={styles.scrim}
         sheetStyle={[styles.sheet, { paddingBottom: insets.bottom + Spacing.lg }]}
       >
         <View style={styles.sheetInner}>
-          <View style={styles.handle} />
-          <Text style={[styles.sheetTitle, isUrdu ? styles.rtlText : null]}>
-            {open === "day" ? t("ageCheck.pickDay") : open === "month" ? t("ageCheck.pickMonth") : t("ageCheck.pickYear")}
-          </Text>
+          {dialog ? (
+            <DialogHeader title={pickerTitle} onClose={() => setOpen(null)} />
+          ) : (
+            <>
+              <View style={styles.handle} />
+              <Text style={[styles.sheetTitle, isUrdu ? styles.rtlText : null]}>{pickerTitle}</Text>
+            </>
+          )}
           <SheetFlatList
             data={sheetItems}
             keyExtractor={(item) => String(item)}
-            style={styles.sheetList}
+            style={[styles.sheetList, dialog && styles.sheetListDialog]}
             initialScrollIndex={selectedIndex > 0 ? selectedIndex : initialScrollFor(open)}
             getItemLayout={(_, index) => ({ length: OPTION_HEIGHT, offset: OPTION_HEIGHT * index, index })}
             renderItem={({ item, index }) => {
@@ -431,15 +440,21 @@ export default function AgeCheckScreen() {
       <BottomSheetModal
         visible={whyOpen}
         onClose={() => setWhyOpen(false)}
+        dialog="confirm"
         scrimStyle={styles.scrim}
         sheetStyle={[styles.sheet, { paddingBottom: insets.bottom + Spacing.xl }]}
       >
-        <View>
+        {dialog ? (
+          <View>
+            <DialogHeading title={t("ageCheck.whyTitle")} body={t("ageCheck.whyBody")} />
+            <BrandButton title={t("common.continue")} onPress={() => setWhyOpen(false)} />
+          </View>
+        ) : <View>
           <View style={styles.handle} />
           <Text style={[styles.sheetTitle, isUrdu ? styles.rtlText : null]}>{t("ageCheck.whyTitle")}</Text>
           <Text style={[styles.subtitle, isUrdu ? styles.rtlText : null]}>{t("ageCheck.whyBody")}</Text>
           <BrandButton title={t("common.continue")} onPress={() => setWhyOpen(false)} variant="secondary" />
-        </View>
+        </View>}
       </BottomSheetModal>
     </WebAuthLayout>
   );
@@ -633,6 +648,8 @@ const styles = StyleSheet.create({
   sheetList: {
     flexGrow: 0,
   },
+  // Eight rows.
+  sheetListDialog: { maxHeight: OPTION_HEIGHT * 8 },
   option: {
     flexDirection: "row",
     alignItems: "center",
