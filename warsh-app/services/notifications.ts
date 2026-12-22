@@ -12,10 +12,6 @@ type NotificationsModule = typeof import("expo-notifications");
 let notificationsModule: NotificationsModule | null | undefined;
 let handlerConfigured = false;
 
-function todayTag() {
-  return new Date().toISOString().slice(0, 10);
-}
-
 function isExpoGo() {
   return Constants.appOwnership === "expo";
 }
@@ -60,7 +56,7 @@ const IDS = {
   // Before 1.0.22 the daily reminder was one repeating alarm under this id.
   legacyDailyReminder: "warsh-daily-reminder",
   dailyReminderPrefix: "warsh-daily-reminder-",
-  streakRisk: () => `warsh-streak-risk-${todayTag()}`,
+  riskPrefix: "warsh-streak-risk-",
   wordOfDay: "warsh-word-of-day",
 };
 
@@ -161,7 +157,7 @@ async function cancelDailyReminders(Notifications: NotificationsModule) {
   await Promise.all([
     Notifications.cancelScheduledNotificationAsync(IDS.legacyDailyReminder).catch(() => {}),
     ...scheduled
-      .filter((item) => item.identifier.startsWith(IDS.dailyReminderPrefix))
+      .filter((item) => item.identifier.startsWith(IDS.dailyReminderPrefix) || item.identifier.startsWith(IDS.riskPrefix))
       .map((item) => Notifications.cancelScheduledNotificationAsync(item.identifier).catch(() => {})),
   ]);
 }
@@ -176,16 +172,22 @@ async function scheduleDailyReminders(
   Notifications: NotificationsModule,
   title: string,
   body: string,
-  skipToday: boolean
+  skipToday: boolean,
+  daily: boolean,
+  risk?: { title: string; body: string }
 ) {
   await cancelDailyReminders(Notifications);
   const now = new Date();
   for (let offset = 0; offset < DAILY_REMINDER_DAYS; offset++) {
     const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 20, 0, 0);
-    if (offset === 0 && (skipToday || at <= now)) continue;
+    // 04:00 PKT is 23:00 UTC. Never carry today's streak count into a later study day.
+    const studyDay = (date: Date) => Math.floor((date.getTime() + 3600000) / 86400000);
+    const sameDay = studyDay(now) === studyDay(at);
+    const warning = sameDay ? risk : undefined;
+    if (at <= now || (skipToday && sameDay) || (!daily && !warning)) continue;
     await Notifications.scheduleNotificationAsync({
       identifier: `${IDS.dailyReminderPrefix}${localDateTag(at)}`,
-      content: { title, body, data: { screen: "learn" }, sound: false },
+      content: { title: warning?.title ?? title, body: warning?.body ?? body, data: { screen: "learn" }, sound: false },
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at, channelId: REMINDER_CHANNEL_ID },
     });
   }
@@ -214,20 +216,8 @@ export async function setupNotificationSchedules(
 
   await ensureReminderChannel(Notifications);
 
-  if (prefs.dailyReminderEnabled) {
-    await scheduleDailyReminders(
-      Notifications,
-      t("notifications.dailyTitle", { name: userName.trim() || t("notifications.friend") }),
-      t("notifications.dailyBody"),
-      skipToday
-    );
-  } else {
-    await cancelDailyReminders(Notifications);
-  }
-
-  if (skipToday) {
-    await Notifications.cancelScheduledNotificationAsync(IDS.streakRisk()).catch(() => {});
-  } else if (prefs.streakRiskEnabled && currentStreak >= 3) {
+  let risk;
+  if (!skipToday && prefs.streakRiskEnabled && currentStreak >= 3) {
     const daysToGoal = streakGoalDays ? streakGoalDays - currentStreak : 0;
     const streakRiskBody =
       streakGoalDays && daysToGoal > 0
@@ -236,17 +226,18 @@ export async function setupNotificationSchedules(
             goal: streakGoalDays,
           })
         : t("notifications.streakBody");
-    await scheduleDailyAt(
-      IDS.streakRisk(),
-      20,
-      0,
-      t("notifications.streakTitle", { count: currentStreak }),
-      streakRiskBody,
-      { screen: "learn" }
-    );
+    risk = { title: t("notifications.streakTitle", { count: currentStreak }), body: streakRiskBody };
   }
+  await scheduleDailyReminders(
+    Notifications,
+    t("notifications.dailyTitle", { name: userName.trim() || t("notifications.friend") }),
+    t("notifications.dailyBody"),
+    skipToday,
+    prefs.dailyReminderEnabled,
+    risk
+  );
 
-  if (prefs.wordOfDayEnabled !== false) {
+  if (prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled) {
     await scheduleDailyAt(
       IDS.wordOfDay,
       9,
@@ -270,7 +261,19 @@ const SETTINGS_PREFS_KEY = "warsh_settings";
 // once per device; after a "no", the Settings switches can still ask.
 const REMINDER_PROMPTED_KEY = "warsh_reminder_prompted_v1";
 
-export async function enableReminders({ ask }: { ask: boolean }): Promise<void> {
+// Serialize foreground, lesson, settings and logout updates to the OS queue.
+let pending = Promise.resolve();
+function enqueue(task: () => Promise<void>) {
+  const next = pending.then(task);
+  pending = next.catch(() => {});
+  return next;
+}
+
+export function enableReminders(options: { ask: boolean }) {
+  return enqueue(() => refreshReminders(options.ask));
+}
+
+async function refreshReminders(ask: boolean) {
   const [{ default: AsyncStorage }, { default: api }] = await Promise.all([
     import("@react-native-async-storage/async-storage"),
     import("./api"),
@@ -284,21 +287,22 @@ export async function enableReminders({ ask }: { ask: boolean }): Promise<void> 
 
   const [rawPrefs, progressRes] = await Promise.all([
     AsyncStorage.getItem(SETTINGS_PREFS_KEY),
-    api.get("/api/progress"),
+    api.get("/api/progress").catch(() => null),
   ]);
   const prefs = rawPrefs ? JSON.parse(rawPrefs) : {};
-  const progress = progressRes.data.data;
+  // On failure respect opt-outs and suppress potentially stale reminders today.
+  const progress = progressRes?.data.data;
   await setupNotificationSchedules(
     {
       dailyReminderEnabled: prefs.dailyReminderEnabled !== false,
       streakRiskEnabled: prefs.streakRiskEnabled !== false,
       milestoneEnabled: prefs.milestoneEnabled !== false,
-      wordOfDayEnabled: prefs.wordOfDayEnabled !== false,
+      wordOfDayEnabled: prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled !== false,
     },
-    progress.userName ?? "",
-    progress.streak ?? 0,
-    progress.streakGoalDays ?? null,
-    progress.dailyGoalMet === true
+    progress?.userName ?? "",
+    progress?.streak ?? 0,
+    progress?.streakGoalDays ?? null,
+    progress?.dailyGoalMet !== false
   );
 }
 
@@ -328,6 +332,9 @@ export async function fireMilestoneNotification(milestoneTitle: string): Promise
   if (permitted !== "granted") return;
 
   await ensureReminderChannel(Notifications);
+  const { default: storage } = await import("@react-native-async-storage/async-storage");
+  const raw = await storage.getItem(SETTINGS_PREFS_KEY);
+  if (raw && JSON.parse(raw).milestoneEnabled === false) return;
   await Notifications.scheduleNotificationAsync({
     content: {
       title: t("notifications.milestoneTitle", { title: milestoneTitle }),
@@ -341,7 +348,11 @@ export async function fireMilestoneNotification(milestoneTitle: string): Promise
   });
 }
 
-export async function cancelAllNotifications(): Promise<void> {
+export function cancelAllNotifications() {
+  return enqueue(cancelSchedules);
+}
+
+async function cancelSchedules(): Promise<void> {
   const Notifications = await getNotifications();
   if (!Notifications) return;
 

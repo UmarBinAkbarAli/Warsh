@@ -610,9 +610,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
   const [currentBeat, setCurrentBeat] = useState(1);
   const [currentCardIndex, setCurrentCardIndex] = useState(0);
   const [currentExerciseIndex, setCurrentExerciseIndex] = useState(0);
-  useEffect(() => {
-    if (lesson && lessonId) track("lesson_step_viewed", { lesson_id: lessonId, beat: currentBeat, card_index: currentCardIndex, exercise_index: currentExerciseIndex });
-  }, [lesson, lessonId, currentBeat, currentCardIndex, currentExerciseIndex]);
+  const resumed = useRef(false);
   const [selectedAnswer, setSelectedAnswer] = useState<SelectedAnswer>(null);
   const [isAnswered, setIsAnswered] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -655,6 +653,21 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
   );
   const exercises = useMemo(() => (c.exercises ?? []) as Array<RawEx>, [lesson]);
   const currentExercise = exercises[currentExerciseIndex];
+
+  const hasLab = Boolean(lab);
+  // Wait for checkpoint resolution. A resumed session never displays the hook.
+  useEffect(() => {
+    if (!lesson || !lessonId || loading || preview) return;
+    const practice = currentBeat === 3 && (lesson.template !== "SPOKEN_PHRASES" || hasLab);
+    track("lesson_step_viewed", {
+      lesson_id: lessonId, lesson_type: lesson.template, beat: currentBeat,
+      card_index: currentCardIndex, exercise_index: currentExerciseIndex,
+      discover_count: discoverCards.length, resumed: resumed.current,
+      first_question_visible: practice && currentExerciseIndex === 0 && !!currentExercise,
+      step_schema_version: 2,
+    });
+  }, [lesson, lessonId, loading, preview, currentBeat, currentCardIndex, currentExerciseIndex,
+    currentExercise, discoverCards.length, hasLab, track]);
   const selectedText  = getSelectedText(selectedAnswer);
   const answeredCorrectly = isAnswered && isAnswerCorrect(currentExercise, selectedAnswer, language, t);
   const completedExerciseCount = Math.min(currentExerciseIndex + (isAnswered ? 1 : 0), exercises.length);
@@ -774,7 +787,8 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         trackLessonStarted(lessonId, raw.template);
         const savedCheckpoint = userId ? await AsyncStorage.getItem(lessonCheckpointKey(userId, lessonId)).catch(() => null) : null;
         const checkpointBeat = savedCheckpoint ? parseInt(savedCheckpoint, 10) : NaN;
-        if (checkpointBeat >= CHECKPOINT_MIN_BEAT && checkpointBeat <= CHECKPOINT_MAX_BEAT) {
+        resumed.current = checkpointBeat >= CHECKPOINT_MIN_BEAT && checkpointBeat <= CHECKPOINT_MAX_BEAT;
+        if (resumed.current) {
           setCurrentBeat(checkpointBeat);
         }
       } catch (loadError) {
@@ -825,7 +839,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           return;
         }
         const achievements = Array.isArray(data.newAchievements) ? data.newAchievements : [];
-        const dailyGoalMet = data.dailyGoalXp > 0;
+        const dailyGoalMet = data.dailyGoalMet ?? (data.lessonsCompletedToday > 0 || data.dailyGoalXp > 0);
         setCompletionResult({
           xpEarned: data.xpEarned,
           chapterBonusXp: data.chapterBonusXp ?? 0,
@@ -845,7 +859,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         if (data.chapterJustCompleted && data.nextChapterId) {
           void prefetchChapter(data.nextChapterId as string);
         }
-        trackLessonCompleted({ lessonId, lessonType: lesson?.template, xpEarned: data.xpEarned, currentStreak: data.currentStreak, dailyGoalMet });
+        trackLessonCompleted({ lessonId, lessonType: lesson?.template, xpEarned: data.xpEarned, currentStreak: data.currentStreak, dailyGoalMet, firstCompletion: data.firstCompletion, dailyGoalXp: data.dailyGoalXp });
         // The first finished lesson is when the reminder prompt is shown;
         // afterwards this renews the week of reminders and skips tonight's
         // once the daily goal is met.
@@ -963,7 +977,12 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
       setCloseStep(0);
       return;
     }
-    if (!completionResult) track("lesson_exited", { lesson_id: lessonId, beat: currentBeat, checkpoint_saved: saved });
+    if (!completionResult) track("lesson_exited", {
+      lesson_id: lessonId, lesson_type: lesson?.template, beat: currentBeat,
+      card_index: currentCardIndex, exercise_index: currentExerciseIndex,
+      answered_count: exerciseResultsRef.current.length, checkpoint_saved: saved,
+      resumed: resumed.current,
+    });
     setShowExitConfirm(false);
     const chapterId = lesson?.chapterId;
     if (!chapterId) {
@@ -1005,7 +1024,10 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
     setSelectedAnswer(answer);
     setIsAnswered(true);
     const correct = isAnswerCorrect(currentExercise, answer, language, t);
-    track("answer_submitted", { lesson_id: lessonId, exercise_index: currentExerciseIndex, is_correct: correct });
+    track("answer_submitted", {
+      lesson_id: lessonId, lesson_type: lesson?.template, exercise_index: currentExerciseIndex,
+      is_correct: correct, resumed: resumed.current,
+    });
     exerciseResultsRef.current.push(correct);
     if (!correct && currentExercise) missedExercisesRef.current.push(currentExercise);
   }

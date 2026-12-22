@@ -1,3 +1,4 @@
+import { submittedLesson } from "../../../../../lib/lessonAttempts";
 import { NextResponse } from "next/server";
 import { getAdminReadError } from "../../../../../lib/admin";
 import { prisma } from "../../../../../lib/prisma";
@@ -28,7 +29,7 @@ export async function GET(request: Request, { params }: Props) {
   const [progressAgg, completedCount, startedCount, recentProgress, noorCount] = await Promise.all([
     prisma.progress.aggregate({ where: { userId: user.id }, _sum: { xpEarned: true } }),
     prisma.progress.count({ where: { userId: user.id, completed: true } }),
-    prisma.progress.count({ where: { userId: user.id, status: { not: "NOT_STARTED" } } }),
+    prisma.progress.count({ where: { userId: user.id, ...submittedLesson } }),
     prisma.progress.findMany({
       where: { userId: user.id },
       orderBy: { createdAt: "desc" },

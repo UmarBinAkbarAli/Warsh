@@ -36,19 +36,18 @@ const BADGE_MAP: Record<string, IconName> = {
   streak_3: "flame-outline",
   streak_7: "flame-outline",
   streak_30: "trophy-outline",
-  streak_100: "ribbon-outline",
   xp_100: "sparkles-outline",
   xp_500: "star-outline",
   xp_1000: "moon-outline",
   lessons_10: "library-outline",
-  lessons_50: "school-outline",
-  lessons_100: "medal-outline",
   first_noor: "leaf-outline",
   first_shadow_repeat: "mic-outline",
   first_spoken_lesson: "chatbubble-ellipses-outline",
   phrases_10: "chatbubble-outline",
   phrases_50: "chatbubbles-outline",
   phrases_100: "ribbon-outline",
+  phrases_250: "medal-outline",
+  phrases_500: "trophy-outline",
 };
 
 function getBadge(key: string): IconName {

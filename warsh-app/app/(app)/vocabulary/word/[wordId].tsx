@@ -1,3 +1,4 @@
+import { VocabularyLoadError } from "@components/VocabularyLoadError";
 import { useCallback, useState } from "react";
 import {
   ActivityIndicator,
@@ -104,27 +105,42 @@ export default function WordDetailScreen() {
   const router = useRouter();
   const language = useTranslationLanguage();
   const t = useT();
+  const [attempt, setAttempt] = useState(0);
 
   const [word, setWord] = useState<VocabWord | null>(null);
   const [userWord, setUserWord] = useState<UserWord | null>(null);
   const [relatedWords, setRelatedWords] = useState<RelatedWord[]>([]);
+  const [missing, setMissing] = useState(false);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
 
   useFocusEffect(
     useCallback(() => {
-      if (!wordId) return;
+      setMissing(!wordId);
+      setWord(null);
+      if (!wordId) {
+        setLoading(false);
+        return;
+      }
+      let active = true;
       setLoading(true);
       getVocabularyWordDetail(wordId)
         .then((res) => {
+          if (!active) return;
+          if (!res.data.data.word) { setMissing(true); return; }
           track("word_viewed", { word_id: wordId });
           setWord(res.data.data.word);
           setUserWord(res.data.data.userWord);
           setRelatedWords(res.data.data.relatedWords);
         })
-        .catch(() => {})
-        .finally(() => setLoading(false));
-    }, [wordId])
+        .catch(error => {
+          if (!active) return;
+          setMissing(error?.response?.status === 404);
+          track("learning_load_failed", { screen: "vocabulary_word" });
+        })
+        .finally(() => { if (active) setLoading(false); });
+      return () => { active = false; };
+    }, [wordId, attempt])
   );
 
   function wordTypeLabel(wordType: string) {
@@ -190,8 +206,13 @@ export default function WordDetailScreen() {
   if (loading || !word) {
     return (
       <View style={[styles.screen, { paddingTop: insets.top }]}>
-        <ScreenHeader />
-        <ActivityIndicator color={WarshPalette.gold} style={{ marginTop: Spacing.xl * 2 }} />
+        <ScreenHeader title={t("vocabulary.title")} style={desktopWeb ? styles.webHeader : null} />
+        {loading ? <ActivityIndicator color={WarshPalette.gold} style={{ marginTop: Spacing.xl * 2 }} /> : (
+          <VocabularyLoadError kind={missing ? "missing" : "word"} onRetry={() => {
+            track("learning_retry_selected", { screen: "vocabulary_word" });
+            setAttempt(n => n + 1);
+          }} />
+        )}
       </View>
     );
   }

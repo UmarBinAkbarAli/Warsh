@@ -1,3 +1,4 @@
+import { VocabularyLoadError } from "@components/VocabularyLoadError";
 import { useState, useEffect, useRef, useCallback } from "react";
 import {
   ActivityIndicator,
@@ -51,7 +52,9 @@ export default function VocabularySearchScreen() {
   const desktopWeb = isDesktopWeb(width);
   const language = useTranslationLanguage();
   const t = useT();
+  const [attempt, setAttempt] = useState(0);
 
+  const [failed, setFailed] = useState(false);
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<SearchWord[]>([]);
   const [searching, setSearching] = useState(false);
@@ -75,31 +78,38 @@ export default function VocabularySearchScreen() {
   useEffect(() => {
     if (debounceTimer.current) clearTimeout(debounceTimer.current);
 
+    setFailed(false);
     if (query.length < 2) {
       setResults([]);
       setSearching(false);
       return;
     }
 
+    let active = true;
     setSearching(true);
     debounceTimer.current = setTimeout(async () => {
       try {
         const res = await api.get(
           `/api/vocabulary/words?search=${encodeURIComponent(query)}`
         );
+        if (!active) return;
         setResults(res.data.data ?? []);
         track("vocabulary_search_completed", { query_length: query.trim().length, result_count: (res.data.data ?? []).length });
       } catch {
+        if (!active) return;
+        setFailed(true);
+        track("learning_load_failed", { screen: "vocabulary_search" });
         setResults([]);
       } finally {
-        setSearching(false);
+        if (active) setSearching(false);
       }
     }, DEBOUNCE_MS);
 
     return () => {
+      active = false;
       if (debounceTimer.current) clearTimeout(debounceTimer.current);
     };
-  }, [query]);
+  }, [query, attempt]);
 
   const saveRecentSearch = useCallback(
     async (term: string) => {
@@ -155,7 +165,7 @@ export default function VocabularySearchScreen() {
   const showRecent = query.length < 2 && recentSearches.length > 0;
   const showResults = query.length >= 2;
   const showEmpty =
-    showResults && !searching && results.length === 0;
+    showResults && !searching && !failed && results.length === 0;
 
   return (
     <View style={styles.container}>
@@ -210,6 +220,13 @@ export default function VocabularySearchScreen() {
           color={WarshPalette.gold}
           style={{ marginTop: Spacing.xl }}
         />
+      )}
+
+      {showResults && failed && !searching && (
+        <VocabularyLoadError kind="search" onRetry={() => {
+          track("learning_retry_selected", { screen: "vocabulary_search" });
+          setAttempt(n => n + 1);
+        }} />
       )}
 
       {/* Empty state */}

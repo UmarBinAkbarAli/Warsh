@@ -1,3 +1,4 @@
+import { VocabularyLoadError } from "@components/VocabularyLoadError";
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   ActivityIndicator,
@@ -45,7 +46,7 @@ interface DueWord {
   };
 }
 
-type Stage = "loading" | "empty" | "pre" | "front" | "back" | "done";
+type Stage = "loading" | "error" | "empty" | "pre" | "front" | "back" | "done";
 
 export default function SRSReviewScreen() {
   const insets = useSafeAreaInsets();
@@ -54,6 +55,7 @@ export default function SRSReviewScreen() {
   const router = useRouter();
   const language = useTranslationLanguage();
   const t = useT();
+  const [attempt, setAttempt] = useState(0);
 
   const [stage, setStage] = useState<Stage>("loading");
   const [queue, setQueue] = useState<DueWord[]>([]);
@@ -68,22 +70,29 @@ export default function SRSReviewScreen() {
       setStage("loading");
       setCurrentIndex(0);
       setResults({ hard: 0, good: 0, easy: 0 });
+      let active = true;
       getSRSDueWords()
         .then((res) => {
+          if (!active) return;
           const words: DueWord[] = res.data.data;
           setQueue(words);
           reviewProgress.current.total = words.length;
           setStage(words.length === 0 ? "empty" : "pre");
         })
-        .catch(() => setStage("empty"));
+        .catch(() => {
+          if (!active) return;
+          track("learning_load_failed", { screen: "vocabulary_review" });
+          setStage("error");
+        });
       return () => {
+        active = false;
         const progress = reviewProgress.current;
         if (progress.started && !progress.completed) {
           track("srs_review_exited", { words_reviewed: progress.reviewed, words_due: progress.total });
           progress.started = false;
         }
       };
-    }, [])
+    }, [attempt])
   );
 
   async function submitReview(quality: 2 | 4 | 5) {
@@ -146,6 +155,18 @@ export default function SRSReviewScreen() {
       prefetchVocabWordAudio(item.word.id, item.word.arabic).catch(() => undefined);
     }
   }, [queue, currentIndex]);
+
+  if (stage === "error") {
+    return (
+      <View style={[styles.screen, { paddingTop: insets.top }]}>
+        <ScreenHeader title={t("vocabulary.review")} />
+        <VocabularyLoadError kind="review" onRetry={() => {
+          track("learning_retry_selected", { screen: "vocabulary_review" });
+          setAttempt(n => n + 1);
+        }} />
+      </View>
+    );
+  }
 
   if (stage === "loading") {
     return (

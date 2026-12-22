@@ -291,6 +291,8 @@ export async function POST(request: Request, { params }: Props) {
       chapterBonusXp,
       chapterJustCompleted,
       dailyGoalXp,
+      firstCompletion,
+      dailyGoalMet: firstCompletion || lessonsCompletedTodayBefore > 0,
       streakCelebration: firstCompletion && lessonsCompletedTodayBefore === 0,
       // Lets the completion screen show "3 lessons today" instead of a streak
       // it has already celebrated once this streak day.

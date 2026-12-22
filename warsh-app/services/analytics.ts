@@ -195,6 +195,8 @@ export function trackLessonCompleted(props: {
   xpEarned: number;
   currentStreak: number;
   dailyGoalMet: boolean;
+  firstCompletion?: boolean;
+  dailyGoalXp?: number;
 }) {
   track("lesson_completed", {
     lesson_id: props.lessonId,
@@ -202,6 +204,9 @@ export function trackLessonCompleted(props: {
     xp_earned: props.xpEarned,
     current_streak: props.currentStreak,
     daily_goal_met: props.dailyGoalMet,
+    daily_goal_xp: props.dailyGoalXp,
+    first_completion: props.firstCompletion,
+    goal_schema_version: 2,
   });
   peopleIncrement("lessons_completed");
   setPeopleProps({ current_streak: props.currentStreak });

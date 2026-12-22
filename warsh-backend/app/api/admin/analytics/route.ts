@@ -1,3 +1,4 @@
+import { submittedLesson } from "../../../../lib/lessonAttempts";
 import { NextResponse } from "next/server";
 import { getAdminReadError } from "../../../../lib/admin";
 import { prisma } from "../../../../lib/prisma";
@@ -48,14 +49,14 @@ export async function GET(request: Request) {
     prisma.streak.aggregate({ _avg: { currentStreak: true }, _max: { longestStreak: true } }),
     prisma.streak.count({ where: { currentStreak: { gt: 0 } } }),
     prisma.progress.findMany({
-      where: { OR: [{ completedAt: { gte: last7 } }, { createdAt: { gte: last7 } }] },
+      where: { AND: [submittedLesson], OR: [{ completedAt: { gte: last7 } }, { createdAt: { gte: last7 } }] },
       select: { userId: true },
       distinct: ["userId"],
     }),
     prisma.progress.count({ where: { completed: true } }),
-    prisma.progress.count({ where: { completed: false, status: { not: "NOT_STARTED" } } }),
+    prisma.progress.count({ where: { completed: false, ...submittedLesson } }),
     prisma.progress.groupBy({ by: ["lessonId"], where: { completed: true }, _count: { _all: true } }),
-    prisma.progress.groupBy({ by: ["lessonId"], where: { status: { not: "NOT_STARTED" } }, _count: { _all: true } }),
+    prisma.progress.groupBy({ by: ["lessonId"], where: submittedLesson, _count: { _all: true } }),
     prisma.lesson.findMany({ select: { id: true, title: true, order: true, chapter: { select: { order: true, title: true } } } }),
     prisma.chapter.count(),
     prisma.vocabularyWord.count(),
