@@ -6,6 +6,7 @@ import { Ionicons } from "@expo/vector-icons";
 import * as Crypto from "expo-crypto";
 import api, { isSubscriptionRequiredError, subscriptionRequiredRoute, purchaseNoorPack, updateUserVocabularyWord } from "@services/api";
 import { BottomSheetModal } from "@components/BottomSheetModal";
+import { DialogHeading, DialogTextButton, useWebDialog } from "@components/WebDialog";
 import { BrandButton } from "@components/BrandButton";
 import { ArabicText } from "@components/ArabicText";
 import { PlayButton } from "@components/PlayButton";
@@ -77,6 +78,7 @@ export default function ChatScreen() {
   const user = useAuthStore((state) => state.user);
   const language = useTranslationLanguage();
   const t = useT();
+  const dialog = useWebDialog();
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [savedWords, setSavedWords] = useState<Set<string>>(new Set());
   const scrollRef = useRef<ScrollView>(null);
@@ -604,9 +606,21 @@ export default function ChatScreen() {
       <BottomSheetModal
         visible={showOverageModal}
         onClose={() => setShowOverageModal(false)}
+        dialog="confirm"
         sheetStyle={[styles.modalCard, { paddingBottom: Spacing.xxl + insets.bottom }]}
       >
         <View style={styles.modalContent}>
+            {dialog ? (
+              <DialogHeading
+                icon={
+                  <View style={[styles.modalIcon, styles.modalIconDialog]}>
+                    <Ionicons name="chatbubbles-outline" size={28} color={WarshPalette.goldText} />
+                  </View>
+                }
+                title={t("chat.packTitle")}
+                body={t("chat.packBody", { limit: usage.limit, price: packDisplayPrice ?? t("chat.packPriceFallback") })}
+              />
+            ) : <>
             <View style={styles.handleBar} />
             <View style={styles.modalIcon}>
               <Ionicons name="chatbubbles-outline" size={28} color={WarshPalette.goldText} />
@@ -615,7 +629,8 @@ export default function ChatScreen() {
             <Text style={styles.modalBody}>
               {t("chat.packBody", { limit: usage.limit, price: packDisplayPrice ?? t("chat.packPriceFallback") })}
             </Text>
-            <View style={styles.priceRow}>
+            </>}
+            <View style={[styles.priceRow, dialog && styles.priceRowDialog]}>
               <View style={styles.priceCopy}>
                 <Text style={styles.priceTitle}>{t("chat.packOptionTitle")}</Text>
                 <Text style={styles.priceLabel}>{t("chat.packOptionSub")}</Text>
@@ -631,13 +646,13 @@ export default function ChatScreen() {
               disabled={purchasingPack || !packDisplayPrice}
               style={styles.packCta}
             />
-            <TouchableOpacity
+            {dialog ? <DialogTextButton title={t("chat.packLater")} onPress={() => setShowOverageModal(false)} /> : <TouchableOpacity
               onPress={() => setShowOverageModal(false)}
               style={styles.dismissButton}
               hitSlop={8}
             >
               <Text style={styles.dismissText}>{t("chat.packLater")}</Text>
-            </TouchableOpacity>
+            </TouchableOpacity>}
         </View>
       </BottomSheetModal>
     </View>
@@ -961,6 +976,7 @@ const styles = StyleSheet.create({
     backgroundColor: WarshPalette.parchmentDeep,
     marginBottom: Spacing.md,
   },
+  modalIconDialog: { marginBottom: 0 },
   modalTitle: {
     color: WarshPalette.navy,
     fontSize: desktopFontSize(26, "display"),
@@ -989,6 +1005,7 @@ const styles = StyleSheet.create({
     borderColor: WarshPalette.gold,
     backgroundColor: WarshPalette.white,
   },
+  priceRowDialog: { marginTop: 0 },
   priceCopy: { flex: 1, gap: 2 },
   priceTitle: {
     color: WarshPalette.ink,

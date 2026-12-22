@@ -44,6 +44,7 @@ import {
   type IapSubscription,
   type IapSubscriptionPurchase,
 } from "@services/iap";
+import { DialogHeading, DialogTextButton, useWebDialog } from "@components/WebDialog";
 import { isDesktopWeb } from "@components/WebPage";
 
 // Single subscription product with two base plans
@@ -75,6 +76,7 @@ export default function PaywallScreen({ dismissable = true }: Props) {
   const [restoring, setRestoring] = useState(false);
   const [trialDaysRemaining, setTrialDaysRemaining] = useState<number | null>(null);
   const [googlePlayVerificationReady, setGooglePlayVerificationReady] = useState<boolean | null>(null);
+  const dialog = useWebDialog();
   const [promoModalVisible, setPromoModalVisible] = useState(false);
   const [promoCode, setPromoCode] = useState("");
   const [redeemingPromo, setRedeemingPromo] = useState(false);
@@ -701,8 +703,12 @@ export default function PaywallScreen({ dismissable = true }: Props) {
           behavior={Platform.OS === "ios" ? "padding" : undefined}
           style={styles.modalOverlay}
         >
-          <View style={styles.modalCard}>
-            <Text style={[styles.modalTitle, isUrdu && styles.urduText]}>{t("paywall.promoTitle")}</Text>
+          <View style={[styles.modalCard, dialog && styles.modalCardDialog]}>
+            {dialog ? (
+              <DialogHeading title={t("paywall.promoTitle")} />
+            ) : (
+              <Text style={[styles.modalTitle, isUrdu && styles.urduText]}>{t("paywall.promoTitle")}</Text>
+            )}
             <TextInput
               value={promoCode}
               onChangeText={setPromoCode}
@@ -714,22 +720,26 @@ export default function PaywallScreen({ dismissable = true }: Props) {
               editable={!redeemingPromo}
               onSubmitEditing={handleRedeemPromo}
               returnKeyType="done"
-              style={[styles.modalInput, isUrdu && styles.urduText]}
+              style={[styles.modalInput, dialog && styles.modalInputDialog, isUrdu && styles.urduText]}
             />
             <BrandButton
               title={t("paywall.promoApply")}
               onPress={handleRedeemPromo}
               loading={redeemingPromo}
               disabled={redeemingPromo || !promoCode.trim()}
-              style={styles.primaryButton}
+              style={dialog ? undefined : styles.primaryButton}
             />
-            <TouchableOpacity
+            {dialog ? <DialogTextButton
+              title={t("paywall.promoCancel")}
+              onPress={() => { setPromoModalVisible(false); setPromoCode(""); }}
+              disabled={redeemingPromo}
+            /> : <TouchableOpacity
               onPress={() => { setPromoModalVisible(false); setPromoCode(""); }}
               disabled={redeemingPromo}
               style={styles.textAction}
             >
               <Text style={[styles.restoreText, isUrdu && styles.urduText]}>{t("paywall.promoCancel")}</Text>
-            </TouchableOpacity>
+            </TouchableOpacity>}
           </View>
         </KeyboardAvoidingView>
       </Modal>
@@ -966,6 +976,17 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: WarshPalette.defaultCardBorder,
   },
+  modalCardDialog: {
+    width: "100%",
+    maxWidth: 420,
+    alignSelf: "center",
+    paddingTop: 28,
+    paddingHorizontal: Spacing.gutter,
+    paddingBottom: Spacing.lg,
+    borderWidth: 0,
+    backgroundColor: WarshPalette.parchmentBg,
+  },
+  modalInputDialog: { marginBottom: Spacing.gutter },
   modalTitle: {
     fontFamily: Fonts.bold,
     fontSize: FontSizes.h3,

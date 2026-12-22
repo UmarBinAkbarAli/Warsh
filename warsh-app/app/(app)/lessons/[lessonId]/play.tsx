@@ -22,6 +22,7 @@ import { prefetchCatalogAudio, prefetchRemoteAudio } from "@services/audioCache"
 import { prefetchChapter } from "@services/chapterPrefetch";
 import { useAuthStore } from "@stores/authStore";
 import { shouldOfferCommitmentPrompt } from "@services/commitmentPrompt";
+import { DialogTextButton, useWebDialog } from "@components/WebDialog";
 import { useWebPageStyle, webShellMode } from "@components/WebPage";
 
 // ---------------------------------------------------------------------------
@@ -672,6 +673,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
   const answeredCorrectly = isAnswered && isAnswerCorrect(currentExercise, selectedAnswer, language, t);
   const completedExerciseCount = Math.min(currentExerciseIndex + (isAnswered ? 1 : 0), exercises.length);
   const { width: windowWidth } = useWindowDimensions();
+  const dialog = useWebDialog();
   // The player is a Focus page (design system › Web layout): no sidebar, the
   // content centred at the reading width from the tablet breakpoint.
   const focusWeb = webShellMode(windowWidth) !== "phone";
@@ -1737,6 +1739,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
 
   function renderExitConfirm() {
     // Only reached before the practice checkpoint: leaving costs the cards.
+    const leaveLabel = lab ? t("lab.leave") : t("player.leaveLesson");
     return (
       <Modal
         visible={showExitConfirm}
@@ -1748,12 +1751,12 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
       >
         <View style={styles.exitOverlay}>
           <Pressable style={StyleSheet.absoluteFill} onPress={() => setShowExitConfirm(false)} />
-          <View style={styles.exitDialog} accessibilityRole="alert">
+          <View style={[styles.exitDialog, dialog && styles.exitDialogWeb]} accessibilityRole="alert">
             <View style={styles.exitIcon}>
               <Ionicons name="log-out-outline" size={26} color={WarshPalette.parchment} />
             </View>
-            <Text style={styles.exitTitle}>{lab ? t("lab.leaveTitle") : t("player.leaveLessonTitle")}</Text>
-            <Text style={styles.exitBody}>
+            <Text style={[styles.exitTitle, dialog && styles.exitTitleWeb]}>{lab ? t("lab.leaveTitle") : t("player.leaveLessonTitle")}</Text>
+            <Text style={[styles.exitBody, dialog && styles.exitBodyWeb]}>
               {lab
                 ? t("lab.leaveBody")
                 : lesson?.template === "SPOKEN_PHRASES"
@@ -1765,12 +1768,16 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
               onPress={() => setShowExitConfirm(false)}
               style={styles.exitPrimary}
             />
-            <BrandButton
-              title={lab ? t("lab.leave") : t("player.leaveLesson")}
-              variant="danger"
-              onPress={() => leaveLesson(false)}
-              style={styles.exitSecondary}
-            />
+            {dialog ? (
+              <DialogTextButton title={leaveLabel} danger onPress={() => leaveLesson(false)} />
+            ) : (
+              <BrandButton
+                title={leaveLabel}
+                variant="danger"
+                onPress={() => leaveLesson(false)}
+                style={styles.exitSecondary}
+              />
+            )}
           </View>
         </View>
       </Modal>
@@ -2966,6 +2973,9 @@ const styles = StyleSheet.create({
     borderRadius: Radii.xl,
     backgroundColor: WarshPalette.parchmentBg,
   },
+  exitDialogWeb: { width: "100%", maxWidth: 420, alignSelf: "center" },
+  exitTitleWeb: { fontSize: 20, lineHeight: 26 },
+  exitBodyWeb: { fontSize: 15, lineHeight: 22 },
   exitIcon: {
     width: 56,
     height: 56,

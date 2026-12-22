@@ -7,13 +7,15 @@ import { useT } from "@i18n/index";
 import { useQuranStore } from "@stores/quranStore";
 import { track } from "@services/analytics";
 import { BottomSheetModal, SheetScrollView } from "../BottomSheetModal";
+import { DialogHeader, DialogTextButton, useWebDialog, type DialogType } from "../WebDialog";
 import { Colors, Fonts, FontSizes, LineHeights, Radii, Spacing, WarshPalette } from "../../constants/theme";
 import { hasTajweed, isIndoPak, segmentsOf, wordText, type MushafLayout, type QuranWord } from "../../services/quran/data";
 import { TAJWEED_LEGEND, TAJWEED_RULES, rulesInWord } from "../../services/quran/tajweed";
 import { QURAN_TRANSLATION_ENABLED, TRANSLATIONS, type QuranTranslation } from "../../services/quran/translations";
 import { INDOPAK_FONT, QURAN_FONT } from "./MushafPage";
 
-function BottomSheet({ visible, onClose, children }: { visible: boolean; onClose: () => void; children: ReactNode }) {
+function BottomSheet({ visible, onClose, dialog, children }: { visible: boolean; onClose: () => void; dialog: DialogType; children: ReactNode }) {
+  const asDialog = useWebDialog();
   const insets = useSafeAreaInsets();
   const { height } = useWindowDimensions();
   return (
@@ -25,13 +27,14 @@ function BottomSheet({ visible, onClose, children }: { visible: boolean; onClose
     <BottomSheetModal
       visible={visible}
       onClose={onClose}
+      dialog={dialog}
       scrimStyle={styles.scrim}
       sheetStyle={[
         styles.sheet,
         { maxHeight: Math.round(height * 0.85), paddingBottom: Math.max(insets.bottom, 24) + Spacing.xl },
       ]}
     >
-      <View style={styles.handle} />
+      {asDialog ? null : <View style={styles.handle} />}
       {children}
     </BottomSheetModal>
   );
@@ -47,6 +50,7 @@ const LAYOUTS: { key: string; titleKey: string; subKey: string; layout?: MushafL
 
 export function QuranSettingsSheet({ visible, onClose }: { visible: boolean; onClose: () => void }) {
   const t = useT();
+  const dialog = useWebDialog();
   const current = useQuranStore((s) => s.layout);
   const setLayout = useQuranStore((s) => s.setLayout);
   const tajweed = useQuranStore((s) => s.tajweed);
@@ -63,13 +67,13 @@ export function QuranSettingsSheet({ visible, onClose }: { visible: boolean; onC
   ];
 
   return (
-    <BottomSheet visible={visible} onClose={onClose}>
-      <View style={styles.headRow}>
+    <BottomSheet visible={visible} onClose={onClose} dialog="content">
+      {dialog ? <DialogHeader title={t("quran.settings.title")} onClose={onClose} /> : <View style={styles.headRow}>
         <Text style={styles.title}>{t("quran.settings.title")}</Text>
         <Pressable onPress={onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.close")}>
           <Ionicons name="close" size={22} color={WarshPalette.subtleBrown} />
         </Pressable>
-      </View>
+      </View>}
 
       <SheetScrollView style={styles.sheetScroll} showsVerticalScrollIndicator={false} contentContainerStyle={styles.sheetBody}>
         <Text style={styles.label}>{t("quran.settings.layout")}</Text>
@@ -210,11 +214,12 @@ export function TajweedRuleSheet({
   onClose: () => void;
 }) {
   const t = useT();
+  const dialog = useWebDialog();
   const codes = word ? rulesInWord(word) : [];
   const segments = word ? segmentsOf(word) : null;
 
   return (
-    <BottomSheet visible={word !== null} onClose={onClose}>
+    <BottomSheet visible={word !== null} onClose={onClose} dialog="confirm">
       {word ? (
         <SheetScrollView style={styles.sheetScroll} showsVerticalScrollIndicator={false} contentContainerStyle={styles.sheetBody}>
           <View style={styles.wordRow}>
@@ -243,10 +248,10 @@ export function TajweedRuleSheet({
               </View>
             );
           })}
-          <Text style={styles.footnote}>{t("quran.tajweedHint")}</Text>
-          <Pressable onPress={onClose} style={styles.closeButton} accessibilityRole="button">
+          <Text style={[styles.footnote, dialog && styles.footnoteDialog]}>{t("quran.tajweedHint")}</Text>
+          {dialog ? <DialogTextButton title={t("common.close")} onPress={onClose} /> : <Pressable onPress={onClose} style={styles.closeButton} accessibilityRole="button">
             <Text style={styles.aboutText}>{t("common.close")}</Text>
-          </Pressable>
+          </Pressable>}
         </SheetScrollView>
       ) : null}
     </BottomSheet>
@@ -399,6 +404,7 @@ const styles = StyleSheet.create({
     color: WarshPalette.subtleBrown,
     marginTop: Spacing.xs,
   },
+  footnoteDialog: { textAlign: "center" },
   aboutRow: {
     minHeight: 48,
     flexDirection: "row",

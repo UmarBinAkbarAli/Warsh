@@ -21,6 +21,7 @@ import { pickLocalized, useTranslationLanguage } from "@services/language";
 import { getEveryAyahAudioUrl } from "@services/quranAudio";
 import { ScreenHeader } from "@components/ScreenHeader";
 import { BottomSheetModal } from "@components/BottomSheetModal";
+import { DialogTextButton, useWebDialog } from "@components/WebDialog";
 import { BrandButton } from "@components/BrandButton";
 import { useT } from "@i18n/index";
 import { isDesktopWeb } from "@components/WebPage";
@@ -128,16 +129,18 @@ function WordSheet({
   const insets = useSafeAreaInsets();
   const translationLanguage = useTranslationLanguage();
   const t = useT();
+  const dialog = useWebDialog();
   const known = word?.state === "gold" || word?.state === "ink";
   return (
     <BottomSheetModal
       visible={visible}
       onClose={onDismiss}
+      dialog="confirm"
       scrimStyle={styles.sheetScrim}
       sheetStyle={[styles.sheetContainer, { paddingBottom: Spacing.xl * 2 + insets.bottom }]}
     >
       <View>
-          <View style={styles.sheetHandle} />
+          {dialog ? null : <View style={styles.sheetHandle} />}
           {word ? (
             <>
               <View style={styles.sheetArabicRow}>
@@ -165,11 +168,15 @@ function WordSheet({
                 </View>
               </View>
               {word.vocabId ? (
-                <BrandButton title={t("tadabbur.viewDetails")} onPress={onViewDetail} style={styles.sheetDetailBtn} />
+                <BrandButton title={t("tadabbur.viewDetails")} onPress={onViewDetail} style={dialog ? styles.sheetDetailBtnDialog : styles.sheetDetailBtn} />
               ) : null}
-              <TouchableOpacity style={styles.sheetDismissBtn} onPress={onDismiss} accessibilityRole="button">
-                <Text style={styles.sheetDismissBtnText}>{t("common.close")}</Text>
-              </TouchableOpacity>
+              {dialog ? (
+                <DialogTextButton title={t("common.close")} onPress={onDismiss} />
+              ) : (
+                <TouchableOpacity style={styles.sheetDismissBtn} onPress={onDismiss} accessibilityRole="button">
+                  <Text style={styles.sheetDismissBtnText}>{t("common.close")}</Text>
+                </TouchableOpacity>
+              )}
             </>
           ) : null}
       </View>
@@ -501,6 +508,7 @@ const styles = StyleSheet.create({
   sheetStateBadgeText: { color: WarshPalette.bodyBrown, fontFamily: Fonts.regular, fontSize: 13, lineHeight: 18 },
   sheetStateBadgeTextKnown: { color: WarshPalette.sageDeep, fontFamily: Fonts.bold },
   sheetDetailBtn: { marginTop: Spacing.xl },
+  sheetDetailBtnDialog: { marginTop: Spacing.gutter },
   sheetDismissBtn: { minHeight: 48, marginTop: 6, alignItems: "center", justifyContent: "center" },
   sheetDismissBtnText: { color: WarshPalette.navy, fontFamily: Fonts.semiBold, fontSize: FontSizes.bodyL },
 });

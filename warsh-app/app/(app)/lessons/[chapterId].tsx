@@ -18,6 +18,7 @@ import { ArabicText } from "@components/ArabicText";
 import { ScreenHeader } from "@components/ScreenHeader";
 import { StatusBarBacking } from "@components/StatusBarBacking";
 import { BottomSheetModal } from "@components/BottomSheetModal";
+import { DialogHeader, DialogTextButton, useWebDialog } from "@components/WebDialog";
 import { BrandButton } from "@components/BrandButton";
 import { useLanguage, useTranslationLanguage, pickLocalized } from "@services/language";
 import { lessonsWithCheckpoint } from "@services/lessonCheckpoint";
@@ -129,7 +130,8 @@ function StatusBadge({ label, compact = false }: { label: string; compact?: bool
 // beneath it.
 function SheetSurface({ children }: { children: React.ReactNode }) {
   const insets = useSafeAreaInsets();
-  return <View style={{ paddingBottom: insets.bottom + Spacing.xl }}>{children}</View>;
+  const dialog = useWebDialog();
+  return <View style={dialog ? null : { paddingBottom: insets.bottom + Spacing.xl }}>{children}</View>;
 }
 
 function LessonPreviewSheet({
@@ -145,6 +147,7 @@ function LessonPreviewSheet({
 }) {
   const language = useTranslationLanguage();
   const t = useT();
+  const dialog = useWebDialog();
   if (!lesson) return null;
 
   // A lab backfilled as skipped into a finished chapter is still new to the
@@ -153,6 +156,13 @@ function LessonPreviewSheet({
   const skipped = lesson.isSkippedByPlacement && !isNewLab;
   const ctaLabel =
     lesson.isCompleted || skipped ? t("chapter.reviewLesson") : t("chapter.startLesson");
+  const title = pickLocalized(lesson.title, lesson.titleUr, language);
+  const typePill = (
+    <View style={[styles.typePill, dialog && styles.typePillDialog]}>
+      <Ionicons name={lessonKindIcon(lesson)} size={14} color={WarshPalette.gold} />
+      <Text style={styles.typePillText}>{lessonKindLabel(lesson, t)}</Text>
+    </View>
+  );
 
   return (
     <BottomSheetModal
@@ -163,22 +173,24 @@ function LessonPreviewSheet({
       sheetStyle={styles.sheetContainer}
     >
         <SheetSurface>
-          <View style={styles.sheetHandle} />
-
-          {/* Lesson type pill */}
-          <View style={styles.typePill}>
-            <Ionicons name={lessonKindIcon(lesson)} size={14} color={WarshPalette.gold} />
-            <Text style={styles.typePillText}>{lessonKindLabel(lesson, t)}</Text>
-          </View>
+          {dialog ? (
+            <DialogHeader title={title} rtl={language === "ur"} />
+          ) : (
+            <>
+              <View style={styles.sheetHandle} />
+              {typePill}
+            </>
+          )}
 
           {/* Titles */}
           {lesson.titleAr ? (
             <ArabicText size="lg" style={styles.sheetTitleAr}>{lesson.titleAr}</ArabicText>
           ) : null}
-          <Text style={styles.sheetTitleEn}>{pickLocalized(lesson.title, lesson.titleUr, language)}</Text>
+          {dialog ? null : <Text style={styles.sheetTitleEn}>{title}</Text>}
 
           {/* XP row */}
-          <View style={styles.sheetMetaRow}>
+          <View style={[styles.sheetMetaRow, dialog && styles.sheetMetaRowDialog]}>
+            {dialog ? typePill : null}
             <View style={styles.sheetMetaItem}>
               <Ionicons name="flash-outline" size={16} color={WarshPalette.gold} />
               <Text style={styles.sheetMetaText}>{t("chapter.xp", { count: lesson.xpReward })}</Text>
@@ -196,10 +208,14 @@ function LessonPreviewSheet({
             ) : null}
           </View>
 
-          <BrandButton title={ctaLabel} onPress={onStart} style={{ marginTop: Spacing.lg }} />
-          <TouchableOpacity style={styles.sheetCancelBtn} onPress={onDismiss}>
-            <Text style={styles.sheetCancelText}>{t("chapter.cancel")}</Text>
-          </TouchableOpacity>
+          <BrandButton title={ctaLabel} onPress={onStart} style={{ marginTop: dialog ? Spacing.gutter : Spacing.lg }} />
+          {dialog ? (
+            <DialogTextButton title={t("chapter.cancel")} onPress={onDismiss} />
+          ) : (
+            <TouchableOpacity style={styles.sheetCancelBtn} onPress={onDismiss}>
+              <Text style={styles.sheetCancelText}>{t("chapter.cancel")}</Text>
+            </TouchableOpacity>
+          )}
         </SheetSurface>
     </BottomSheetModal>
   );
@@ -923,6 +939,8 @@ const styles = StyleSheet.create({
   sheetTitleAr: { color: WarshPalette.ink, textAlign: "right", marginBottom: Spacing.xs },
   sheetTitleEn: { color: WarshPalette.ink, fontFamily: Fonts.display, fontSize: FontSizes.h2, lineHeight: LineHeights.h2, marginBottom: Spacing.md },
   sheetMetaRow: { flexDirection: "row", gap: Spacing.lg },
+  sheetMetaRowDialog: { alignItems: "center", marginTop: Spacing.sm },
+  typePillDialog: { alignSelf: "auto", marginBottom: 0 },
   sheetMetaItem: { flexDirection: "row", alignItems: "center", gap: 6 },
   sheetMetaText: { color: WarshPalette.bodyBrown, fontFamily: Fonts.regular, fontSize: FontSizes.bodyM },
   sheetCancelBtn: { alignItems: "center", paddingVertical: Spacing.md },
