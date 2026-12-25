@@ -26,6 +26,10 @@ import {
 // navy for high-emphasis CTA surfaces.
 export const WarshPalette = PaletteTokens;
 
+// The gold inside assets/images/warsh-logo.png. It is the artwork's own colour,
+// not a UI token: use it only to draw the logo itself.
+export const WarshBrand = { logoGold: "#B9914B" } as const;
+
 // Quran reader (Pen section 27). Tajweed colours follow the printed Madani
 // tajweed mushaf convention hafiz students already know: green for nasal
 // rules, blue for qalqalah, reds and oranges for madd by length, grey for

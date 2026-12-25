@@ -21,6 +21,12 @@ class MainActivity : ReactActivity() {
     SplashScreenManager.registerOnActivity(this)
     // @generated end expo-splashscreen
     super.onCreate(null)
+    // The first launch starts on plain paper and the app writes the logo out
+    // (components/splash). From then on Android can show the finished logo the
+    // moment the icon is tapped; the system remembers this for the next start.
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+      splashScreen.setSplashScreenTheme(R.style.Theme_App_SplashScreen_Logo)
+    }
   }
 
   /**
