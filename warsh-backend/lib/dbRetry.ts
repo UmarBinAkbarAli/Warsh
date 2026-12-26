@@ -33,6 +33,8 @@ const RETRYABLE_MESSAGES = [
   "failed to acquire permit to connect",
   "connection closed",
   "connection terminated",
+  "query read timeout",
+  "timeout exceeded when trying to connect",
   "timed out fetching a new connection",
   "econnreset",
   "etimedout",

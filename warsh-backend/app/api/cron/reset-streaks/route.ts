@@ -22,7 +22,8 @@ export const maxDuration = 300;
 // own and the monitor records an error that says how far it got. Rows left
 // unwritten stay in tomorrow's selection, and resolveMissedStreakDays charges
 // every missed day, so stopping early loses nothing.
-const RUN_BUDGET_MS = 270_000;
+// Reserve a full checkout (2 x 10s), query (30s), and telemetry margin.
+const RUN_BUDGET_MS = 230_000;
 
 const MONITOR_SLUG = "apicronreset-streaks";
 
@@ -40,16 +41,27 @@ export async function GET(request: Request) {
   // the platform treats a daily schedule as "some time inside that hour" —
   // observed check-ins have landed anywhere from :02 to :50 — and a one-minute
   // window reported every one of them as missed.
-  return Sentry.withMonitor(MONITOR_SLUG, () => runResetStreaks(), {
-    schedule: { type: "crontab", value: "0 23 * * *" },
-    checkinMargin: 55,
-    maxRuntime: 5,
-    timezone: "Etc/UTC",
-  });
+  try {
+    return await Sentry.withMonitor(MONITOR_SLUG, runResetStreaks, {
+      schedule: { type: "crontab", value: "0 23 * * *" },
+      checkinMargin: 55,
+      maxRuntime: 5,
+      timezone: "Etc/UTC",
+    });
+  } finally {
+    // Deliver the closing check-in before the serverless instance can freeze.
+    const flushed = await Sentry.flush(2_000).catch(() => false);
+    if (!flushed) console.warn("[cron/reset-streaks] Sentry flush incomplete");
+  }
 }
 
 async function runResetStreaks() {
   const startedAt = Date.now();
+  function checkBudget() {
+    if (Date.now() - startedAt >= RUN_BUDGET_MS) {
+      throw new Error("Streak reset deadline reached before database attempt");
+    }
+  }
   const now = new Date();
   const previousBoundary = getPrevious4amPKTBoundary(now);
 
@@ -62,8 +74,9 @@ async function runResetStreaks() {
   // below move the row out of this selection, so a retry — or tomorrow's run
   // after a hard failure — picks up only what is genuinely left, and
   // resolveMissedStreakDays counts every day a failed night left behind.
-  const staleStreaks = await withDbRetry("cron/reset-streaks:select", () =>
-    prisma.streak.findMany({
+  const staleStreaks = await withDbRetry("cron/reset-streaks:select", () => {
+    checkBudget();
+    return prisma.streak.findMany({
       where: {
         currentStreak: { gt: 0 },
         OR: [
@@ -72,8 +85,8 @@ async function runResetStreaks() {
         ],
       },
       select: { id: true, streakFreezes: true, lastActiveDate: true },
-    }),
-  );
+    });
+  });
 
   const selectMs = Date.now() - startedAt;
   let reset = 0;
@@ -104,8 +117,9 @@ async function runResetStreaks() {
       streakFreezes: streak.streakFreezes,
       lastActiveDate: streak.lastActiveDate,
     };
-    const { count } = await withDbRetry(`cron/reset-streaks:${resolution.action}`, () =>
-      prisma.streak.updateMany({
+    const { count } = await withDbRetry(`cron/reset-streaks:${resolution.action}`, () => {
+      checkBudget();
+      return prisma.streak.updateMany({
         where: snapshot,
         data:
           resolution.action === "freeze"
@@ -115,8 +129,8 @@ async function runResetStreaks() {
                 lastActiveDate: resolution.lastActiveDate,
               }
             : { currentStreak: 0 },
-      }),
-    );
+      });
+    });
 
     if (count === 0) skipped++;
     else if (resolution.action === "freeze") frozen++;
