@@ -4,14 +4,16 @@ import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { Component } from "react";
-import { ActivityIndicator, View, Text } from "react-native";
+import { View, Text } from "react-native";
 import { PaperProvider } from "react-native-paper";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 import { WebShell } from "../components/WebShell";
 import { AppUpdateBanner } from "../components/AppUpdateBanner";
+import { SplashOverlay } from "../components/splash/SplashOverlay";
 import { WarshPaperTheme } from "../constants/paperTheme";
 import { Colors } from "../constants/theme";
+import { useSplashStore } from "../stores/splashStore";
 
 const sentryEnabled = initSentry();
 
@@ -24,6 +26,10 @@ class ErrorBoundary extends Component<
     const msg = error instanceof Error ? error.message : String(error);
     const stack = error instanceof Error ? (error.stack ?? "") : "";
     return { hasError: true, errorMessage: msg, errorStack: stack };
+  }
+  componentDidCatch() {
+    // Never leave the splash covering the error screen.
+    useSplashStore.getState().finish();
   }
   render() {
     if (this.state.hasError) {
@@ -111,34 +117,28 @@ function RootLayout() {
     console.error("Failed to load custom fonts:", fontError);
   }
 
-  if (!fontsLoaded && !fontError) {
-    return (
-      <View
-        style={{
-          flex: 1,
-          backgroundColor: Colors.bg.primary,
-          alignItems: "center",
-          justifyContent: "center",
-        }}
-      >
-        <ActivityIndicator size="large" color={Colors.accent.gold} />
-      </View>
-    );
-  }
+  const fontsSettled = fontsLoaded || Boolean(fontError);
 
+  // The splash sits on top from the first frame, fonts or not, and leaves once
+  // the first screen is ready underneath it.
   return (
-    <ErrorBoundary>
-      <SafeAreaProvider>
-        <PaperProvider theme={WarshPaperTheme}>
-          {/* Every screen is cream at the top except the You tab, which flips this while focused. */}
-          <StatusBar style="dark" />
-          <WebShell>
-            <Stack screenOptions={{ headerShown: false }} />
-          </WebShell>
-          <AppUpdateBanner />
-        </PaperProvider>
-      </SafeAreaProvider>
-    </ErrorBoundary>
+    <View style={{ flex: 1, backgroundColor: Colors.bg.primary }}>
+      {fontsSettled ? (
+        <ErrorBoundary>
+          <SafeAreaProvider>
+            <PaperProvider theme={WarshPaperTheme}>
+              {/* Every screen is cream at the top except the You tab, which flips this while focused. */}
+              <StatusBar style="dark" />
+              <WebShell>
+                <Stack screenOptions={{ headerShown: false }} />
+              </WebShell>
+              <AppUpdateBanner />
+            </PaperProvider>
+          </SafeAreaProvider>
+        </ErrorBoundary>
+      ) : null}
+      <SplashOverlay appReady={fontsSettled} />
+    </View>
   );
 }
 

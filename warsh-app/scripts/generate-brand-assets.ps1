@@ -124,33 +124,10 @@ Save-Png $adaptive.Bitmap (Join-Path $assets "adaptive-icon.png")
 $adaptive.Graphics.Dispose()
 $adaptive.Bitmap.Dispose()
 
-# Splash image: centered lockup on the same parchment field Expo uses behind it.
-$splash = New-Canvas 1200 $false
-Draw-Motif $splash.Graphics 1200 16
-$sealPen = New-Object System.Drawing.Pen ([System.Drawing.Color]::FromArgb(35, $gold)), 5
-$splash.Graphics.DrawEllipse($sealPen, 350, 260, 500, 500)
-$splash.Graphics.DrawEllipse($sealPen, 405, 315, 390, 390)
-$sealPen.Dispose()
-
-$warshBrush = New-Object System.Drawing.SolidBrush $ink
-$dotBrush = New-Object System.Drawing.SolidBrush $sage
-$latinFont = New-Object System.Drawing.Font $latinFamily, 118, ([System.Drawing.FontStyle]::Bold), ([System.Drawing.GraphicsUnit]::Pixel)
-$dotFont = New-Object System.Drawing.Font $latinFamily, 76, ([System.Drawing.FontStyle]::Bold), ([System.Drawing.GraphicsUnit]::Pixel)
-$arabicFont = New-Object System.Drawing.Font $arabicFamily, 132, ([System.Drawing.FontStyle]::Bold), ([System.Drawing.GraphicsUnit]::Pixel)
-$captionFont = New-Object System.Drawing.Font $latinFamily, 46, ([System.Drawing.FontStyle]::Regular), ([System.Drawing.GraphicsUnit]::Pixel)
-
-Draw-CenteredText $splash.Graphics "Warsh" $latinFont $warshBrush 405 540
-Draw-CenteredText $splash.Graphics $middleDot $dotFont $dotBrush 598 548
-Draw-CenteredText $splash.Graphics $warshArabic $arabicFont $goldBrush 790 525
-Draw-CenteredText $splash.Graphics "Where Arabic is crafted." $captionFont $dotBrush 600 705
-
-Save-Png $splash.Bitmap (Join-Path $assets "splash.png")
-$splash.Graphics.Dispose()
-$splash.Bitmap.Dispose()
+# The splash is not generated here: see components/splash/splashArt.ts.
 
 $resDir = Join-Path $root "android\app\src\main\res"
 $iconPath = Join-Path $assets "icon.png"
-$splashPath = Join-Path $assets "splash.png"
 $mipmapSizes = @{
   "mipmap-mdpi" = 48
   "mipmap-hdpi" = 72
@@ -165,15 +142,7 @@ foreach ($entry in $mipmapSizes.GetEnumerator()) {
   Save-ScaledPng $iconPath (Join-Path $dir "ic_launcher_round.png") $entry.Value $entry.Value
 }
 
-Save-ScaledPng $splashPath (Join-Path $resDir "drawable\splashscreen_image.png") 900 900
-
 $goldBrush.Dispose()
-$warshBrush.Dispose()
-$dotBrush.Dispose()
 $markFont.Dispose()
 $adaptiveMarkFont.Dispose()
-$latinFont.Dispose()
-$dotFont.Dispose()
-$arabicFont.Dispose()
-$captionFont.Dispose()
 $privateFonts.Dispose()

@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   FlatList,
   Image,
@@ -21,6 +21,7 @@ import { GoogleAuthSection } from "@components/GoogleAuthSection";
 import { useIsDesktopWeb, WebAuthLayout } from "@components/WebAuthLayout";
 import { WEB_BASE_URL } from "@services/api";
 import { useLanguage } from "@services/language";
+import { useSplashStore } from "@stores/splashStore";
 import { useT } from "@i18n/index";
 import {
   Colors,
@@ -54,6 +55,15 @@ export default function OnboardingScreen() {
 
   const [index, setIndex] = useState(0);
   const listRef = useRef<FlatList>(null);
+
+  // The splash logo glides onto this one, so it stays hidden until that lands.
+  const logoRef = useRef<View>(null);
+  const splashDone = useSplashStore((state) => state.done);
+  const setSplashTarget = useSplashStore((state) => state.setTarget);
+  useEffect(() => {
+    setSplashTarget(logoRef);
+    return () => setSplashTarget(null);
+  }, [setSplashTarget]);
 
   // The slide track is laid out against the rendered content width, which on
   // web is the phone column rather than the window.
@@ -91,12 +101,14 @@ export default function OnboardingScreen() {
         {/* Top bar — logo. The app-language picker is hidden (owner, 2026-10-30):
             new accounts use the English interface; meanings are chosen on Learn. */}
         <View style={styles.topBar}>
-          <Image
-            source={require("../../assets/images/warsh-logo.png")}
-            style={styles.logo}
-            resizeMode="contain"
-            accessibilityLabel="Warsh"
-          />
+          <View ref={logoRef} collapsable={false} style={splashDone ? null : styles.logoWaiting}>
+            <Image
+              source={require("../../assets/images/warsh-logo.png")}
+              style={styles.logo}
+              resizeMode="contain"
+              accessibilityLabel="Warsh"
+            />
+          </View>
         </View>
 
         {/* Slides — hero art plus its copy move together. Desktop web shows
@@ -190,6 +202,9 @@ const styles = StyleSheet.create({
   logo: {
     width: 41,
     height: 28,
+  },
+  logoWaiting: {
+    opacity: 0,
   },
   track: {
     flexGrow: 0,

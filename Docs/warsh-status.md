@@ -547,6 +547,25 @@ Urdu-interface accounts keep Urdu; no data was changed. `i18n/ur.ts` and the
 Settings sheet's app branch stay so the picker can return. Android picks this up
 in the next Play release; web is live on push.
 
+### Splash screen, "The pen stroke" — 2026-12-25 (branch, not released)
+
+Approved in Figma (Screens > "Splash · pen stroke"). The first launch writes the
+calligraphy logo (و, ر, ش, then the three dots and "Warsh"); later launches show it
+finished. On Welcome the logo glides onto that screen's own logo, elsewhere the
+splash fades. Reduced motion skips the writing.
+
+- `components/splash/SplashOverlay.tsx` covers the app on Android.
+  `app/index.tsx` waits for it before opening a screen.
+- On web the drawing is inline in `public/index.html`, so it plays while the bundle
+  downloads; `SplashOverlay.web.tsx` hands over. It replaces the 2026-10-04 web
+  loading logo. The progress bar appears only after 3 seconds.
+- On Android 12+ `MainActivity` sets the logo splash theme for every launch after
+  the first. Android keeps that choice even when app data is cleared.
+- The drawing exists in three places that must change together: `splashArt.ts`,
+  `public/index.html` and `drawable/splashscreen_mark.xml`.
+- Tested on Android 14 and 15 emulators (signed out) and on web. Not tested: a real
+  phone, Android 11 or older, a signed-in launch on Android.
+
 ### Web dialogs — 2026-12-22
 
 **Built on `feat/web-centred-dialogs`; not merged, not live.** Design approved in the
