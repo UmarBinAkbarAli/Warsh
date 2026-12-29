@@ -292,6 +292,62 @@
         "en": "the mercy of Allah",
         "ur": "اللہ کی رحمت"
       }
+    },
+    {
+      "id": "ch03-l06-ex07",
+      "type": "MATCHING",
+      "xp_value": 1,
+      "left_column": [
+        {
+          "ar": "رَبِّ النَّاسِ",
+          "en": "Lord of mankind",
+          "ur": "انسانوں کا رب",
+          "ar_plain": "رب الناس",
+          "translit": "rabbin-nās"
+        },
+        {
+          "ar": "مَلِكِ النَّاسِ",
+          "en": "King of mankind",
+          "ur": "انسانوں کا بادشاہ",
+          "ar_plain": "ملك الناس",
+          "translit": "malikin-nās"
+        },
+        {
+          "ar": "إِلٰهِ النَّاسِ",
+          "en": "God of mankind",
+          "ur": "انسانوں کا معبود",
+          "ar_plain": "اله الناس",
+          "translit": "ilāhin-nās"
+        }
+      ],
+      "right_column": [
+        {
+          "en": "God of mankind",
+          "ur": "انسانوں کا معبود"
+        },
+        {
+          "en": "Lord of mankind",
+          "ur": "انسانوں کا رب"
+        },
+        {
+          "en": "King of mankind",
+          "ur": "انسانوں کا بادشاہ"
+        }
+      ],
+      "correct_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
     }
   ],
   "discover_cards": [
@@ -423,20 +479,56 @@
     },
     {
       "text": {
-        "ar": "رَبِّ النَّاسِ، مَلِكِ النَّاسِ، إِلَٰهِ النَّاسِ",
-        "en": "Lord of mankind, King of mankind, God of mankind",
-        "ur": "انسانوں کا رب، انسانوں کا بادشاہ، انسانوں کا معبود",
-        "ar_plain": "رب الناس ملك الناس إله الناس",
-        "translit": "rabbi n-nās, maliki n-nās, ilāhi n-nās"
+        "ar": "رَبِّ النَّاسِ",
+        "en": "Lord of mankind",
+        "ur": "انسانوں کا رب",
+        "ar_plain": "رب الناس",
+        "translit": "rabbin-nās"
       },
       "type": "WORD",
       "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch20-mankind-lord.webp",
       "explanation": {
-        "en": "Three idafas in a row, from Surah An-Nas 114:1 to 3.",
-        "ur": "سورۃ الناس 114:1 تا 3 میں لگاتار تین اضافتیں۔"
+        "en": "رَبِّ النَّاسِ is an idafa: رَبِّ (Lord of) + النَّاسِ (mankind).",
+        "ur": "رَبِّ النَّاسِ ایک اضافت ہے: رَبِّ (رب) + النَّاسِ (انسانوں کا)۔"
       },
       "introduces_vocab": {
         "ar_plain": "رب"
+      }
+    },
+    {
+      "text": {
+        "ar": "مَلِكِ النَّاسِ",
+        "en": "King of mankind",
+        "ur": "انسانوں کا بادشاہ",
+        "ar_plain": "ملك الناس",
+        "translit": "malikin-nās"
+      },
+      "type": "WORD",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch18-king-of-mankind-76460b81.webp",
+      "explanation": {
+        "en": "مَلِك means king or sovereign. مَلِكِ النَّاسِ is 'King of mankind.'",
+        "ur": "مَلِك کا مطلب بادشاہ یا فرمانروا ہے۔ مَلِكِ النَّاسِ کا مطلب 'انسانوں کا بادشاہ' ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "ملك"
+      }
+    },
+    {
+      "text": {
+        "ar": "إِلٰهِ النَّاسِ",
+        "en": "God of mankind",
+        "ur": "انسانوں کا معبود",
+        "ar_plain": "اله الناس",
+        "translit": "ilāhin-nās"
+      },
+      "type": "WORD",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch20-mankind-lord.webp",
+      "explanation": {
+        "en": "إِلٰه means a god or one who is worshipped. إِلٰهِ النَّاسِ is 'God of mankind.'",
+        "ur": "إِلٰه کا مطلب معبود ہے۔ إِلٰهِ النَّاسِ کا مطلب 'انسانوں کا معبود' ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "اله"
       }
     }
   ],
