@@ -1,22 +1,19 @@
-import type { ComponentProps } from "react";
-import { useEffect, useRef, useState } from "react";
-import { Animated, StyleSheet, Text, View } from "react-native";
-import { Icon, type IconName } from "@components/Icon";
+import { useState } from "react";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { ArabicText } from "@components/ArabicText";
 import { BrandButton } from "@components/BrandButton";
-import { CelebrationEmblem } from "@components/CelebrationEmblem";
+import { MilestoneCard } from "@components/celebration/MilestoneCard";
+import type { IconName } from "@components/Icon";
+import { useT } from "@i18n/index";
 import { shouldOfferCommitmentPrompt } from "@services/commitmentPrompt";
 import { useAuthStore } from "@stores/authStore";
 import {
   Colors,
   FontSizes,
   Fonts,
-  LineHeights,
   Radii,
-  Shadows,
   Spacing,
   WarshPalette,
 } from "../../constants/theme";
@@ -55,6 +52,7 @@ function getBadge(key: string): IconName {
 
 export default function MilestoneCelebrationScreen() {
   const router = useRouter();
+  const t = useT();
   const insets = useSafeAreaInsets();
   const userId = useAuthStore((state) => state.user?.id);
   const { achievements: achievementsParam, nextRoute } =
@@ -72,28 +70,8 @@ export default function MilestoneCelebrationScreen() {
   })();
 
   const [index, setIndex] = useState(0);
-  const scaleAnim = useRef(new Animated.Value(0)).current;
-  const opacityAnim = useRef(new Animated.Value(0)).current;
   const current = achievements[index];
   const isLast = index === achievements.length - 1;
-
-  useEffect(() => {
-    scaleAnim.setValue(0);
-    opacityAnim.setValue(0);
-    Animated.parallel([
-      Animated.spring(scaleAnim, {
-        toValue: 1,
-        friction: 6,
-        tension: 54,
-        useNativeDriver: true,
-      }),
-      Animated.timing(opacityAnim, {
-        toValue: 1,
-        duration: 300,
-        useNativeDriver: true,
-      }),
-    ]).start();
-  }, [index, opacityAnim, scaleAnim]);
 
   function handleContinue() {
     if (!isLast) {
@@ -127,42 +105,21 @@ export default function MilestoneCelebrationScreen() {
         },
       ]}
     >
-      <View style={styles.content}>
-        <Text style={styles.eyebrow}>MILESTONE UNLOCKED</Text>
-
-        <Animated.View
-          style={[
-            styles.milestoneCard,
-            { transform: [{ scale: scaleAnim }], opacity: opacityAnim },
-          ]}
-        >
-          <View style={styles.cornerLineLeft} />
-          <View style={styles.cornerLineRight} />
-          <CelebrationEmblem icon={getBadge(current.key)} tone="dark" />
-
-          {current.titleAr ? (
-            <ArabicText size="lg" style={styles.arabicTitle}>
-              {current.titleAr}
-            </ArabicText>
-          ) : null}
-          <Text style={styles.titleEn}>{current.title}</Text>
-          <View style={styles.xpBadge}>
-            <Icon name="sparkles-outline" size={14} color={WarshPalette.navy} />
-            <Text style={styles.xpText}>+{current.xpReward} points</Text>
-          </View>
-        </Animated.View>
-
-        <Animated.View style={[styles.blessingCard, { opacity: opacityAnim }]}>
-          <ArabicText size="md" style={styles.blessingArabic}>
-            بَارَكَ اللهُ فِيكَ
-          </ArabicText>
-          <Text style={styles.encouragement}>May Allah bless your effort.</Text>
-        </Animated.View>
+      <ScrollView style={styles.scroll} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+        <MilestoneCard
+          key={index}
+          eyebrow={t("milestones.celebration.eyebrow")}
+          icon={getBadge(current.key)}
+          arabic={current.titleAr ?? current.title}
+          meaning={current.key in BADGE_MAP ? t(`milestones.meaning.${current.key}`) : null}
+          points={t("milestones.points", { count: current.xpReward })}
+          blessing={t("milestones.celebration.blessing")}
+        />
 
         {achievements.length > 1 ? (
           <View style={styles.progress}>
             <Text style={styles.progressLabel}>
-              {index + 1} of {achievements.length}
+              {t("milestones.celebration.position", { index: index + 1, total: achievements.length })}
             </Text>
             <View style={styles.dots}>
               {achievements.map((_, dotIndex) => (
@@ -177,11 +134,11 @@ export default function MilestoneCelebrationScreen() {
             </View>
           </View>
         ) : null}
-      </View>
+      </ScrollView>
 
       <View style={styles.footer}>
         <BrandButton
-          title={isLast ? "Continue" : "Next milestone"}
+          title={isLast ? t("common.continue") : t("milestones.celebration.next")}
           onPress={handleContinue}
           style={styles.cta}
         />
@@ -198,106 +155,17 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
   },
-  content: {
+  scroll: {
     flex: 1,
     width: "100%",
     maxWidth: 440,
+  },
+  content: {
+    flexGrow: 1,
     justifyContent: "center",
     alignItems: "center",
-    gap: Spacing.lg,
-  },
-  eyebrow: {
-    color: WarshPalette.goldText,
-    fontFamily: Fonts.semiBold,
-    fontSize: FontSizes.label,
-    lineHeight: LineHeights.label,
-    letterSpacing: 1.7,
-  },
-  milestoneCard: {
-    width: "100%",
-    minHeight: 300,
-    overflow: "hidden",
-    alignItems: "center",
-    justifyContent: "center",
-    paddingHorizontal: Spacing.xl,
-    paddingVertical: Spacing.xxl,
-    borderRadius: Radii.xl,
-    borderWidth: 1,
-    borderColor: WarshPalette.gold,
-    backgroundColor: WarshPalette.navy,
-    ...Shadows.card,
-  },
-  cornerLineLeft: {
-    position: "absolute",
-    top: 16,
-    left: 16,
-    width: 38,
-    height: 38,
-    borderTopWidth: 1,
-    borderLeftWidth: 1,
-    borderColor: WarshPalette.gold,
-    borderTopLeftRadius: Radii.sm,
-  },
-  cornerLineRight: {
-    position: "absolute",
-    right: 16,
-    bottom: 16,
-    width: 38,
-    height: 38,
-    borderRightWidth: 1,
-    borderBottomWidth: 1,
-    borderColor: WarshPalette.gold,
-    borderBottomRightRadius: Radii.sm,
-  },
-  arabicTitle: {
-    marginTop: Spacing.lg,
-    color: WarshPalette.parchment,
-    textAlign: "center",
-  },
-  titleEn: {
-    marginTop: Spacing.sm,
-    fontFamily: Fonts.bold,
-    fontSize: FontSizes.displayL,
-    color: WarshPalette.white,
-    textAlign: "center",
-    lineHeight: LineHeights.displayL,
-  },
-  xpBadge: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: Spacing.xs,
-    backgroundColor: WarshPalette.parchment,
-    paddingHorizontal: Spacing.lg,
-    paddingVertical: Spacing.sm,
-    borderRadius: Radii.full,
-    marginTop: Spacing.lg,
-  },
-  xpText: {
-    fontFamily: Fonts.semiBold,
-    fontSize: FontSizes.bodyM,
-    color: WarshPalette.navy,
-  },
-  blessingCard: {
-    width: "100%",
-    paddingHorizontal: Spacing.lg,
-    paddingVertical: Spacing.md,
-    alignItems: "center",
-    borderRadius: Radii.md,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: WarshPalette.defaultCardBorder,
-    backgroundColor: WarshPalette.parchmentBg,
-    ...Shadows.card,
-  },
-  blessingArabic: {
-    color: WarshPalette.sageDeep,
-    textAlign: "center",
-  },
-  encouragement: {
-    fontFamily: Fonts.italic,
-    fontSize: FontSizes.bodyM,
-    color: WarshPalette.bodyBrown,
-    textAlign: "center",
-    lineHeight: LineHeights.bodyM,
+    gap: Spacing.md,
+    paddingBottom: Spacing.md,
   },
   progress: {
     alignItems: "center",

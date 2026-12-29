@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { AccessibilityInfo, Animated, Easing } from "react-native";
 
-import { vibrateForAnswer } from "@services/haptics";
+import { vibrateFor } from "@services/haptics";
 
 // Timings in ms, from the approved Figma sections "Correct answer · the word
 // answers back" (118:4104) and "Wrong answer · the pen shows the way" (122:4140).
@@ -110,7 +110,7 @@ export function useAnswerMotion(result: AnswerMotion["result"]): AnswerMotion {
       setSettledResult(null);
       return;
     }
-    void vibrateForAnswer(result);
+    void vibrateFor(result);
     if (reduceMotion.current) {
       finish();
       return;
