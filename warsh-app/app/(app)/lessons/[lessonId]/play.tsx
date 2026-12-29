@@ -29,6 +29,8 @@ import { prefetchChapter } from "@services/chapterPrefetch";
 import { useAuthStore } from "@stores/authStore";
 import { shouldOfferCommitmentPrompt } from "@services/commitmentPrompt";
 import { DialogTextButton, useWebDialog } from "@components/WebDialog";
+import { CompareCard } from "@components/lesson/CompareCard";
+import { compareHeading, plainArabic, type CompareExample } from "@services/compareCard";
 import { useWebPageStyle, webShellMode } from "@components/WebPage";
 
 // ---------------------------------------------------------------------------
@@ -118,6 +120,17 @@ function localizedText(value: any, language: "en" | "ur"): string | undefined {
 
 function exWrongExpl(ex: RawEx, language: "en" | "ur"): string | undefined {
   return localizedText(ex.explanation_on_wrong, language) ?? localizedText(ex.explanation, language);
+}
+
+function compareExamples(card: Record<string, any> | undefined, language: "en" | "ur"): CompareExample[] {
+  const examples = (card?.examples as Record<string, any>[] | undefined) ?? [];
+  return examples
+    .filter((example) => typeof example?.ar === "string" && example.ar.trim())
+    .map((example) => ({
+      ar: example.ar as string,
+      translit: example.translit as string | undefined,
+      meaning: localizedText(example, language),
+    }));
 }
 
 /** Prefix prose with a Unicode direction mark so the paragraph direction follows the
@@ -1127,7 +1140,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
           </AnswerRise>
         ) : (
           <>
-            <Text style={styles.feedbackWrongTitle}>{t("player.feedback.almost")}</Text>
+            <Text style={styles.feedbackWrongTitle}>{t(wrongExpl ? "player.feedback.almost" : "player.feedback.almostPlain")}</Text>
             {wrongExpl ? <Text style={[styles.feedbackExplanation, language === "ur" && styles.feedbackExplanationUrdu, styles.feedbackWrongExplanation]}>{withDirectionMark(wrongExpl, language)}</Text> : null}
             {containsArabic(arabicForDisplay) ? (
               <ArabicText size="sm" style={styles.feedbackCorrectAnswerArabic}>{getCorrectAnswerDisplay(currentExercise, language, t)}</ArabicText>
@@ -1639,9 +1652,14 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         const exampleLine = !text && examples?.[0]
           ? `${examples[0].ar as string} — ${localizedText(examples[0], language) ?? ""}`
           : undefined;
-        explanation   = localizedText(expl, language) ?? exampleLine;
+        explanation   = localizedText(expl, language) ?? (cardType === "CONTRAST" ? undefined : exampleLine);
       }
     }
+
+    // A compare card shows all of its examples; the others at most mention one.
+    const compared = cardType === "CONTRAST" ? compareExamples(card, language) : [];
+    const isCompare = compared.length >= 2;
+    const longTitle = isCompare && plainArabic(arabicText ?? "").length > 16;
 
     return (
       <View style={[styles.fullScreen, screenPadding]}>
@@ -1691,11 +1709,16 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             ) : null}
 
             {arabicText ? (
-              <ArabicText size="lg" style={styles.discoverArabic}>{arabicText}</ArabicText>
+              <ArabicText size="lg" style={StyleSheet.flatten([styles.discoverArabic, longTitle && styles.discoverArabicLong])}>{arabicText}</ArabicText>
+            ) : null}
+            {isCompare && translation ? (
+              <Text style={[styles.compareHeading, language === "ur" ? styles.rtlDirection : styles.ltrDirection]} accessibilityRole="header">
+                {withDirectionMark(compareHeading(translation, arabicText) ?? translation, language)}
+              </Text>
             ) : null}
             {/* Quranic ayat are never shown in transliteration (product rule), even
                 when the card carries one; it still keys the audio cache below. */}
-            {transliteration && cardType !== "AYAH_PREVIEW" ? <Text style={styles.discoverTransliteration}>{transliteration}</Text> : null}
+            {transliteration && cardType !== "AYAH_PREVIEW" && !isCompare ? <Text style={styles.discoverTransliteration}>{transliteration}</Text> : null}
 
             {arabicText ? (
               <View style={styles.discoverPlayRow}>
@@ -1713,9 +1736,11 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
               </View>
             ) : null}
 
-            {translation || explanation ? <View style={styles.discoverDivider} /> : null}
+            {isCompare ? <CompareCard title={card?.concept?.ar as string | undefined} examples={compared} language={language} /> : null}
 
-            {translation ? (
+            {!isCompare && (translation || explanation) ? <View style={styles.discoverDivider} /> : null}
+
+            {translation && !isCompare ? (
               <>
                 <Text style={styles.discoverEyebrow}>{t("player.meaningLabel")}</Text>
                 <Text style={[styles.discoverMeaning, language === "ur" ? styles.discoverProseRtl : styles.discoverProseLtr]}>
@@ -1726,15 +1751,17 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
 
             {explanation ? (
               <>
-                <Text style={[styles.discoverEyebrow, translation ? styles.discoverEyebrowSpaced : null]}>
-                  {t("player.whenYoudSayIt")}
-                </Text>
+                {isCompare ? null : (
+                  <Text style={[styles.discoverEyebrow, translation ? styles.discoverEyebrowSpaced : null]}>
+                    {t("player.whenYoudSayIt")}
+                  </Text>
+                )}
                 {/* An English explanation often opens with the Arabic word ("هَذَا means
                   'this'…"); Android's first-strong heuristic then lays the whole
                   paragraph out right-to-left and strands the full stop on the left.
                   `writingDirection` is iOS-only, so the direction mark does the job
                   on Android. */}
-              <Text style={[styles.discoverExplanation, language === "ur" ? styles.discoverProseRtl : styles.discoverProseLtr]}>
+              <Text style={[styles.discoverExplanation, isCompare && styles.compareNote, language === "ur" ? styles.discoverProseRtl : styles.discoverProseLtr]}>
                 {withDirectionMark(explanation, language)}
               </Text>
               </>
@@ -2887,6 +2914,24 @@ const styles = StyleSheet.create({
     lineHeight: LineHeights.arabicDiscover,
     textAlign: "center",
   },
+  // Two phrases in one title would fill the screen at the usual size.
+  discoverArabicLong: {
+    fontSize: desktopFontSize(30, "display"),
+    lineHeight: desktopLineHeight(48, 30, "display"),
+  },
+  compareHeading: {
+    marginTop: Spacing.xs,
+    color: WarshPalette.ink,
+    fontFamily: Fonts.display,
+    fontSize: desktopFontSize(24, "display"),
+    lineHeight: desktopLineHeight(30, 24, "display"),
+    textAlign: "center",
+  },
+  compareNote: {
+    marginTop: 18,
+  },
+  ltrDirection: { writingDirection: "ltr" },
+  rtlDirection: { writingDirection: "rtl" },
   discoverTranslation: {
     marginTop: 8,
     color: WarshPalette.bodyBrown,

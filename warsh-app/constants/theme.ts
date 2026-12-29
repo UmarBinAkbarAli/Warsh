@@ -45,6 +45,14 @@ export const SceneColors = {
   glassEdge: "rgba(255, 255, 255, 0.9)",
 } as const;
 
+// Lines and label of the compare card's tiles (Figma 3:6490), not in the synced
+// tokens yet.
+export const CompareColors = {
+  sageLine: "#C8D3BE",
+  sageLabel: "#3E4A39",
+  beigeLine: "#E6D9B8",
+} as const;
+
 // Quran reader (Pen section 27). Tajweed colours follow the printed Madani
 // tajweed mushaf convention hafiz students already know: green for nasal
 // rules, blue for qalqalah, reds and oranges for madd by length, grey for
