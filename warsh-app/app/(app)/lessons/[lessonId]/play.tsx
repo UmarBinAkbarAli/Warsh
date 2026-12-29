@@ -5,6 +5,9 @@ import { Image } from "expo-image";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import api, { API_BASE_URL, isSubscriptionRequiredError, subscriptionRequiredRoute } from "@services/api";
+import { AnswerContours, AnswerProgressFill, AnswerRise, AnsweredWord } from "@components/answer/AnswerFeedback";
+import { useAnswerMotion } from "@components/answer/answerMotion";
+import { AnswerOptions, type AnswerTone } from "@components/answer/AnswerOptions";
 import { ArabicText } from "@components/ArabicText";
 import { BrandButton } from "@components/BrandButton";
 import { PlayButton } from "@components/PlayButton";
@@ -487,6 +490,15 @@ function isTypedFillBlank(ex: RawEx | undefined) {
   return ex.mode === "TYPE" || !options || options.length === 0;
 }
 
+// Exercises that are answered by building or typing something, then "Check".
+const CHECKED_TYPES = ["WRITE_ARABIC", "HARAKAH_PLACEMENT", "WORD_ORDER", "BUILD_SENTENCE", "MATCHING", "GRAMMAR_PARSE"];
+
+/** True when tapping an option is the answer, so there is no Check button. */
+function answersOnTap(ex: RawEx | undefined) {
+  if (!ex || CHECKED_TYPES.includes(exType(ex)) || isTypedFillBlank(ex)) return false;
+  return !(exType(ex) === "CONVERSATION_BUILDER" && ex.response_mode === "BUILD");
+}
+
 // A matching choice is stored as "<position>␟<text>" so a category label that
 // appears on several cards ("nominal", "verbal") can be paired more than once.
 const MATCH_CHOICE_SEPARATOR = "␟";
@@ -639,6 +651,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
   const [spPhraseStep, setSpPhraseStep] = useState<"intro" | "shadow" | "recognition" | "phraseComplete">("intro");
   const [spRecognitionAnswer, setSpRecognitionAnswer] = useState<string | null>(null);
   const [spRecognitionAnswered, setSpRecognitionAnswered] = useState(false);
+  const [spRecognitionResult, setSpRecognitionResult] = useState<"correct" | "wrong">("correct");
 
   // Shorthand content accessor — avoids casting everywhere
   const c = (lesson?.content ?? {}) as Record<string, any>;
@@ -671,7 +684,8 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
     currentExercise, discoverCards.length, hasLab, track]);
   const selectedText  = getSelectedText(selectedAnswer);
   const answeredCorrectly = isAnswered && isAnswerCorrect(currentExercise, selectedAnswer, language, t);
-  const completedExerciseCount = Math.min(currentExerciseIndex + (isAnswered ? 1 : 0), exercises.length);
+  const answerMotion = useAnswerMotion(isAnswered ? (answeredCorrectly ? "correct" : "wrong") : null);
+  const spAnswerMotion = useAnswerMotion(spRecognitionAnswered ? spRecognitionResult : null);
   const { width: windowWidth } = useWindowDimensions();
   const dialog = useWebDialog();
   // The player is a Focus page (design system › Web layout): no sidebar, the
@@ -1057,27 +1071,17 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
     });
   }
 
-  function getOptionStyle(option: string) {
-    if (!isAnswered) return styles.optionButton;
+  function isCorrectOption(option: string) {
     const correct = exCorrectAnswer(currentExercise, language, t);
-    const isCorrect = containsArabic(option) || containsArabic(correct)
+    return containsArabic(option) || containsArabic(correct)
       ? option === correct
       : normalizeAnswer(option) === normalizeAnswer(correct);
-    if (isCorrect) return [styles.optionButton, styles.optionCorrect];
-    if (selectedText === option) return [styles.optionButton, styles.optionWrong];
-    return styles.optionButton;
   }
 
-  function getOptionTextStyle(option: string) {
-    const arabic = isArabicOnly(option);
-    if (!isAnswered) return arabic ? styles.optionArabicText : styles.optionText;
-    const correct = exCorrectAnswer(currentExercise, language, t);
-    const isCorrect = containsArabic(option) || containsArabic(correct)
-      ? option === correct
-      : normalizeAnswer(option) === normalizeAnswer(correct);
-    if (isCorrect) return arabic ? styles.optionArabicTextCorrect : styles.optionTextCorrect;
-    if (selectedText === option) return arabic ? styles.optionArabicTextWrong : styles.optionTextWrong;
-    return arabic ? styles.optionArabicText : styles.optionText;
+  function renderOptionLabel(option: string, tone: AnswerTone) {
+    if (tone === "correct") return renderMaybeArabic(option, styles.optionArabicTextCorrect, styles.optionTextCorrect);
+    if (tone === "wrong") return renderMaybeArabic(option, styles.optionArabicTextWrong, styles.optionTextWrong);
+    return renderMaybeArabic(option);
   }
 
   function updateMappedAnswer(key: string, value: string) {
@@ -1095,15 +1099,18 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
     const wrongExpl = exWrongExpl(currentExercise, language);
     const arabicForDisplay = exArabicText(currentExercise) ?? exCorrectAnswer(currentExercise, language, t);
     return (
-      <View
-        onLayout={(event) => setFeedbackHeight(event.nativeEvent.layout.height)}
+      <AnswerRise
+        motion={answerMotion}
+        part="panel"
+        onHeight={setFeedbackHeight}
         style={[styles.feedbackBar, answeredCorrectly ? styles.feedbackCorrect : styles.feedbackWrong]}
       >
+        <AnswerContours correct={answeredCorrectly} />
         {answeredCorrectly ? (
-          <>
+          <AnswerRise motion={answerMotion} part="panelBody">
             <ArabicText size="sm" style={styles.feedbackArabic}>بارك الله فيك</ArabicText>
             <Text style={styles.feedbackExplanation}>{t("player.feedback.correct")}</Text>
-          </>
+          </AnswerRise>
         ) : (
           <>
             <Text style={styles.feedbackWrongTitle}>{t("player.feedback.almost")}</Text>
@@ -1115,7 +1122,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             )}
           </>
         )}
-      </View>
+      </AnswerRise>
     );
   }
 
@@ -1127,8 +1134,10 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         {exercises.map((ex, index) => (
           <View
             key={`ex-${index}`}
-            style={[styles.progressSegment, index < completedExerciseCount ? styles.progressSegmentFilled : styles.progressSegmentEmpty]}
-          />
+            style={[styles.progressSegment, index < currentExerciseIndex ? styles.progressSegmentFilled : styles.progressSegmentEmpty]}
+          >
+            {isAnswered && index === currentExerciseIndex ? <AnswerProgressFill motion={answerMotion} color={WarshPalette.sage} /> : null}
+          </View>
         ))}
       </View>
     );
@@ -1139,19 +1148,15 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
   function renderOptionGrid() {
     const options = exOptions(currentExercise ?? {}, language, t);
     return (
-      <View style={styles.optionGrid}>
-        {options.map((option) => (
-          <Pressable
-            key={option}
-            accessibilityRole="button"
-            disabled={isAnswered}
-            onPress={() => answerExercise(option)}
-            style={getOptionStyle(option)}
-          >
-            {renderMaybeArabic(option, getOptionTextStyle(option), getOptionTextStyle(option))}
-          </Pressable>
-        ))}
-      </View>
+      <AnswerOptions
+        key={currentExerciseIndex}
+        options={options}
+        chosen={selectedText ?? ""}
+        isCorrect={isCorrectOption}
+        motion={answerMotion}
+        onAnswer={answerExercise}
+        renderLabel={renderOptionLabel}
+      />
     );
   }
 
@@ -1854,7 +1859,16 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         ) : null}
         {arabicTxt || instruction.cardText ? (
           <View style={styles.exerciseArabicCard}>
-            {arabicTxt ? <ArabicText size="lg" style={styles.exerciseArabic}>{arabicTxt}</ArabicText> : null}
+            {arabicTxt ? (
+              <AnsweredWord
+                key={currentExerciseIndex}
+                motion={answerMotion}
+                lineHeight={styles.exerciseArabic.lineHeight}
+                enabled={!/[_…]|\.{3}/.test(arabicTxt)}
+              >
+                <ArabicText size="lg" style={styles.exerciseArabic}>{arabicTxt}</ArabicText>
+              </AnsweredWord>
+            ) : null}
             {instruction.cardText ? (
               <Text style={[styles.exerciseCardText, instruction.cardItalic && styles.exerciseCardTextItalic]}>
                 {withDirectionMark(instruction.cardText, language)}
@@ -1869,7 +1883,18 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         ) : null}
         {renderCurrentExercise()}
         {renderFeedback()}
-        {isAnswered ? (
+        {answersOnTap(currentExercise) ? (
+          // Keeps the room for Next from the start, so the answers do not jump
+          // up when it appears.
+          <View style={styles.nextSlot}>
+            {isAnswered ? (
+              <AnswerRise motion={answerMotion} part="next">
+                <BrandButton title={t("common.next")} onPress={goToNextExercise} style={styles.bottomButton} />
+              </AnswerRise>
+            ) : null}
+          </View>
+        ) : isAnswered ? (
+          // Takes the place of the Check button that was just pressed.
           <BrandButton title={t("common.next")} onPress={goToNextExercise} style={styles.bottomButton} />
         ) : null}
 
@@ -2532,28 +2557,21 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
             <ArabicText size="lg" style={styles.spPhraseArabic}>{arabicPhrase}</ArabicText>
             <Text style={[styles.hookQuestion, { marginTop: 16 }]}>{t("player.whatDoesThisMean")}</Text>
           </View>
-          <View style={styles.optionGrid}>
-            {recognitionOptions.map((opt) => {
-              const isCorrect = spRecognitionAnswered && opt === translation;
-              const isWrong   = spRecognitionAnswered && opt === spRecognitionAnswer && opt !== translation;
-              return (
-                <Pressable
-                  key={opt}
-                  accessibilityRole="button"
-                  disabled={spRecognitionAnswered}
-                  onPress={() => {
-                    if (spRecognitionAnswered) return;
-                    setSpRecognitionAnswer(opt);
-                    setSpRecognitionAnswered(true);
-                    setTimeout(() => setSpPhraseStep("phraseComplete"), ANSWER_DELAY_MS);
-                  }}
-                  style={[styles.optionButton, isCorrect ? styles.optionCorrect : isWrong ? styles.optionWrong : null]}
-                >
-                  <Text style={isCorrect ? styles.optionTextCorrect : isWrong ? styles.optionTextWrong : styles.optionText}>{opt}</Text>
-                </Pressable>
-              );
-            })}
-          </View>
+          <AnswerOptions
+            key={spPhraseIdx}
+            options={recognitionOptions}
+            chosen={spRecognitionAnswer ?? ""}
+            isCorrect={(option) => option === translation}
+            motion={spAnswerMotion}
+            onAnswer={(option) => {
+              if (spRecognitionAnswered) return;
+              setSpRecognitionAnswer(option);
+              setSpRecognitionResult(option === translation ? "correct" : "wrong");
+              setSpRecognitionAnswered(true);
+              setTimeout(() => setSpPhraseStep("phraseComplete"), ANSWER_DELAY_MS);
+            }}
+            renderLabel={renderOptionLabel}
+          />
         </View>
       );
     }
@@ -2848,6 +2866,9 @@ const styles = StyleSheet.create({
   },
   bottomButton: {
     alignSelf: "stretch",
+  },
+  nextSlot: {
+    minHeight: 56,
   },
   topRow: {
     flexDirection: "row",
@@ -3414,27 +3435,6 @@ const styles = StyleSheet.create({
     opacity: 0.5,
     fontFamily: Fonts.regular,
   },
-  optionGrid: {
-    flex: 1,
-    flexDirection: "row",
-    flexWrap: "wrap",
-    alignContent: "center",
-    justifyContent: "space-between",
-    paddingTop: 32,
-    paddingBottom: 120,
-  },
-  optionButton: {
-    width: "48%",
-    minHeight: 64,
-    alignItems: "center",
-    justifyContent: "center",
-    marginBottom: 12,
-    borderWidth: 1,
-    borderColor: WarshPalette.defaultCardBorder,
-    borderRadius: Radii.sm,
-    padding: 12,
-    backgroundColor: WarshPalette.white,
-  },
   // Correct stays at full strength: deep sage text and a 2px border, so the
   // right answer never reads as disabled (finding H3).
   optionCorrect: {
@@ -3731,6 +3731,7 @@ const styles = StyleSheet.create({
   },
   feedbackBar: {
     position: "absolute",
+    overflow: "hidden",
     right: 24,
     bottom: 104,
     left: 24,
