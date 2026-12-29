@@ -1,113 +1,88 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 15 — وَ — and.",
-    "chapter_order": 2,
-    "lesson_order": 15,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "ar": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ",
+      "en": "The sun and the moon move by precise calculation.",
+      "ur": "سورج اور چاند ایک مقرر حساب سے چلتے ہیں۔",
+      "ayah": 5,
+      "label": "Ar-Rahman 55:5",
+      "surah": 55,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/055005.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn وَ — and in one focused lesson.",
       "ur": "وَ — and کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "وَ",
-        "ar_plain": "و",
-        "translit": "wa",
-        "en": "and",
-        "ur": "اور"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/wa.mp3",
-      "introduces_vocab": {
-        "ar_plain": "و"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/wa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "وَ — and",
-        "ar": "وَ",
-        "ur": "اور"
-      },
-      "explanation": {
-        "en": "وَ means “and”. Use it with a noun in a short phrase.",
-        "ur": "وَ کا مطلب “اور” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/wa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "وَ",
-        "ur": "اور"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/wa.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "وَ الْبَيْتِ",
-        "ar_plain": "و البيت",
-        "translit": "wa al-bayti",
-        "en": "and the house",
-        "ur": "اور گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 15 — وَ — and.",
+    "xp_reward": 10,
+    "lesson_order": 15,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise وَ — and.",
+      "ur": "اب آپ وَ — and کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ",
+      "en": "The sun and the moon move by precise calculation.",
+      "ur": "سورج اور چاند ایک مقرر حساب سے چلتے ہیں۔",
+      "ayah": 5,
+      "label": "Ar-Rahman 55:5",
+      "surah": 55,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/055005.mp3"
+    },
+    "concept_name": {
+      "ar": "وَ",
+      "en": "وَ — and",
+      "ur": "اور"
+    },
+    "noor_explanation": {
+      "en": "وَٱلْقَمَرُ means and the moon. بِحُسْبَانٍ also starts with بِ from your last lesson.",
+      "ur": "وَٱلْقَمَرُ کا مطلب ہے: اور چاند۔ بِحُسْبَانٍ کے شروع میں پچھلے سبق والا بِ بھی ہے۔"
+    },
+    "highlighted_word_indices": [
+      1
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l15-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "وَ",
-        "ar_plain": "و",
-        "translit": "wa",
         "en": "and",
-        "ur": "اور"
+        "ur": "اور",
+        "ar_plain": "و",
+        "translit": "wa"
       },
       "options": [
         {
-          "en": "and",
-          "ur": "and"
+          "en": "with (together)",
+          "ur": "کے ساتھ"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "with / by",
+          "ur": "سے، کے ذریعے"
         },
         {
           "en": "a book",
-          "ur": "a book"
+          "ur": "ایک کتاب"
         },
         {
-          "en": "a house",
-          "ur": "a house"
+          "en": "and",
+          "ur": "اور"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 3
     },
     {
       "id": "ch02-l15-ex02",
@@ -115,85 +90,99 @@
       "xp_value": 1,
       "statement": {
         "en": "وَ means “and”.",
-        "ur": "وَ means “and”."
+        "ur": "وَ کا مطلب ”اور“ ہے۔"
       },
       "correct_answer": true
     },
     {
       "id": "ch02-l15-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use and with the mosque.",
-        "ur": "اور مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "وَالْأُمِّ",
+          "en": "and the mother",
+          "ur": "اور ماں",
+          "ar_plain": "والأم",
+          "translit": "wa-l-ummi"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "الْأَبُ",
+          "en": "the father",
+          "ur": "باپ",
+          "ar_plain": "الأب",
+          "translit": "al-abu"
+        },
+        {
+          "ar": "مَعَ",
+          "en": "with (together)",
+          "ur": "کے ساتھ",
+          "ar_plain": "مع",
+          "translit": "maʿa"
+        },
+        {
+          "ar": "وَالْأُمُّ",
+          "en": "and the mother",
+          "ur": "اور ماں",
+          "ar_plain": "والأم",
+          "translit": "wa-l-ummu"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
-      ]
+        1,
+        3
+      ],
+      "target_translation": {
+        "en": "the father and the mother",
+        "ur": "باپ اور ماں"
+      }
     },
     {
       "id": "ch02-l15-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use and",
-        "ur": "اور"
+        "en": "Complete “the book and the pen”.",
+        "ur": "”کتاب اور قلم“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "بِالْقَلَمِ",
+          "en": "with the pen",
+          "ur": "قلم سے",
+          "ar_plain": "بالقلم",
+          "translit": "bi-l-qalami"
         },
         {
-          "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
-          "en": "where?",
-          "ur": "کہاں؟"
+          "ar": "وَالْقَلَمُ",
+          "en": "and the pen",
+          "ur": "اور قلم",
+          "ar_plain": "والقلم",
+          "translit": "wa-l-qalamu"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "فِي الْبَيْتِ",
+          "en": "in the house",
+          "ur": "گھر میں",
+          "ar_plain": "في البيت",
+          "translit": "fī l-bayti"
         },
         {
-          "ar": "مِنْ",
-          "ar_plain": "من",
-          "translit": "min",
-          "en": "from",
-          "ur": "سے"
+          "ar": "مَعَ الْأُسْتَاذِ",
+          "en": "with the teacher",
+          "ur": "استاد کے ساتھ",
+          "ar_plain": "مع الأستاذ",
+          "translit": "maʿa l-ustādhi"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الْكِتَابُ ___",
       "correct_answer": {
-        "ar": "وَ",
-        "ar_plain": "و",
-        "translit": "wa",
-        "en": "and",
-        "ur": "اور"
+        "ar": "وَالْقَلَمُ",
+        "en": "and the pen",
+        "ur": "اور قلم",
+        "ar_plain": "والقلم",
+        "translit": "wa-l-qalamu"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "وَ is the focus of this lesson.",
-        "ur": "وَ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "وَ changes the next noun to kasra, like فِي.",
+        "ur": "وَ، فِي کی طرح اگلے اسم کو زیر دیتا ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "وَ — and",
-      "ar": "وَ",
-      "ur": "اور"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "وَ",
+        "en": "and",
+        "ur": "اور",
+        "ar_plain": "و",
+        "translit": "wa"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/wa.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/wa.webp",
+      "introduces_vocab": {
+        "ar_plain": "و"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "الْكِتَابُ وَالْقَلَمُ",
+        "en": "the book and the pen",
+        "ur": "کتاب اور قلم",
+        "ar_plain": "الكتاب والقلم",
+        "translit": "al-kitābu wa-l-qalamu"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "وَ is one letter, so it joins the next word.",
+        "ur": "وَ ایک حرف ہے، اس لیے اگلے لفظ سے جڑ کر آتا ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is and.",
-      "ur": "مرکزی معنی اور ہے۔"
+    {
+      "text": {
+        "ar": "الْأَبُ وَالْأُمُّ",
+        "en": "the father and the mother",
+        "ur": "باپ اور ماں",
+        "ar_plain": "الأب والأم",
+        "translit": "al-abu wa-l-ummu"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "وَ does not bring a kasra. The second noun copies the ending of the first: ـُ and ـُ.",
+        "ur": "وَ کی وجہ سے زیر نہیں آتی۔ دوسرے اسم کا آخر پہلے اسم جیسا رہتا ہے: ـُ اور ـُ۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الطَّالِبُ وَالْأُسْتَاذُ فِي الْمَسْجِدِ",
+        "en": "The student and the teacher are in the mosque.",
+        "ur": "طالب علم اور استاد مسجد میں ہیں۔",
+        "ar_plain": "الطالب والأستاذ في المسجد",
+        "translit": "aṭ-ṭālibu wa-l-ustādhu fī l-masjidi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise وَ — and.",
-      "ur": "اب آپ وَ — and کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

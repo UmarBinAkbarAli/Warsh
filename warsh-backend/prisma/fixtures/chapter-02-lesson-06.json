@@ -1,199 +1,188 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 6 — عَلَى — on.",
-    "chapter_order": 2,
-    "lesson_order": 6,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
+      "ar": "عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "en": "On a straight path.",
+      "ur": "سیدھے راستے پر۔",
+      "ayah": 4,
+      "label": "Ya-Sin 36:4",
       "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036004.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn عَلَى — on in one focused lesson.",
       "ur": "عَلَى — on کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "عَلَى",
-        "ar_plain": "على",
-        "translit": "ʿalā",
-        "en": "on",
-        "ur": "پر"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ala.mp3",
-      "introduces_vocab": {
-        "ar_plain": "على"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ala.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "عَلَى — on",
-        "ar": "عَلَى",
-        "ur": "پر"
-      },
-      "explanation": {
-        "en": "عَلَى means “on”. Use it with a noun in a short phrase.",
-        "ur": "عَلَى کا مطلب “پر” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ala.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "عَلَى",
-        "ur": "پر"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ala.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "عَلَى الْبَيْتِ",
-        "ar_plain": "على البيت",
-        "translit": "ʿalā al-bayti",
-        "en": "on the house",
-        "ur": "پر گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 6 — عَلَى — on.",
+    "xp_reward": 10,
+    "lesson_order": 6,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise عَلَى — on.",
+      "ur": "اب آپ عَلَى — on کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+      "en": "On a straight path.",
+      "ur": "سیدھے راستے پر۔",
+      "ayah": 4,
+      "label": "Ya-Sin 36:4",
+      "surah": 36,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036004.mp3"
+    },
+    "concept_name": {
+      "ar": "عَلَى",
+      "en": "عَلَى — on",
+      "ur": "پر"
+    },
+    "noor_explanation": {
+      "en": "عَلَىٰ is the first word of this ayah: on a straight path.",
+      "ur": "عَلَىٰ اس آیت کا پہلا لفظ ہے: سیدھے راستے پر۔"
+    },
+    "highlighted_word_indices": [
+      0
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l06-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "عَلَى",
-        "ar_plain": "على",
-        "translit": "ʿalā",
         "en": "on",
-        "ur": "پر"
+        "ur": "پر",
+        "ar_plain": "على",
+        "translit": "ʿalā"
       },
       "options": [
         {
-          "en": "on",
-          "ur": "on"
+          "en": "in",
+          "ur": "میں"
         },
         {
           "en": "where?",
-          "ur": "where?"
+          "ur": "کہاں؟"
+        },
+        {
+          "en": "on",
+          "ur": "پر"
         },
         {
           "en": "a book",
-          "ur": "a book"
-        },
-        {
-          "en": "a house",
-          "ur": "a house"
+          "ur": "ایک کتاب"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 2
     },
     {
       "id": "ch02-l06-ex02",
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "عَلَى means “on”.",
-        "ur": "عَلَى means “on”."
+        "en": "عَلَى means “in”.",
+        "ur": "عَلَى کا مطلب ”میں“ ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     },
     {
       "id": "ch02-l06-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use on with the mosque.",
-        "ur": "پر مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "عَلَى",
-          "ar_plain": "على",
-          "translit": "ʿalā",
-          "en": "on",
-          "ur": "پر"
+          "ar": "الطَّرِيقُ",
+          "en": "the road",
+          "ur": "راستہ",
+          "ar_plain": "الطريق",
+          "translit": "aṭ-ṭarīqu"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "عَلَى",
+          "en": "on",
+          "ur": "پر",
+          "ar_plain": "على",
+          "translit": "ʿalā"
+        },
+        {
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
+        },
+        {
+          "ar": "الطَّرِيقِ",
+          "en": "the road",
+          "ur": "راستہ",
+          "ar_plain": "الطريق",
+          "translit": "aṭ-ṭarīqi"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
-      ]
+        1,
+        3
+      ],
+      "target_translation": {
+        "en": "on the road",
+        "ur": "راستے پر"
+      }
     },
     {
       "id": "ch02-l06-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use on",
-        "ur": "پر"
+        "en": "Complete “The book is on the chair”.",
+        "ur": "”کتاب کرسی پر ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "عَلَى",
-          "ar_plain": "على",
-          "translit": "ʿalā",
-          "en": "on",
-          "ur": "پر"
-        },
-        {
           "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
           "en": "where?",
-          "ur": "کہاں؟"
+          "ur": "کہاں؟",
+          "ar_plain": "أين",
+          "translit": "ayna"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "عَلَى",
+          "en": "on",
+          "ur": "پر",
+          "ar_plain": "على",
+          "translit": "ʿalā"
         },
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "هَذَا",
+          "en": "this",
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
+        },
+        {
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الْكِتَابُ ___ الْكُرْسِيِّ",
       "correct_answer": {
         "ar": "عَلَى",
-        "ar_plain": "على",
-        "translit": "ʿalā",
         "en": "on",
-        "ur": "پر"
+        "ur": "پر",
+        "ar_plain": "على",
+        "translit": "ʿalā"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "عَلَى is the focus of this lesson.",
-        "ur": "عَلَى اس سبق کا مرکزی لفظ ہے۔"
+        "en": "In عَلَى الطَّرِيقِ, the last letter has a kasra (ـِ).",
+        "ur": "عَلَى الطَّرِيقِ میں آخری حرف کے نیچے زیر (ـِ) ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "عَلَى — on",
-      "ar": "عَلَى",
-      "ur": "پر"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "عَلَى",
+        "en": "on",
+        "ur": "پر",
+        "ar_plain": "على",
+        "translit": "ʿalā"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ala.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ala.webp",
+      "introduces_vocab": {
+        "ar_plain": "على"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "عَلَى الْكُرْسِيِّ",
+        "en": "on the chair",
+        "ur": "کرسی پر",
+        "ar_plain": "على الكرسي",
+        "translit": "ʿalā l-kursiyyi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "عَلَى comes before the noun. In Urdu, پر comes after it.",
+        "ur": "عَلَى اسم سے پہلے آتا ہے۔ اردو میں ”پر“ اسم کے بعد آتا ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is on.",
-      "ur": "مرکزی معنی پر ہے۔"
+    {
+      "text": {
+        "ar": "عَلَى الطَّرِيقِ",
+        "en": "on the road",
+        "ur": "راستے پر",
+        "ar_plain": "على الطريق",
+        "translit": "ʿalā ṭ-ṭarīqi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "The same rule as فِي: the noun after عَلَى ends in kasra (ـِ).",
+        "ur": "وہی اصول جو فِي کا ہے: عَلَى کے بعد اسم کے آخر میں زیر (ـِ) آتی ہے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الْكِتَابُ عَلَى الْكُرْسِيِّ",
+        "en": "The book is on the chair.",
+        "ur": "کتاب کرسی پر ہے۔",
+        "ar_plain": "الكتاب على الكرسي",
+        "translit": "al-kitābu ʿalā l-kursiyyi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise عَلَى — on.",
-      "ur": "اب آپ عَلَى — on کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

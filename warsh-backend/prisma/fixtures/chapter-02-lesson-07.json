@@ -1,113 +1,88 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 7 — مِنْ — from.",
-    "chapter_order": 2,
-    "lesson_order": 7,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 2,
-      "ayah": 2,
-      "label": "Al-Baqarah 2:2",
-      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
-      "en": "That is the Book — no doubt in it — a guidance for those mindful of Allah.",
-      "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں، پرہیزگاروں کے لیے ہدایت ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3"
+      "ar": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "en": "From the jinn and mankind.",
+      "ur": "جنوں اور انسانوں میں سے۔",
+      "ayah": 6,
+      "label": "An-Nas 114:6",
+      "surah": 114,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/114006.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn مِنْ — from in one focused lesson.",
       "ur": "مِنْ — from کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "مِنْ",
-        "ar_plain": "من",
-        "translit": "min",
-        "en": "from",
-        "ur": "سے"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/min.mp3",
-      "introduces_vocab": {
-        "ar_plain": "من"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/min.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "مِنْ — from",
-        "ar": "مِنْ",
-        "ur": "سے"
-      },
-      "explanation": {
-        "en": "مِنْ means “from”. Use it with a noun in a short phrase.",
-        "ur": "مِنْ کا مطلب “سے” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/min.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "مِنْ",
-        "ur": "سے"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/min.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "مِنْ الْبَيْتِ",
-        "ar_plain": "من البيت",
-        "translit": "min al-bayti",
-        "en": "from the house",
-        "ur": "سے گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 7 — مِنْ — from.",
+    "xp_reward": 10,
+    "lesson_order": 7,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise مِنْ — from.",
+      "ur": "اب آپ مِنْ — from کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "en": "From the jinn and mankind.",
+      "ur": "جنوں اور انسانوں میں سے۔",
+      "ayah": 6,
+      "label": "An-Nas 114:6",
+      "surah": 114,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/114006.mp3"
+    },
+    "concept_name": {
+      "ar": "مِنْ",
+      "en": "مِنْ — from",
+      "ur": "سے"
+    },
+    "noor_explanation": {
+      "en": "مِنَ is مِنْ before ال, exactly as you learned it.",
+      "ur": "مِنَ وہی مِنْ ہے جو ال سے پہلے آیا ہے، جیسا آپ نے سیکھا۔"
+    },
+    "highlighted_word_indices": [
+      0
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l07-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "مِنْ",
-        "ar_plain": "من",
-        "translit": "min",
         "en": "from",
-        "ur": "سے"
+        "ur": "سے",
+        "ar_plain": "من",
+        "translit": "min"
       },
       "options": [
         {
-          "en": "from",
-          "ur": "from"
+          "en": "on",
+          "ur": "پر"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "in",
+          "ur": "میں"
         },
         {
           "en": "a book",
-          "ur": "a book"
+          "ur": "ایک کتاب"
         },
         {
-          "en": "a house",
-          "ur": "a house"
+          "en": "from",
+          "ur": "سے"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 3
     },
     {
       "id": "ch02-l07-ex02",
@@ -115,85 +90,99 @@
       "xp_value": 1,
       "statement": {
         "en": "مِنْ means “from”.",
-        "ur": "مِنْ means “from”."
+        "ur": "مِنْ کا مطلب ”سے“ ہے۔"
       },
       "correct_answer": true
     },
     {
       "id": "ch02-l07-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use from with the mosque.",
-        "ur": "سے مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "مِنْ",
-          "ar_plain": "من",
-          "translit": "min",
-          "en": "from",
-          "ur": "سے"
+          "ar": "عَلَى",
+          "en": "on",
+          "ur": "پر",
+          "ar_plain": "على",
+          "translit": "ʿalā"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "السُّوقِ",
+          "en": "the market",
+          "ur": "بازار",
+          "ar_plain": "السوق",
+          "translit": "as-sūqi"
+        },
+        {
+          "ar": "مِنَ",
+          "en": "from",
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "mina"
+        },
+        {
+          "ar": "السُّوقُ",
+          "en": "the market",
+          "ur": "بازار",
+          "ar_plain": "السوق",
+          "translit": "as-sūqu"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
+        2,
         1
-      ]
+      ],
+      "target_translation": {
+        "en": "from the market",
+        "ur": "بازار سے"
+      }
     },
     {
       "id": "ch02-l07-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use from",
-        "ur": "سے"
+        "en": "Complete “The book is from the teacher”.",
+        "ur": "”کتاب استاد کی طرف سے ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "مِنْ",
-          "ar_plain": "من",
-          "translit": "min",
+          "ar": "مِنَ",
           "en": "from",
-          "ur": "سے"
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "mina"
+        },
+        {
+          "ar": "عَلَى",
+          "en": "on",
+          "ur": "پر",
+          "ar_plain": "على",
+          "translit": "ʿalā"
         },
         {
           "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
           "en": "where?",
-          "ur": "کہاں؟"
+          "ur": "کہاں؟",
+          "ar_plain": "أين",
+          "translit": "ayna"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
-        },
-        {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الْكِتَابُ ___ الْأُسْتَاذِ",
       "correct_answer": {
-        "ar": "مِنْ",
-        "ar_plain": "من",
-        "translit": "min",
+        "ar": "مِنَ",
         "en": "from",
-        "ur": "سے"
+        "ur": "سے",
+        "ar_plain": "من",
+        "translit": "mina"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "مِنْ is the focus of this lesson.",
-        "ur": "مِنْ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "Before ال, مِنْ is read مِنَ.",
+        "ur": "ال سے پہلے مِنْ کو مِنَ پڑھا جاتا ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "مِنْ — from",
-      "ar": "مِنْ",
-      "ur": "سے"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "مِنْ",
+        "en": "from",
+        "ur": "سے",
+        "ar_plain": "من",
+        "translit": "min"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/min.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/min.webp",
+      "introduces_vocab": {
+        "ar_plain": "من"
+      }
     },
-    "ayah": {
-      "surah": 2,
-      "ayah": 2,
-      "label": "Al-Baqarah 2:2",
-      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
-      "en": "That is the Book — no doubt in it — a guidance for those mindful of Allah.",
-      "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں، پرہیزگاروں کے لیے ہدایت ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3"
+    {
+      "text": {
+        "ar": "مِنَ الْبَيْتِ",
+        "en": "from the house",
+        "ur": "گھر سے",
+        "ar_plain": "من البيت",
+        "translit": "mina l-bayti"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "Before ال, مِنْ is read مِنَ, so the two words join smoothly.",
+        "ur": "ال سے پہلے مِنْ کو مِنَ پڑھا جاتا ہے تاکہ دونوں لفظ آسانی سے مل جائیں۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is from.",
-      "ur": "مرکزی معنی سے ہے۔"
+    {
+      "text": {
+        "ar": "مِنَ السُّوقِ",
+        "en": "from the market",
+        "ur": "بازار سے",
+        "ar_plain": "من السوق",
+        "translit": "mina s-sūqi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "The noun after مِنْ also ends in kasra (ـِ).",
+        "ur": "مِنْ کے بعد بھی اسم کے آخر میں زیر (ـِ) آتی ہے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الْكِتَابُ مِنَ الْأُسْتَاذِ",
+        "en": "The book is from the teacher.",
+        "ur": "کتاب استاد کی طرف سے ہے۔",
+        "ar_plain": "الكتاب من الأستاذ",
+        "translit": "al-kitābu mina l-ustādhi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise مِنْ — from.",
-      "ur": "اب آپ مِنْ — from کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

@@ -1,112 +1,89 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 5 — فِي — in.",
-    "chapter_order": 2,
-    "lesson_order": 5,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 2,
-      "ayah": 255,
-      "label": "Ayat al-Kursi — Al-Baqarah 2:255",
       "ar": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
       "en": "To Him belongs whatever is in the heavens and whatever is in the earth.",
       "ur": "اسی کا ہے جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے۔",
+      "ayah": 255,
+      "label": "Ayat al-Kursi — Al-Baqarah 2:255",
+      "surah": 2,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn فِي — in in one focused lesson.",
       "ur": "فِي — in کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "فِي",
-        "ar_plain": "في",
-        "translit": "fī",
-        "en": "in",
-        "ur": "میں"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/fi.mp3",
-      "introduces_vocab": {
-        "ar_plain": "في"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fi.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "فِي — in",
-        "ar": "فِي",
-        "ur": "میں"
-      },
-      "explanation": {
-        "en": "فِي means “in”. Use it with a noun in a short phrase.",
-        "ur": "فِي کا مطلب “میں” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fi.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "فِي",
-        "ur": "میں"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fi.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "فِي الْبَيْتِ",
-        "ar_plain": "في البيت",
-        "translit": "fī al-bayti",
-        "en": "in the house",
-        "ur": "گھر میں"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 5 — فِي — in.",
+    "xp_reward": 10,
+    "lesson_order": 5,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise فِي — in.",
+      "ur": "اب آپ فِي — in کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
+      "en": "To Him belongs whatever is in the heavens and whatever is in the earth.",
+      "ur": "اسی کا ہے جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے۔",
+      "ayah": 255,
+      "label": "Ayat al-Kursi — Al-Baqarah 2:255",
+      "surah": 2,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3"
+    },
+    "concept_name": {
+      "ar": "فِي",
+      "en": "فِي — in",
+      "ur": "میں"
+    },
+    "noor_explanation": {
+      "en": "Both highlighted words mean “in”: in the heavens and in the earth.",
+      "ur": "دونوں جگہ فِى کا مطلب ”میں“ ہے: آسمانوں میں اور زمین میں۔"
+    },
+    "highlighted_word_indices": [
+      2,
+      5
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l05-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "فِي",
-        "ar_plain": "في",
-        "translit": "fī",
         "en": "in",
-        "ur": "میں"
+        "ur": "میں",
+        "ar_plain": "في",
+        "translit": "fī"
       },
       "options": [
         {
           "en": "in",
-          "ur": "in"
+          "ur": "میں"
         },
         {
           "en": "where?",
-          "ur": "where?"
+          "ur": "کہاں؟"
         },
         {
           "en": "a book",
-          "ur": "a book"
+          "ur": "ایک کتاب"
         },
         {
           "en": "a house",
-          "ur": "a house"
+          "ur": "ایک گھر"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/fi.mp3",
       "correct_index": 0
     },
     {
@@ -115,85 +92,99 @@
       "xp_value": 1,
       "statement": {
         "en": "فِي means “in”.",
-        "ur": "فِي means “in”."
+        "ur": "فِي کا مطلب ”میں“ ہے۔"
       },
       "correct_answer": true
     },
     {
       "id": "ch02-l05-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use in with the mosque.",
-        "ur": "میں مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "فِي",
-          "ar_plain": "في",
-          "translit": "fī",
-          "en": "in",
-          "ur": "میں"
+          "ar": "الْمَسْجِدُ",
+          "en": "the mosque",
+          "ur": "مسجد",
+          "ar_plain": "المسجد",
+          "translit": "al-masjidu"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
-        }
-      ],
-      "correct_order": [
-        0,
-        1
-      ]
-    },
-    {
-      "id": "ch02-l05-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
-      "hint": {
-        "en": "Use in",
-        "ur": "میں"
-      },
-      "options": [
-        {
           "ar": "فِي",
-          "ar_plain": "في",
-          "translit": "fī",
           "en": "in",
-          "ur": "میں"
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
         },
         {
           "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
           "en": "where?",
-          "ur": "کہاں؟"
+          "ur": "کہاں؟",
+          "ar_plain": "أين",
+          "translit": "ayna"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
-        },
-        {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "الْمَسْجِدِ",
+          "en": "the mosque",
+          "ur": "مسجد",
+          "ar_plain": "المسجد",
+          "translit": "al-masjidi"
         }
       ],
+      "xp_value": 1,
+      "correct_order": [
+        1,
+        3
+      ],
+      "target_translation": {
+        "en": "In the mosque.",
+        "ur": "مسجد میں۔"
+      }
+    },
+    {
+      "id": "ch02-l05-ex04",
+      "hint": {
+        "en": "Complete “in the mosque”.",
+        "ur": "”مسجد میں“ کے لیے خالی جگہ پُر کریں۔"
+      },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
+      "options": [
+        {
+          "ar": "أَيْنَ",
+          "en": "where?",
+          "ur": "کہاں؟",
+          "ar_plain": "أين",
+          "translit": "ayna"
+        },
+        {
+          "ar": "هَذَا",
+          "en": "this",
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
+        },
+        {
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
+        },
+        {
+          "ar": "ذَٰلِكَ",
+          "en": "that",
+          "ur": "وہ",
+          "ar_plain": "ذلك",
+          "translit": "dhālika"
+        }
+      ],
+      "xp_value": 1,
+      "sentence_ar": "___ الْمَسْجِدِ",
       "correct_answer": {
         "ar": "فِي",
-        "ar_plain": "في",
-        "translit": "fī",
         "en": "in",
-        "ur": "میں"
+        "ur": "میں",
+        "ar_plain": "في",
+        "translit": "fī"
       }
     },
     {
@@ -201,37 +192,70 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "فِي is the focus of this lesson.",
-        "ur": "فِي اس سبق کا مرکزی لفظ ہے۔"
+        "en": "In فِي الْبَيْتِ, the last letter of الْبَيْتِ has a kasra (ـِ).",
+        "ur": "فِي الْبَيْتِ میں الْبَيْتِ کے آخری حرف کے نیچے زیر (ـِ) ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "فِي — in",
-      "ar": "فِي",
-      "ur": "میں"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "فِي",
+        "en": "in",
+        "ur": "میں",
+        "ar_plain": "في",
+        "translit": "fī"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/fi.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fi.webp",
+      "introduces_vocab": {
+        "ar_plain": "في"
+      }
     },
-    "ayah": {
-      "surah": 2,
-      "ayah": 255,
-      "label": "Ayat al-Kursi — Al-Baqarah 2:255",
-      "ar": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
-      "en": "To Him belongs whatever is in the heavens and whatever is in the earth.",
-      "ur": "اسی کا ہے جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3"
+    {
+      "text": {
+        "ar": "فِي الْمَسْجِدِ",
+        "en": "in the mosque",
+        "ur": "مسجد میں",
+        "ar_plain": "في المسجد",
+        "translit": "fī l-masjidi"
+      },
+      "type": "EXAMPLE",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/598c8f28596304d896e00889007cd8923579b499f27e8d2238cb5c99e90f3c1b.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l05-02-in-the-mosque-20f7efde2349.webp",
+      "explanation": {
+        "en": "In Arabic, put فِي before the place. In Urdu, میں comes after the place.",
+        "ur": "عربی میں فِي جگہ کے نام سے پہلے آتا ہے۔ اردو میں ”میں“ جگہ کے نام کے بعد آتا ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is in.",
-      "ur": "مرکزی معنی میں ہے۔"
+    {
+      "type": "CONCEPT",
+      "concept": {
+        "ar": "الْمَسْجِدِ",
+        "en": "The kasra after فِي",
+        "ur": "فِي کے بعد زیر"
+      },
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/13fd78cbd46bfb4a7edc9c2bf3c76ea468b857f09e1a8a8791962c337e94fb5a.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/masjid.webp",
+      "explanation": {
+        "en": "After فِي, this noun ends in kasra (ـِ). Say al-masjidi. Look for the short -i under the final د.",
+        "ur": "فِي کے بعد اس اسم کے آخری حرف د کے نیچے زیر (ـِ) آتی ہے۔ الْمَسْجِدِ پڑھتے وقت آخر میں زیر کی مختصر آواز ادا کریں۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "فِي الْبَيْتِ",
+        "en": "in the house",
+        "ur": "گھر میں",
+        "ar_plain": "في البيت",
+        "translit": "fī l-bayti"
+      },
+      "type": "EXAMPLE",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/5755a13dc1f1d5f36773e897d1a4168b7547caedd040d730ce32a1588c848f4f.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l05-04-in-the-house-94594fe3803a.webp"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise فِي — in.",
-      "ur": "اب آپ فِي — in کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

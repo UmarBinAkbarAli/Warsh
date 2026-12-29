@@ -1,112 +1,87 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 8 — إِلَى — to.",
-    "chapter_order": 2,
-    "lesson_order": 8,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "ar": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "en": "Indeed, to your Lord is the return.",
+      "ur": "بے شک تمہارے رب ہی کی طرف لوٹنا ہے۔",
+      "ayah": 8,
+      "label": "Al-Alaq 96:8",
+      "surah": 96,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/096008.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn إِلَى — to in one focused lesson.",
       "ur": "إِلَى — to کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "إِلَى",
-        "ar_plain": "إلى",
-        "translit": "ilā",
-        "en": "to",
-        "ur": "کی طرف"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ila.mp3",
-      "introduces_vocab": {
-        "ar_plain": "إلى"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ila.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "إِلَى — to",
-        "ar": "إِلَى",
-        "ur": "کی طرف"
-      },
-      "explanation": {
-        "en": "إِلَى means “to”. Use it with a noun in a short phrase.",
-        "ur": "إِلَى کا مطلب “کی طرف” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ila.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "إِلَى",
-        "ur": "کی طرف"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ila.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "إِلَى الْبَيْتِ",
-        "ar_plain": "إلى البيت",
-        "translit": "ilā al-bayti",
-        "en": "to the house",
-        "ur": "کی طرف گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 8 — إِلَى — to.",
+    "xp_reward": 10,
+    "lesson_order": 8,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise إِلَى — to.",
+      "ur": "اب آپ إِلَى — to کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "en": "Indeed, to your Lord is the return.",
+      "ur": "بے شک تمہارے رب ہی کی طرف لوٹنا ہے۔",
+      "ayah": 8,
+      "label": "Al-Alaq 96:8",
+      "surah": 96,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/096008.mp3"
+    },
+    "concept_name": {
+      "ar": "إِلَى",
+      "en": "إِلَى — to",
+      "ur": "کی طرف"
+    },
+    "noor_explanation": {
+      "en": "إِلَىٰ رَبِّكَ means to your Lord. رَبِّ takes a kasra after إِلَىٰ.",
+      "ur": "إِلَىٰ رَبِّكَ کا مطلب ہے: تمہارے رب کی طرف۔ إِلَىٰ کے بعد رَبِّ پر زیر ہے۔"
+    },
+    "highlighted_word_indices": [
+      1
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l08-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "إِلَى",
-        "ar_plain": "إلى",
-        "translit": "ilā",
         "en": "to",
-        "ur": "کی طرف"
+        "ur": "کی طرف",
+        "ar_plain": "إلى",
+        "translit": "ilā"
       },
       "options": [
         {
           "en": "to",
-          "ur": "to"
+          "ur": "کی طرف"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "from",
+          "ur": "سے"
+        },
+        {
+          "en": "on",
+          "ur": "پر"
         },
         {
           "en": "a book",
-          "ur": "a book"
-        },
-        {
-          "en": "a house",
-          "ur": "a house"
+          "ur": "ایک کتاب"
         }
       ],
+      "xp_value": 1,
       "correct_index": 0
     },
     {
@@ -114,86 +89,100 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "إِلَى means “to”.",
-        "ur": "إِلَى means “to”."
+        "en": "إِلَى means “from”.",
+        "ur": "إِلَى کا مطلب ”سے“ ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     },
     {
       "id": "ch02-l08-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use to with the mosque.",
-        "ur": "کی طرف مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
           "ar": "إِلَى",
-          "ar_plain": "إلى",
-          "translit": "ilā",
           "en": "to",
-          "ur": "کی طرف"
+          "ur": "کی طرف",
+          "ar_plain": "إلى",
+          "translit": "ilā"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "السُّوقُ",
+          "en": "the market",
+          "ur": "بازار",
+          "ar_plain": "السوق",
+          "translit": "as-sūqu"
+        },
+        {
+          "ar": "مِنَ",
+          "en": "from",
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "mina"
+        },
+        {
+          "ar": "السُّوقِ",
+          "en": "the market",
+          "ur": "بازار",
+          "ar_plain": "السوق",
+          "translit": "as-sūqi"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
         0,
-        1
-      ]
+        3
+      ],
+      "target_translation": {
+        "en": "to the market",
+        "ur": "بازار کی طرف"
+      }
     },
     {
       "id": "ch02-l08-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use to",
-        "ur": "کی طرف"
+        "en": "Complete “from the house to the mosque”.",
+        "ur": "”گھر سے مسجد کی طرف“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "إِلَى",
-          "ar_plain": "إلى",
-          "translit": "ilā",
-          "en": "to",
-          "ur": "کی طرف"
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
         },
         {
           "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
           "en": "where?",
-          "ur": "کہاں؟"
+          "ur": "کہاں؟",
+          "ar_plain": "أين",
+          "translit": "ayna"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "إِلَى",
+          "en": "to",
+          "ur": "کی طرف",
+          "ar_plain": "إلى",
+          "translit": "ilā"
         },
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "عَلَى",
+          "en": "on",
+          "ur": "پر",
+          "ar_plain": "على",
+          "translit": "ʿalā"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "مِنَ الْبَيْتِ ___ الْمَسْجِدِ",
       "correct_answer": {
         "ar": "إِلَى",
-        "ar_plain": "إلى",
-        "translit": "ilā",
         "en": "to",
-        "ur": "کی طرف"
+        "ur": "کی طرف",
+        "ar_plain": "إلى",
+        "translit": "ilā"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "إِلَى is the focus of this lesson.",
-        "ur": "إِلَى اس سبق کا مرکزی لفظ ہے۔"
+        "en": "مِنَ السُّوقِ and إِلَى السُّوقِ mean the same thing.",
+        "ur": "مِنَ السُّوقِ اور إِلَى السُّوقِ کا مطلب ایک ہی ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "إِلَى — to",
-      "ar": "إِلَى",
-      "ur": "کی طرف"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "إِلَى",
+        "en": "to",
+        "ur": "کی طرف",
+        "ar_plain": "إلى",
+        "translit": "ilā"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ila.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ila.webp",
+      "introduces_vocab": {
+        "ar_plain": "إلى"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "إِلَى الْمَدْرَسَةِ",
+        "en": "to the school",
+        "ur": "اسکول کی طرف",
+        "ar_plain": "إلى المدرسة",
+        "translit": "ilā l-madrasati"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "إِلَى points to where something is going.",
+        "ur": "إِلَى بتاتا ہے کہ کوئی چیز کس طرف جا رہی ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is to.",
-      "ur": "مرکزی معنی کی طرف ہے۔"
+    {
+      "text": {
+        "ar": "إِلَى السُّوقِ",
+        "en": "to the market",
+        "ur": "بازار کی طرف",
+        "ar_plain": "إلى السوق",
+        "translit": "ilā s-sūqi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "مِنَ السُّوقِ is from the market. إِلَى السُّوقِ is to the market. Both end in kasra.",
+        "ur": "مِنَ السُّوقِ یعنی بازار سے۔ إِلَى السُّوقِ یعنی بازار کی طرف۔ دونوں کے آخر میں زیر ہے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "مِنَ الْبَيْتِ إِلَى الْمَسْجِدِ",
+        "en": "from the house to the mosque",
+        "ur": "گھر سے مسجد کی طرف",
+        "ar_plain": "من البيت إلى المسجد",
+        "translit": "mina l-bayti ilā l-masjidi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise إِلَى — to.",
-      "ur": "اب آپ إِلَى — to کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }
