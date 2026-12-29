@@ -8,6 +8,8 @@ test("Android reminder reconciliation, consent and study-day boundaries", async 
     prefs: {} as Record<string, boolean>,
     progress: { userName: "Amina", dailyGoalMet: false, streak: 4 },
     offline: false,
+    plan: null as any,
+    appState: (_state: string) => {},
     slow: null as Promise<void> | null,
     user: { id: "u1", name: "Amina" },
     store: {} as Record<string, string>,
@@ -17,13 +19,13 @@ test("Android reminder reconciliation, consent and study-day boundaries", async 
   const mocks: Record<string, string> = {
     "expo-constants": "export default {}",
     "expo-device": "export const isDevice=true",
-    "react-native": "export const Platform={OS:'android'}",
+    "react-native": "export const Platform={OS:'android'}, AppState={addEventListener:(_,f)=>{h.appState=f}}",
     "../constants/theme": "export const WarshPalette={}",
     "../i18n": "export const translate=(_,k,p)=>p?.name?k+':'+p.name:k",
     "../stores/authStore": "export const useAuthStore={getState:()=>({user:h.user})}",
     "./analytics": "export function track(){}",
-    "./api": "export default {get:async()=>{const data={...h.progress};if(h.slow) await h.slow;if(h.offline) throw Error();return {data:{data}}}}",
-    "@react-native-async-storage/async-storage": "export default {getItem:async(k)=>k==='warsh_settings'?JSON.stringify(h.prefs):h.store[k]??null,setItem:async(k,v)=>{h.store[k]=v}}",
+    "./api": "export default {get:async(url)=>{if(url.endsWith('/plan')){if(h.offline||!h.plan)throw Error();return {data:{data:h.plan}}}const data={...h.progress};if(h.slow) await h.slow;if(h.offline) throw Error();return {data:{data}}}}",
+    "@react-native-async-storage/async-storage": "export default {removeItem:async(k)=>{delete h.store[k]},getItem:async(k)=>k==='warsh_settings'?JSON.stringify(h.prefs):h.store[k]??null,setItem:async(k,v)=>{h.store[k]=v}}",
     "expo-notifications": `
       export const AndroidImportance={}, SchedulableTriggerInputTypes={DATE:'date',DAILY:'daily'};
       export function setNotificationHandler(){}
@@ -86,7 +88,7 @@ test("Android reminder reconciliation, consent and study-day boundaries", async 
     h.prefs={dailyReminderEnabled:false,streakRiskEnabled:false,milestoneEnabled:false};
     h.offline=true;
     await refresh();
-    await service.fireMilestoneNotification("award");
+    await service.fireMilestoneNotification({key:"award",title:"award",xpReward:5});
     assert.deepEqual([...alarms.keys()],["unrelated"]);
     h.offline=false;
     h.prefs={dailyReminderEnabled:true,wordOfDayEnabled:false};
@@ -123,6 +125,63 @@ test("Android reminder reconciliation, consent and study-day boundaries", async 
     answer();
     await stale;
     assert.equal(alarms.has(today),false);
+
+    // The goal is only news in its last three days; before that the streak is.
+    const tonight=()=>alarms.get(today).content;
+    h.progress={userName:"Amina",dailyGoalMet:false,streak:10,streakGoalDays:14} as any;
+    await refresh();
+    assert.equal(tonight().title,"notifications.streakTitle");
+    assert.equal(tonight().data.picture.kind,"streak");
+    (h.progress as any).streak=11;
+    await refresh();
+    assert.equal(tonight().title,"notifications.goalTitle");
+    assert.equal(tonight().categoryIdentifier,"warsh-picture");
+    (h.progress as any).streak=13;
+    await refresh();
+    assert.equal(tonight().title,"notifications.goalTitleLast");
+    assert.equal(tonight().body,"notifications.goalBodyLast");
+
+    // With a plan, each morning names its own word, and tonight's lesson its own.
+    h.progress.streak=0;
+    const day=Math.floor(h.now/86400000);
+    h.prefs={};
+    h.plan={
+      lessonWord:{arabic:"الصِّرَاطَ",reference:"Al-Fatiha 1:6",inEveryPrayer:true},
+      words:Array.from({length:8},(_,i)=>({dayIndex:day+i,id:"w"+i,arabic:"رَحْمَة",count:i===1?114:9})),
+    };
+    await refresh();
+    assert.equal(tonight().title,"notifications.lessonWordPrayer");
+    assert.equal(tonight().data.picture.reference,"Al-Fatiha 1:6");
+    assert.equal(alarms.has("warsh-word-of-day"),false);
+    assert.equal(alarms.has("warsh-word-of-day-2026-12-17"),false); // 9 AM has passed
+    const tomorrow=alarms.get("warsh-word-of-day-2026-12-18").content;
+    assert.equal(tomorrow.title,"notifications.wordCountTitle");
+    assert.deepEqual([tomorrow.data.wordId,tomorrow.data.picture.count],["w1",114]);
+    const rare=alarms.get("warsh-word-of-day-2026-12-19").content;
+    assert.deepEqual([rare.title,rare.data.picture.count],["notifications.wordQuranTitle",0]);
+
+    // Offline keeps the plan, but never promises a lesson that was just finished.
+    h.offline=true;
+    await refresh();
+    assert.equal(tonight().title,"notifications.lessonWordPrayer");
+    assert.ok(alarms.has("warsh-word-of-day-2026-12-18"));
+    await service.enableReminders({ask:false,goalMet:true});
+    assert.equal(alarms.get("warsh-daily-reminder-2026-12-18").content.title,"notifications.dailyTitle:Amina");
+    assert.ok(alarms.has("warsh-word-of-day-2026-12-18"));
+
+    // A milestone is announced only to a learner who leaves before seeing it.
+    const award={key:"streak_7",title:"أُسْبُوع",xpReward:50};
+    const settle=()=>new Promise(resolve=>setTimeout(resolve,20));
+    service.announceMilestonesOnLeave([award]);
+    service.markMilestonesSeen();
+    h.appState("background");
+    await settle();
+    assert.equal(alarms.has("milestone"),false);
+    service.announceMilestonesOnLeave([award]);
+    h.appState("inactive");
+    h.appState("background");
+    await settle();
+    assert.equal(alarms.get("milestone").content.data.picture.arabic,"أُسْبُوع");
   } finally {
     if(tz===undefined) delete process.env.TZ;
     else process.env.TZ=tz;

@@ -103,10 +103,12 @@ export default function AppLayout() {
     void clearNotificationBadge();
 
     // Handle notification tap — deep link to the right screen
-    addNotificationResponseListener((screen) => {
+    addNotificationResponseListener((screen, wordId) => {
       track("notification_opened", { screen });
       if (screen === "learn") router.push("/(app)/(tabs)");
-      else if (screen === "vocabulary") router.push("/(app)/(tabs)/vocabulary");
+      else if (screen === "vocabulary" && wordId) {
+        router.push({ pathname: "/(app)/vocabulary/word/[wordId]", params: { wordId } });
+      } else if (screen === "vocabulary") router.push("/(app)/(tabs)/vocabulary");
       else if (screen === "milestones") router.push("/milestones" as any);
     }).then((listener) => {
       responseListener.current = listener;
