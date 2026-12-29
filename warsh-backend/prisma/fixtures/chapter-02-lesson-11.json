@@ -1,113 +1,88 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 11 — فَوْقَ — above.",
-    "chapter_order": 2,
-    "lesson_order": 11,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "ar": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
+      "en": "And We built above you seven strong heavens.",
+      "ur": "اور ہم نے تمہارے اوپر سات مضبوط آسمان بنائے۔",
+      "ayah": 12,
+      "label": "An-Naba 78:12",
+      "surah": 78,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/078012.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn فَوْقَ — above in one focused lesson.",
       "ur": "فَوْقَ — above کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "فَوْقَ",
-        "ar_plain": "فوق",
-        "translit": "fawqa",
-        "en": "above",
-        "ur": "اوپر"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/fawq.mp3",
-      "introduces_vocab": {
-        "ar_plain": "فوق"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fawqa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "فَوْقَ — above",
-        "ar": "فَوْقَ",
-        "ur": "اوپر"
-      },
-      "explanation": {
-        "en": "فَوْقَ means “above”. Use it with a noun in a short phrase.",
-        "ur": "فَوْقَ کا مطلب “اوپر” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fawqa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "فَوْقَ",
-        "ur": "اوپر"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fawqa.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "فَوْقَ الْبَيْتِ",
-        "ar_plain": "فوق البيت",
-        "translit": "fawqa al-bayti",
-        "en": "above the house",
-        "ur": "اوپر گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 11 — فَوْقَ — above.",
+    "xp_reward": 10,
+    "lesson_order": 11,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise فَوْقَ — above.",
+      "ur": "اب آپ فَوْقَ — above کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا",
+      "en": "And We built above you seven strong heavens.",
+      "ur": "اور ہم نے تمہارے اوپر سات مضبوط آسمان بنائے۔",
+      "ayah": 12,
+      "label": "An-Naba 78:12",
+      "surah": 78,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/078012.mp3"
+    },
+    "concept_name": {
+      "ar": "فَوْقَ",
+      "en": "فَوْقَ — above",
+      "ur": "کے اوپر"
+    },
+    "noor_explanation": {
+      "en": "فَوْقَكُمْ is فَوْقَ with ـكُمْ (you all) added: above you.",
+      "ur": "فَوْقَكُمْ میں فَوْقَ کے ساتھ ـكُمْ (تم سب) جڑا ہے: تمہارے اوپر۔"
+    },
+    "highlighted_word_indices": [
+      1
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l11-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "فَوْقَ",
-        "ar_plain": "فوق",
-        "translit": "fawqa",
         "en": "above",
-        "ur": "اوپر"
+        "ur": "کے اوپر",
+        "ar_plain": "فوق",
+        "translit": "fawqa"
       },
       "options": [
         {
-          "en": "above",
-          "ur": "above"
+          "en": "behind",
+          "ur": "کے پیچھے"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "in front of",
+          "ur": "کے سامنے"
         },
         {
           "en": "a book",
-          "ur": "a book"
+          "ur": "ایک کتاب"
         },
         {
-          "en": "a house",
-          "ur": "a house"
+          "en": "above",
+          "ur": "کے اوپر"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 3
     },
     {
       "id": "ch02-l11-ex02",
@@ -115,85 +90,99 @@
       "xp_value": 1,
       "statement": {
         "en": "فَوْقَ means “above”.",
-        "ur": "فَوْقَ means “above”."
+        "ur": "فَوْقَ کا مطلب ”کے اوپر“ ہے۔"
       },
       "correct_answer": true
     },
     {
       "id": "ch02-l11-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use above with the mosque.",
-        "ur": "اوپر مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "فَوْقَ",
-          "ar_plain": "فوق",
-          "translit": "fawqa",
-          "en": "above",
-          "ur": "اوپر"
+          "ar": "الْمَدْرَسَةُ",
+          "en": "the school",
+          "ur": "اسکول",
+          "ar_plain": "المدرسة",
+          "translit": "al-madrasatu"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "فَوْقَ",
+          "en": "above",
+          "ur": "کے اوپر",
+          "ar_plain": "فوق",
+          "translit": "fawqa"
+        },
+        {
+          "ar": "الْمَدْرَسَةِ",
+          "en": "the school",
+          "ur": "اسکول",
+          "ar_plain": "المدرسة",
+          "translit": "al-madrasati"
+        },
+        {
+          "ar": "خَلْفَ",
+          "en": "behind",
+          "ur": "کے پیچھے",
+          "ar_plain": "خلف",
+          "translit": "khalfa"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
-      ]
+        1,
+        2
+      ],
+      "target_translation": {
+        "en": "above the school",
+        "ur": "اسکول کے اوپر"
+      }
     },
     {
       "id": "ch02-l11-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use above",
-        "ur": "اوپر"
+        "en": "Complete “The pen is on top of the book”.",
+        "ur": "”قلم کتاب کے اوپر ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
+          "ar": "أَمَامَ",
+          "en": "in front of",
+          "ur": "کے سامنے",
+          "ar_plain": "أمام",
+          "translit": "amāma"
+        },
+        {
           "ar": "فَوْقَ",
-          "ar_plain": "فوق",
-          "translit": "fawqa",
           "en": "above",
-          "ur": "اوپر"
+          "ur": "کے اوپر",
+          "ar_plain": "فوق",
+          "translit": "fawqa"
         },
         {
-          "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
-          "en": "where?",
-          "ur": "کہاں؟"
+          "ar": "خَلْفَ",
+          "en": "behind",
+          "ur": "کے پیچھے",
+          "ar_plain": "خلف",
+          "translit": "khalfa"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
-        },
-        {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "مِنَ",
+          "en": "from",
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "mina"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الْقَلَمُ ___ الْكِتَابِ",
       "correct_answer": {
         "ar": "فَوْقَ",
-        "ar_plain": "فوق",
-        "translit": "fawqa",
         "en": "above",
-        "ur": "اوپر"
+        "ur": "کے اوپر",
+        "ar_plain": "فوق",
+        "translit": "fawqa"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "فَوْقَ is the focus of this lesson.",
-        "ur": "فَوْقَ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "Something can be فَوْقَ the door without touching it.",
+        "ur": "کوئی چیز دروازے کو چھوئے بغیر بھی فَوْقَ ہو سکتی ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "فَوْقَ — above",
-      "ar": "فَوْقَ",
-      "ur": "اوپر"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "فَوْقَ",
+        "en": "above",
+        "ur": "کے اوپر",
+        "ar_plain": "فوق",
+        "translit": "fawqa"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/fawq.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fawqa.webp",
+      "introduces_vocab": {
+        "ar_plain": "فوق"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "فَوْقَ الْبَابِ",
+        "en": "above the door",
+        "ur": "دروازے کے اوپر",
+        "ar_plain": "فوق الباب",
+        "translit": "fawqa l-bābi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "فَوْقَ means above, with or without touching. عَلَى usually means resting on something.",
+        "ur": "فَوْقَ کا مطلب اوپر ہے، چاہے چیز چھو رہی ہو یا نہیں۔ عَلَى عموماً اس چیز کے لیے ہے جو کسی پر رکھی ہو۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is above.",
-      "ur": "مرکزی معنی اوپر ہے۔"
+    {
+      "text": {
+        "ar": "فَوْقَ الْمَدْرَسَةِ",
+        "en": "above the school",
+        "ur": "اسکول کے اوپر",
+        "ar_plain": "فوق المدرسة",
+        "translit": "fawqa l-madrasati"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "The noun after فَوْقَ ends in kasra (ـِ).",
+        "ur": "فَوْقَ کے بعد اسم کے آخر میں زیر (ـِ) آتی ہے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الْقَلَمُ فَوْقَ الْكِتَابِ",
+        "en": "The pen is on top of the book.",
+        "ur": "قلم کتاب کے اوپر ہے۔",
+        "ar_plain": "القلم فوق الكتاب",
+        "translit": "al-qalamu fawqa l-kitābi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise فَوْقَ — above.",
-      "ur": "اب آپ فَوْقَ — above کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

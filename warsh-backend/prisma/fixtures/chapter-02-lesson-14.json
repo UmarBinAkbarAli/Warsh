@@ -1,196 +1,188 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 14 — بِـ — with / by.",
-    "chapter_order": 2,
-    "lesson_order": 14,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 2,
-      "ayah": 2,
-      "label": "Al-Baqarah 2:2",
-      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
-      "en": "That is the Book — no doubt in it — a guidance for those mindful of Allah.",
-      "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں، پرہیزگاروں کے لیے ہدایت ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3"
+      "ar": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "en": "Who taught by the pen.",
+      "ur": "جس نے قلم کے ذریعے سکھایا۔",
+      "ayah": 4,
+      "label": "Al-Alaq 96:4",
+      "surah": 96,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/096004.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn بِـ — with / by in one focused lesson.",
       "ur": "بِـ — with / by کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "بِ",
-        "ar_plain": "ب",
-        "translit": "bi",
-        "en": "with / by",
-        "ur": "کے ساتھ"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/bi.mp3",
-      "introduces_vocab": {
-        "ar_plain": "ب"
-      }
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "بِـ — with / by",
-        "ar": "بِ",
-        "ur": "کے ساتھ"
-      },
-      "explanation": {
-        "en": "بِ means “with / by”. Use it with a noun in a short phrase.",
-        "ur": "بِ کا مطلب “کے ساتھ” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      }
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "بِ",
-        "ur": "کے ساتھ"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      }
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "بِ الْبَيْتِ",
-        "ar_plain": "ب البيت",
-        "translit": "bi al-bayti",
-        "en": "with / by the house",
-        "ur": "کے ساتھ گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 14 — بِـ — with / by.",
+    "xp_reward": 10,
+    "lesson_order": 14,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise بِـ — with / by.",
+      "ur": "اب آپ بِـ — with / by کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "en": "Who taught by the pen.",
+      "ur": "جس نے قلم کے ذریعے سکھایا۔",
+      "ayah": 4,
+      "label": "Al-Alaq 96:4",
+      "surah": 96,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/096004.mp3"
+    },
+    "concept_name": {
+      "ar": "بِ",
+      "en": "بِـ — with / by",
+      "ur": "سے، کے ذریعے"
+    },
+    "noor_explanation": {
+      "en": "بِٱلْقَلَمِ is بِ joined to ٱلْقَلَمِ: by the pen.",
+      "ur": "بِٱلْقَلَمِ میں بِ اور ٱلْقَلَمِ جڑے ہیں: قلم کے ذریعے۔"
+    },
+    "highlighted_word_indices": [
+      2
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l14-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "بِ",
-        "ar_plain": "ب",
-        "translit": "bi",
         "en": "with / by",
-        "ur": "کے ساتھ"
+        "ur": "سے، کے ذریعے",
+        "ar_plain": "ب",
+        "translit": "bi"
       },
       "options": [
         {
-          "en": "with / by",
-          "ur": "with / by"
+          "en": "in",
+          "ur": "میں"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "under",
+          "ur": "کے نیچے"
+        },
+        {
+          "en": "with / by",
+          "ur": "سے، کے ذریعے"
         },
         {
           "en": "a book",
-          "ur": "a book"
-        },
-        {
-          "en": "a house",
-          "ur": "a house"
+          "ur": "ایک کتاب"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 2
     },
     {
       "id": "ch02-l14-ex02",
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "بِ means “with / by”.",
-        "ur": "بِ means “with / by”."
+        "en": "بِ is written apart from the next word.",
+        "ur": "بِ اگلے لفظ سے الگ لکھا جاتا ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     },
     {
       "id": "ch02-l14-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use with / by with the mosque.",
-        "ur": "کے ساتھ مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "بِالْقَلَمُ",
+          "en": "with the pen",
+          "ur": "قلم سے",
+          "ar_plain": "بالقلم",
+          "translit": "bi-l-qalamu"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "عَلَّمَ",
+          "en": "he taught",
+          "ur": "اس نے سکھایا",
+          "ar_plain": "علم",
+          "translit": "ʿallama"
+        },
+        {
+          "ar": "بِالْقَلَمِ",
+          "en": "with the pen",
+          "ur": "قلم سے",
+          "ar_plain": "بالقلم",
+          "translit": "bi-l-qalami"
+        },
+        {
+          "ar": "مَعَ",
+          "en": "with (together)",
+          "ur": "کے ساتھ",
+          "ar_plain": "مع",
+          "translit": "maʿa"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
-      ]
+        1,
+        2
+      ],
+      "target_translation": {
+        "en": "He taught by the pen.",
+        "ur": "اس نے قلم کے ذریعے سکھایا۔"
+      }
     },
     {
       "id": "ch02-l14-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use with / by",
-        "ur": "کے ساتھ"
+        "en": "Complete “He taught with the book”.",
+        "ur": "”اس نے کتاب کے ذریعے سکھایا“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "بِالْقَلَمِ",
+          "en": "with the pen",
+          "ur": "قلم سے",
+          "ar_plain": "بالقلم",
+          "translit": "bi-l-qalami"
         },
         {
-          "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
-          "en": "where?",
-          "ur": "کہاں؟"
+          "ar": "مَعَ الْأُسْتَاذِ",
+          "en": "with the teacher",
+          "ur": "استاد کے ساتھ",
+          "ar_plain": "مع الأستاذ",
+          "translit": "maʿa l-ustādhi"
         },
         {
-          "ar": "مِنْ",
-          "ar_plain": "من",
-          "translit": "min",
-          "en": "from",
-          "ur": "سے"
+          "ar": "فِي الْبَيْتِ",
+          "en": "in the house",
+          "ur": "گھر میں",
+          "ar_plain": "في البيت",
+          "translit": "fī l-bayti"
         },
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "بِالْكِتَابِ",
+          "en": "with the book",
+          "ur": "کتاب کے ذریعے",
+          "ar_plain": "بالكتاب",
+          "translit": "bi-l-kitābi"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "عَلَّمَ ___",
       "correct_answer": {
-        "ar": "بِ",
-        "ar_plain": "ب",
-        "translit": "bi",
-        "en": "with / by",
-        "ur": "کے ساتھ"
+        "ar": "بِالْكِتَابِ",
+        "en": "with the book",
+        "ur": "کتاب کے ذریعے",
+        "ar_plain": "بالكتاب",
+        "translit": "bi-l-kitābi"
       }
     },
     {
@@ -198,37 +190,69 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "بِ is the focus of this lesson.",
-        "ur": "بِ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "For the pen you write with, use بِ.",
+        "ur": "جس قلم سے آپ لکھتے ہیں، اس کے لیے بِ آتا ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "بِـ — with / by",
-      "ar": "بِ",
-      "ur": "کے ساتھ"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "بِ",
+        "en": "with / by",
+        "ur": "سے، کے ذریعے",
+        "ar_plain": "ب",
+        "translit": "bi"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/bi.mp3",
+      "introduces_vocab": {
+        "ar_plain": "ب"
+      }
     },
-    "ayah": {
-      "surah": 2,
-      "ayah": 2,
-      "label": "Al-Baqarah 2:2",
-      "ar": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
-      "en": "That is the Book — no doubt in it — a guidance for those mindful of Allah.",
-      "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں، پرہیزگاروں کے لیے ہدایت ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3"
+    {
+      "text": {
+        "ar": "بِالْقَلَمِ",
+        "en": "with the pen",
+        "ur": "قلم سے",
+        "ar_plain": "بالقلم",
+        "translit": "bi-l-qalami"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "بِ is one letter, so it always joins the next word. The noun ends in kasra (ـِ).",
+        "ur": "بِ ایک حرف ہے، اس لیے ہمیشہ اگلے لفظ سے جڑ کر آتا ہے۔ اسم کے آخر میں زیر (ـِ) آتی ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is with / by.",
-      "ur": "مرکزی معنی کے ساتھ ہے۔"
+    {
+      "text": {
+        "ar": "بِالْكِتَابِ",
+        "en": "with the book",
+        "ur": "کتاب کے ذریعے",
+        "ar_plain": "بالكتاب",
+        "translit": "bi-l-kitābi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "Use بِ for the thing you use. Use مَعَ for the person you are with.",
+        "ur": "جس چیز سے کام لیا جائے اس کے لیے بِ، اور جس شخص کے ساتھ ہوں اس کے لیے مَعَ۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "عَلَّمَ بِالْقَلَمِ",
+        "en": "He taught by the pen.",
+        "ur": "اس نے قلم کے ذریعے سکھایا۔",
+        "ar_plain": "علم بالقلم",
+        "translit": "ʿallama bi-l-qalami"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "عَلَّمَ means he taught. These words come from Surah Al-Alaq.",
+        "ur": "عَلَّمَ کا مطلب ہے: اس نے سکھایا۔ یہ الفاظ سورۃ العلق کے ہیں۔"
+      }
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise بِـ — with / by.",
-      "ur": "اب آپ بِـ — with / by کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

@@ -1,35 +1,61 @@
 {
-  "schema_version": "1.0",
-  "template": "REVIEW",
-  "_meta": {
-    "_note": "Chapter 4 final test.",
-    "chapter_order": 4,
-    "lesson_order": 7,
-    "estimated_minutes": 10,
-    "xp_reward": 20
-  },
   "hook": {
     "ayah": {
-      "surah": 1,
-      "ayah": 6,
-      "label": "Al-Fatiha 1:6",
       "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
       "en": "Guide us to the straight path.",
       "ur": "ہمیں سیدھے راستے کی ہدایت دے۔",
+      "ayah": 6,
+      "label": "Al-Fatiha 1:6",
+      "surah": 1,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/001006.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Complete this test to finish Chapter 4.",
       "ur": "باب 4 مکمل کرنے کے لیے یہ امتحان مکمل کریں۔"
-    },
-    "autoplay": false
+    }
   },
-  "discover_cards": [],
+  "_meta": {
+    "_note": "Chapter 4 final test.",
+    "xp_reward": 20,
+    "lesson_order": 7,
+    "chapter_order": 4,
+    "estimated_minutes": 10
+  },
+  "close": {
+    "noor_message": {
+      "en": "Chapter 4 complete: you can recognize basic singular adjective order, definiteness, phrase-versus-sentence meaning, and feminine agreement.",
+      "ur": "باب 4 مکمل: اب آپ واحد صفت کی ترتیب، معرفہ و نکرہ، ترکیب و جملہ کے معنی، اور مؤنث مطابقت پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+      "en": "Guide us to the straight path.",
+      "ur": "ہمیں سیدھے راستے کی ہدایت دے۔",
+      "ayah": 6,
+      "label": "Al-Fatiha 1:6",
+      "surah": 1,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/001006.mp3"
+    },
+    "concept_name": {
+      "ar": "الصِّفَة فِي الْقُرْآن",
+      "en": "الصِّفَة in the Quran",
+      "ur": "قرآن میں صفت"
+    },
+    "noor_explanation": {
+      "en": "الصِّرَاطَ الْمُسْتَقِيمَ — 'the straight path.' The adjective follows its noun, and both are definite and masculine. Now you can recognize this beginner agreement pattern in Al-Fatiha.",
+      "ur": "الصِّرَاطَ الْمُسْتَقِيمَ — 'سیدھا راستہ'۔ صفت اپنے اسم کے بعد آتی ہے، اور دونوں معرفہ اور مذکر ہیں۔ اب آپ سورۃ الفاتحہ میں اس ابتدائی مطابقت کو پہچان سکتے ہیں۔"
+    },
+    "highlighted_word_indices": [
+      1,
+      2
+    ]
+  },
+  "template": "REVIEW",
   "exercises": [],
   "assessment": {
     "type": "CHAPTER_TEST",
-    "chapter_order": 4,
-    "pass_score_percent": 80,
     "questions": [
       {
         "id": "ch04-test-q01",
@@ -43,24 +69,24 @@
         },
         "options": [
           {
-            "arabic": "كَرِيمٌ رَجُلٌ",
-            "en": "adjective first",
-            "ur": "صفت پہلے"
+            "en": "كَرِيمٌ رَجُلٌ",
+            "ur": "كَرِيمٌ رَجُلٌ",
+            "arabic": "كَرِيمٌ رَجُلٌ"
           },
           {
-            "arabic": "رَجُلٌ كَرِيمٌ",
-            "en": "a generous man",
-            "ur": "ایک سخی آدمی"
+            "en": "رَجُلٌ كَرِيمٌ",
+            "ur": "رَجُلٌ كَرِيمٌ",
+            "arabic": "رَجُلٌ كَرِيمٌ"
           },
           {
-            "arabic": "الرَّجُلُ كَرِيمٌ",
-            "en": "the man is generous",
-            "ur": "آدمی سخی ہے"
+            "en": "الرَّجُلُ كَرِيمٌ",
+            "ur": "الرَّجُلُ كَرِيمٌ",
+            "arabic": "الرَّجُلُ كَرِيمٌ"
           },
           {
-            "arabic": "رَجُلُ الْكَرِيمِ",
-            "en": "the generous man's",
-            "ur": "سخی آدمی کا"
+            "en": "رَجُلُ الْكَرِيمِ",
+            "ur": "رَجُلُ الْكَرِيمِ",
+            "arabic": "رَجُلُ الْكَرِيمِ"
           }
         ],
         "correct_index": 1
@@ -77,24 +103,24 @@
         },
         "options": [
           {
-            "arabic": "بَيْتٌ كَبِيرٌ",
-            "en": "a big house",
-            "ur": "ایک بڑا گھر"
+            "en": "بَيْتٌ كَبِيرٌ",
+            "ur": "بَيْتٌ كَبِيرٌ",
+            "arabic": "بَيْتٌ كَبِيرٌ"
           },
           {
-            "arabic": "الْبَيْتُ كَبِيرٌ",
-            "en": "the house is big",
-            "ur": "گھر بڑا ہے"
+            "en": "الْبَيْتُ كَبِيرٌ",
+            "ur": "الْبَيْتُ كَبِيرٌ",
+            "arabic": "الْبَيْتُ كَبِيرٌ"
           },
           {
-            "arabic": "الْبَيْتُ الْكَبِيرُ",
-            "en": "the big house",
-            "ur": "بڑا گھر"
+            "en": "الْبَيْتُ الْكَبِيرُ",
+            "ur": "الْبَيْتُ الْكَبِيرُ",
+            "arabic": "الْبَيْتُ الْكَبِيرُ"
           },
           {
-            "arabic": "بَيْتُ الْكَبِيرِ",
-            "en": "the big person's house",
-            "ur": "بڑے کا گھر"
+            "en": "بَيْتُ الْكَبِيرِ",
+            "ur": "بَيْتُ الْكَبِيرِ",
+            "arabic": "بَيْتُ الْكَبِيرِ"
           }
         ],
         "correct_index": 2
@@ -171,24 +197,24 @@
         },
         "options": [
           {
-            "arabic": "جَمِيلٌ",
-            "en": "beautiful masculine",
-            "ur": "خوبصورت مذکر"
+            "en": "جَمِيلٌ",
+            "ur": "جَمِيلٌ",
+            "arabic": "جَمِيلٌ"
           },
           {
-            "arabic": "جَمِيلَةٌ",
-            "en": "beautiful feminine",
-            "ur": "خوبصورت مؤنث"
+            "en": "جَمِيلَةٌ",
+            "ur": "جَمِيلَةٌ",
+            "arabic": "جَمِيلَةٌ"
           },
           {
-            "arabic": "الْجَمِيلَةُ",
-            "en": "the beautiful feminine",
-            "ur": "معرفہ مؤنث"
+            "en": "الْجَمِيلَةُ",
+            "ur": "الْجَمِيلَةُ",
+            "arabic": "الْجَمِيلَةُ"
           },
           {
-            "arabic": "جَمِيلًا",
-            "en": "accusative masculine",
-            "ur": "منصوب مذکر"
+            "en": "جَمِيلًا",
+            "ur": "جَمِيلًا",
+            "arabic": "جَمِيلًا"
           }
         ],
         "correct_index": 1
@@ -200,29 +226,29 @@
           "ur": "مؤنث مطابقت"
         },
         "prompt": {
-          "en": "Which phrase is grammatically matched?",
-          "ur": "کون سی ترکیب قواعد کے مطابق ہے؟"
+          "en": "Which Arabic means 'a vast mercy'?",
+          "ur": "’وسیع رحمت‘ کے لیے درست عربی کون سی ہے؟"
         },
         "options": [
           {
-            "arabic": "رَحْمَةٌ وَاسِعٌ",
-            "en": "a vast mercy",
-            "ur": "وسیع رحمت"
+            "en": "رَحْمَةٌ وَاسِعٌ",
+            "ur": "رَحْمَةٌ وَاسِعٌ",
+            "arabic": "رَحْمَةٌ وَاسِعٌ"
           },
           {
-            "arabic": "رَحْمَةٌ وَاسِعَةٌ",
-            "en": "a vast mercy",
-            "ur": "وسیع رحمت"
+            "en": "رَحْمَةٌ وَاسِعَةٌ",
+            "ur": "رَحْمَةٌ وَاسِعَةٌ",
+            "arabic": "رَحْمَةٌ وَاسِعَةٌ"
           },
           {
-            "arabic": "الرَّحْمَةُ وَاسِعَةٌ",
-            "en": "the mercy is vast",
-            "ur": "رحمت وسیع ہے"
+            "en": "الرَّحْمَةُ وَاسِعَةٌ",
+            "ur": "الرَّحْمَةُ وَاسِعَةٌ",
+            "arabic": "الرَّحْمَةُ وَاسِعَةٌ"
           },
           {
-            "arabic": "وَاسِعَةٌ رَحْمَةٌ",
-            "en": "adjective first",
-            "ur": "صفت پہلے"
+            "en": "وَاسِعَةٌ رَحْمَةٌ",
+            "ur": "وَاسِعَةٌ رَحْمَةٌ",
+            "arabic": "وَاسِعَةٌ رَحْمَةٌ"
           }
         ],
         "correct_index": 1
@@ -235,28 +261,28 @@
         },
         "prompt": {
           "en": "Which means 'the straight path'?",
-          "ur": "’سیدھا راستہ‘ کون سی ترکیب ہے؟"
+          "ur": "’(وہ) سیدھا راستہ‘ کون سی ترکیب ہے؟"
         },
         "options": [
           {
-            "arabic": "الصِّرَاطُ الْمُسْتَقِيمُ",
-            "en": "the straight path",
-            "ur": "سیدھا راستہ"
+            "en": "الصِّرَاطُ الْمُسْتَقِيمُ",
+            "ur": "الصِّرَاطُ الْمُسْتَقِيمُ",
+            "arabic": "الصِّرَاطُ الْمُسْتَقِيمُ"
           },
           {
-            "arabic": "الصِّرَاطُ مُسْتَقِيمٌ",
-            "en": "the path is straight",
-            "ur": "راستہ سیدھا ہے"
+            "en": "الصِّرَاطُ مُسْتَقِيمٌ",
+            "ur": "الصِّرَاطُ مُسْتَقِيمٌ",
+            "arabic": "الصِّرَاطُ مُسْتَقِيمٌ"
           },
           {
-            "arabic": "صِرَاطٌ مُسْتَقِيمٌ",
-            "en": "a straight path",
-            "ur": "ایک سیدھا راستہ"
+            "en": "صِرَاطٌ مُسْتَقِيمٌ",
+            "ur": "صِرَاطٌ مُسْتَقِيمٌ",
+            "arabic": "صِرَاطٌ مُسْتَقِيمٌ"
           },
           {
-            "arabic": "الْمُسْتَقِيمُ الصِّرَاطُ",
-            "en": "adjective first",
-            "ur": "صفت پہلے"
+            "en": "الْمُسْتَقِيمُ الصِّرَاطُ",
+            "ur": "الْمُسْتَقِيمُ الصِّرَاطُ",
+            "arabic": "الْمُسْتَقِيمُ الصِّرَاطُ"
           }
         ],
         "correct_index": 0
@@ -273,24 +299,24 @@
         },
         "options": [
           {
-            "arabic": "كَلِمَةٌ طَيِّبٌ",
-            "en": "mismatched",
-            "ur": "غیر مطابق"
+            "en": "كَلِمَةٌ طَيِّبٌ",
+            "ur": "كَلِمَةٌ طَيِّبٌ",
+            "arabic": "كَلِمَةٌ طَيِّبٌ"
           },
           {
-            "arabic": "كَلِمَةٌ طَيِّبَةٌ",
-            "en": "a good word",
-            "ur": "ایک پاکیزہ بات"
+            "en": "كَلِمَةٌ طَيِّبَةٌ",
+            "ur": "كَلِمَةٌ طَيِّبَةٌ",
+            "arabic": "كَلِمَةٌ طَيِّبَةٌ"
           },
           {
-            "arabic": "الْكَلِمَةُ طَيِّبَةٌ",
-            "en": "the word is good",
-            "ur": "بات اچھی ہے"
+            "en": "الْكَلِمَةُ طَيِّبَةٌ",
+            "ur": "الْكَلِمَةُ طَيِّبَةٌ",
+            "arabic": "الْكَلِمَةُ طَيِّبَةٌ"
           },
           {
-            "arabic": "طَيِّبَةٌ كَلِمَةٌ",
-            "en": "adjective first",
-            "ur": "صفت پہلے"
+            "en": "طَيِّبَةٌ كَلِمَةٌ",
+            "ur": "طَيِّبَةٌ كَلِمَةٌ",
+            "arabic": "طَيِّبَةٌ كَلِمَةٌ"
           }
         ],
         "correct_index": 1
@@ -307,24 +333,24 @@
         },
         "options": [
           {
-            "arabic": "صَالِحٌ",
-            "en": "indefinite",
-            "ur": "نکرہ"
+            "en": "صَالِحٌ",
+            "ur": "صَالِحٌ",
+            "arabic": "صَالِحٌ"
           },
           {
-            "arabic": "الصَّالِحُ",
-            "en": "definite",
-            "ur": "معرفہ"
+            "en": "الصَّالِحُ",
+            "ur": "الصَّالِحُ",
+            "arabic": "الصَّالِحُ"
           },
           {
-            "arabic": "صَالِحَةٌ",
-            "en": "feminine",
-            "ur": "مؤنث"
+            "en": "صَالِحَةٌ",
+            "ur": "صَالِحَةٌ",
+            "arabic": "صَالِحَةٌ"
           },
           {
-            "arabic": "الصَّالِحَةُ",
-            "en": "definite feminine",
-            "ur": "معرفہ مؤنث"
+            "en": "الصَّالِحَةُ",
+            "ur": "الصَّالِحَةُ",
+            "arabic": "الصَّالِحَةُ"
           }
         ],
         "correct_index": 1
@@ -341,24 +367,24 @@
         },
         "options": [
           {
-            "arabic": "الرَّجُلُ الْكَرِيمُ",
-            "en": "the generous man",
-            "ur": "سخی آدمی"
+            "en": "الرَّجُلُ الْكَرِيمُ",
+            "ur": "الرَّجُلُ الْكَرِيمُ",
+            "arabic": "الرَّجُلُ الْكَرِيمُ"
           },
           {
-            "arabic": "الرَّجُلُ كَرِيمٌ",
-            "en": "the man is generous",
-            "ur": "آدمی سخی ہے"
+            "en": "الرَّجُلُ كَرِيمٌ",
+            "ur": "الرَّجُلُ كَرِيمٌ",
+            "arabic": "الرَّجُلُ كَرِيمٌ"
           },
           {
-            "arabic": "رَجُلٌ كَرِيمٌ",
-            "en": "a generous man",
-            "ur": "ایک سخی آدمی"
+            "en": "رَجُلٌ كَرِيمٌ",
+            "ur": "رَجُلٌ كَرِيمٌ",
+            "arabic": "رَجُلٌ كَرِيمٌ"
           },
           {
-            "arabic": "كَرِيمٌ رَجُلٌ",
-            "en": "incorrect order",
-            "ur": "غلط ترتیب"
+            "en": "كَرِيمٌ رَجُلٌ",
+            "ur": "كَرِيمٌ رَجُلٌ",
+            "arabic": "كَرِيمٌ رَجُلٌ"
           }
         ],
         "correct_index": 1
@@ -366,32 +392,32 @@
       {
         "id": "ch04-test-q11",
         "topic": {
-          "en": "Scope",
-          "ur": "سبق کی حد"
+          "en": "Definiteness",
+          "ur": "معرفہ"
         },
         "prompt": {
-          "en": "Which topic is intentionally left for later chapters?",
-          "ur": "کون سا موضوع بعد کے ابواب کے لیے رکھا گیا ہے؟"
+          "en": "In الطَّالِبُ الْمُجْتَهِدُ, why does the adjective have ال?",
+          "ur": "الطَّالِبُ الْمُجْتَهِدُ میں صفت پر ال کیوں ہے؟"
         },
         "options": [
           {
-            "en": "plural adjective agreement",
-            "ur": "جمع صفت کی مطابقت"
+            "en": "Because it comes first",
+            "ur": "کیونکہ وہ پہلے آتی ہے"
           },
           {
-            "en": "adjective after noun",
-            "ur": "صفت اسم کے بعد"
+            "en": "Because the noun is feminine",
+            "ur": "کیونکہ اسم مؤنث ہے"
           },
           {
-            "en": "definite agreement",
-            "ur": "معرفہ مطابقت"
+            "en": "Because the noun has ال",
+            "ur": "کیونکہ اسم پر ال ہے"
           },
           {
-            "en": "feminine singular agreement",
-            "ur": "واحد مؤنث مطابقت"
+            "en": "Because it is a full sentence",
+            "ur": "کیونکہ یہ پورا جملہ ہے"
           }
         ],
-        "correct_index": 0
+        "correct_index": 2
       },
       {
         "id": "ch04-test-q12",
@@ -400,63 +426,37 @@
           "ur": "مراجعہ"
         },
         "prompt": {
-          "en": "Which phrase has matching feminine singular forms?",
-          "ur": "کس ترکیب میں واحد مؤنث صورتیں مطابق ہیں؟"
+          "en": "Which Arabic means 'a great blessing'?",
+          "ur": "’ایک عظیم نعمت‘ کے لیے درست عربی کون سی ہے؟"
         },
         "options": [
           {
-            "arabic": "نِعْمَةٌ عَظِيمٌ",
-            "en": "mismatched",
-            "ur": "غیر مطابق"
+            "en": "نِعْمَةٌ عَظِيمٌ",
+            "ur": "نِعْمَةٌ عَظِيمٌ",
+            "arabic": "نِعْمَةٌ عَظِيمٌ"
           },
           {
-            "arabic": "نِعْمَةٌ عَظِيمَةٌ",
-            "en": "a great blessing",
-            "ur": "عظیم نعمت"
+            "en": "نِعْمَةٌ عَظِيمَةٌ",
+            "ur": "نِعْمَةٌ عَظِيمَةٌ",
+            "arabic": "نِعْمَةٌ عَظِيمَةٌ"
           },
           {
-            "arabic": "النِّعْمَةُ عَظِيمٌ",
-            "en": "mismatched",
-            "ur": "غیر مطابق"
+            "en": "النِّعْمَةُ عَظِيمٌ",
+            "ur": "النِّعْمَةُ عَظِيمٌ",
+            "arabic": "النِّعْمَةُ عَظِيمٌ"
           },
           {
-            "arabic": "عَظِيمَةٌ نِعْمَةٌ",
-            "en": "adjective first",
-            "ur": "صفت پہلے"
+            "en": "عَظِيمَةٌ نِعْمَةٌ",
+            "ur": "عَظِيمَةٌ نِعْمَةٌ",
+            "arabic": "عَظِيمَةٌ نِعْمَةٌ"
           }
         ],
         "correct_index": 1
       }
-    ]
-  },
-  "reveal": {
-    "concept_name": {
-      "en": "الصِّفَة in the Quran",
-      "ar": "الصِّفَة فِي الْقُرْآن",
-      "ur": "قرآن میں صفت"
-    },
-    "ayah": {
-      "surah": 1,
-      "ayah": 6,
-      "label": "Al-Fatiha 1:6",
-      "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-      "en": "Guide us to the straight path.",
-      "ur": "ہمیں سیدھے راستے کی ہدایت دے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/001006.mp3"
-    },
-    "highlighted_word_indices": [
-      1,
-      2
     ],
-    "noor_explanation": {
-      "en": "الصِّرَاطَ الْمُسْتَقِيمَ — 'the straight path.' The adjective follows its noun, and both are definite and masculine. Now you can recognize this beginner agreement pattern in Al-Fatiha.",
-      "ur": "الصِّرَاطَ الْمُسْتَقِيمَ — 'سیدھا راستہ'۔ صفت اپنے اسم کے بعد آتی ہے، اور دونوں معرفہ اور مذکر ہیں۔ اب آپ سورۃ الفاتحہ میں اس ابتدائی مطابقت کو پہچان سکتے ہیں۔"
-    }
+    "chapter_order": 4,
+    "pass_score_percent": 80
   },
-  "close": {
-    "noor_message": {
-      "en": "Chapter 4 complete: you can recognize basic singular adjective order, definiteness, phrase-versus-sentence meaning, and feminine agreement.",
-      "ur": "باب 4 مکمل: اب آپ واحد صفت کی ترتیب، معرفہ و نکرہ، ترکیب و جملہ کے معنی، اور مؤنث مطابقت پہچان سکتے ہیں۔"
-    }
-  }
+  "discover_cards": [],
+  "schema_version": "1.0"
 }

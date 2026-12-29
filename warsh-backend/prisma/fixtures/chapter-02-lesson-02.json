@@ -59,82 +59,51 @@
   "template": "STANDARD",
   "exercises": [
     {
-      "id": "ch02-l02-ex01",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
+      "id": "ch02-l02-ex02",
+      "hint": {
+        "en": "That is the Book (Al-Baqarah 2:2). Pick the definite form.",
+        "ur": "یہ وہ کتاب ہے (البقرہ 2:2)۔ معرفہ شکل چنیں۔"
+      },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
+      "options": [
+        {
+          "ar": "الْكِتَابُ",
+          "en": "the book",
+          "ur": "کتاب",
+          "ar_plain": "الكتاب",
+          "translit": "al-kitābu"
+        },
+        {
+          "ar": "كِتَابٌ",
+          "en": "a book",
+          "ur": "ایک کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābun"
+        },
+        {
+          "ar": "قَلَمٌ",
+          "en": "a pen",
+          "ur": "ایک قلم",
+          "ar_plain": "قلم",
+          "translit": "qalamun"
+        },
+        {
+          "ar": "بَيْتٌ",
+          "en": "a house",
+          "ur": "ایک گھر",
+          "ar_plain": "بيت",
+          "translit": "baytun"
+        }
+      ],
+      "xp_value": 1,
+      "sentence_ar": "ذَٰلِكَ ___",
+      "correct_answer": {
         "ar": "الْكِتَابُ",
         "en": "the book",
         "ur": "کتاب",
         "ar_plain": "الكتاب",
         "translit": "al-kitābu"
-      },
-      "options": [
-        {
-          "en": "the book",
-          "ur": "کتاب"
-        },
-        {
-          "en": "a book",
-          "ur": "ایک کتاب"
-        },
-        {
-          "en": "the pen",
-          "ur": "قلم"
-        },
-        {
-          "en": "the man",
-          "ur": "آدمی"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch02-l02-ex02",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "ذَٰلِكَ ___",
-      "hint": {
-        "en": "That is the Book (Al-Baqarah 2:2). Pick the definite form.",
-        "ur": "یہ وہ کتاب ہے (البقرہ 2:2)۔ معرفہ شکل چنیں۔"
-      },
-      "options": [
-        {
-          "ar": "الْكِتَابُ",
-          "ar_plain": "الكتاب",
-          "translit": "al-kitābu",
-          "en": "the book",
-          "ur": "کتاب"
-        },
-        {
-          "ar": "كِتَابٌ",
-          "ar_plain": "كتاب",
-          "translit": "kitābun",
-          "en": "a book",
-          "ur": "ایک کتاب"
-        },
-        {
-          "ar": "قَلَمٌ",
-          "ar_plain": "قلم",
-          "translit": "qalamun",
-          "en": "a pen",
-          "ur": "ایک قلم"
-        },
-        {
-          "ar": "بَيْتٌ",
-          "ar_plain": "بيت",
-          "translit": "baytun",
-          "en": "a house",
-          "ur": "ایک گھر"
-        }
-      ],
-      "correct_answer": {
-        "ar": "الْكِتَابُ",
-        "ar_plain": "الكتاب",
-        "translit": "al-kitābu",
-        "en": "the book",
-        "ur": "کتاب"
       },
       "explanation_on_wrong": {
         "en": "The Book is definite, so it takes ال and loses its tanween: الْكِتَابُ.",
@@ -156,28 +125,42 @@
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "الْ",
-          "en": "the",
-          "ur": "ال",
-          "ar_plain": "ال",
-          "translit": "al"
+          "ar": "الْبَيْتُ",
+          "en": "the house",
+          "ur": "گھر",
+          "ar_plain": "البيت",
+          "translit": "al-baytu"
         },
         {
-          "ar": "بَيْتُ",
-          "en": "house",
-          "ur": "گھر",
+          "ar": "بَيْتٌ",
+          "en": "a house",
+          "ur": "ایک گھر",
           "ar_plain": "بيت",
-          "translit": "baytu"
+          "translit": "baytun"
+        },
+        {
+          "ar": "هَٰذَا",
+          "en": "this",
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
+        },
+        {
+          "ar": "الْكِتَابُ",
+          "en": "the book",
+          "ur": "کتاب",
+          "ar_plain": "الكتاب",
+          "translit": "al-kitābu"
         }
       ],
       "xp_value": 1,
       "correct_order": [
-        0,
+        2,
         1
       ],
       "target_translation": {
-        "en": "The house.",
-        "ur": "گھر۔"
+        "en": "This is a house.",
+        "ur": "یہ ایک گھر ہے۔"
       }
     },
     {
@@ -197,13 +180,12 @@
     {
       "id": "ch02-l02-ex06",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "الْمَسْجِدُ",
-        "ar_plain": "المسجد",
-        "translit": "al-masjidu",
         "en": "the mosque",
-        "ur": "مسجد"
+        "ur": "مسجد",
+        "ar_plain": "المسجد",
+        "translit": "al-masjidu"
       },
       "options": [
         {
@@ -223,6 +205,8 @@
           "ur": "کتاب"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l02/al-masjidu-b0d4acb4d0a6de7f.mp3",
       "correct_index": 1
     }
   ],
@@ -278,24 +262,26 @@
     },
     {
       "text": {
-        "ar": "بَيْتٌ → الْبَيْتُ",
+        "ar": "بَيْتٌ\nالْبَيْتُ",
         "en": "a house → the house",
         "ur": "ایک گھر → گھر",
-        "ar_plain": "بيت → البيت",
-        "translit": "baytun → al-baytu"
+        "ar_plain": "بيت\nالبيت",
+        "translit": "baytun\nal-baytu"
       },
       "type": "EXAMPLE",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l02/house-592d818f6a45d2be.mp3",
       "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bayt.webp"
     },
     {
-      "type": "EXAMPLE",
       "text": {
-        "ar": "مَسْجِدٌ → الْمَسْجِدُ",
-        "ar_plain": "مسجد → المسجد",
-        "translit": "masjidun → al-masjidu",
+        "ar": "مَسْجِدٌ\nالْمَسْجِدُ",
         "en": "a mosque → the mosque",
-        "ur": "ایک مسجد → مسجد"
+        "ur": "ایک مسجد → مسجد",
+        "ar_plain": "مسجد\nالمسجد",
+        "translit": "masjidun\nal-masjidu"
       },
+      "type": "EXAMPLE",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l02/mosque-10698b515b25c5a0.mp3",
       "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/masjid.webp"
     },
     {
@@ -307,6 +293,7 @@
         "translit": "al-kitābu"
       },
       "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l02/book-daf2c62f0ad559cf.mp3",
       "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kitab.webp",
       "introduces_vocab": {
         "ar_plain": "الكتاب"

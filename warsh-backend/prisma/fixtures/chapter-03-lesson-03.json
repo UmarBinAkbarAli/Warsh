@@ -44,11 +44,13 @@
       "ur": "قرآن میں اضافہ"
     },
     "noor_explanation": {
-      "en": "لِمَنِ الْمُلْكُ الْيَوْمَ — Allah Himself asks this question on the Day of Judgement. لِمَنْ (whose?), الْمُلْكُ (the dominion), الْيَوْمَ (today). Every word in this ayah, you now understand.",
-      "ur": "لِمَنِ الْمُلْكُ الْيَوْمَ — قیامت کے دن اللہ خود یہ سوال پوچھتا ہے۔ لِمَنْ (کس کا؟)، الْمُلْكُ (بادشاہت)، الْيَوْمَ (آج)۔ اس آیت کا ہر لفظ آپ اب سمجھتے ہیں۔"
+      "en": "لِمَنِ الْمُلْكُ الْيَوْمَ — Allah Himself asks this question on the Day of Judgement. لِمَنْ (whose?), الْمُلْكُ (the dominion), الْيَوْمَ (today). You learned these three words in this lesson.",
+      "ur": "لِمَنِ الْمُلْكُ الْيَوْمَ — قیامت کے دن اللہ خود یہ سوال پوچھتا ہے۔ لِمَنْ (کس کا؟)، الْمُلْكُ (بادشاہت)، الْيَوْمَ (آج)۔ یہ تینوں لفظ آپ نے اس سبق میں سیکھے ہیں۔"
     },
     "highlighted_word_indices": [
-      0
+      0,
+      1,
+      2
     ]
   },
   "template": "STANDARD",
@@ -57,47 +59,16 @@
       "id": "ch3-l2-ex1",
       "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "لِمَنْ هٰذَا الْكِتَابُ؟",
-        "en": "Whose is this book?",
-        "ur": "یہ کتاب کس کی ہے؟",
-        "ar_plain": "لمن هذا الكتاب؟",
-        "translit": "—"
-      },
-      "options": [
-        {
-          "en": "Whose is this book?",
-          "ur": "یہ کتاب کس کی ہے؟"
-        },
-        {
-          "en": "Where is this book?",
-          "ur": "یہ کتاب کہاں ہے؟"
-        },
-        {
-          "en": "What is this book?",
-          "ur": "یہ کتاب کیا ہے؟"
-        },
-        {
-          "en": "Is this book new?",
-          "ur": "کیا یہ کتاب نئی ہے؟"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch03-l02-ex02",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "لِمَنْ هٰذَا؟",
+        "ar": "لِمَنْ هَٰذَا؟",
         "en": "Whose is this?",
         "ur": "یہ کس کا ہے؟",
-        "ar_plain": "لمن هذا؟",
-        "translit": "liman hādhā"
+        "ar_plain": "لمن هذا",
+        "translit": "li-man hādhā?"
       },
       "options": [
         {
-          "en": "Whose is this?",
-          "ur": "یہ کس کا ہے؟"
+          "en": "Where is this?",
+          "ur": "یہ کہاں ہے؟"
         },
         {
           "en": "What is this?",
@@ -108,57 +79,35 @@
           "ur": "یہ کون ہے؟"
         },
         {
-          "en": "Where is this?",
-          "ur": "یہ کہاں ہے؟"
+          "en": "Whose is this?",
+          "ur": "یہ کس کا ہے؟"
         }
       ],
       "xp_value": 1,
-      "correct_index": 0
+      "correct_index": 3
     },
     {
-      "id": "ch03-l02-ex03",
-      "type": "TRUE_FALSE",
-      "xp_value": 1,
-      "statement": {
-        "ar": "لِمَنْ لِلْمِلْكِيَّةِ",
-        "en": "لِمَنْ asks about ownership.",
-        "ur": "لِمَنْ ملکیت کے بارے میں پوچھتا ہے۔"
-      },
-      "correct_answer": true,
-      "explanation_on_wrong": {
-        "en": "Correct: لِمَنْ means 'whose?'.",
-        "ur": "درست: لِمَنْ کا مطلب ’کس کا؟‘ ہے۔"
-      }
-    },
-    {
-      "id": "ch03-l02-ex04",
+      "id": "ch03-l02-ex02",
       "hint": {
-        "en": "Whose is this book?",
-        "ur": "یہ کتاب کس کی ہے؟"
+        "en": "Complete “Whose is this book?”.",
+        "ur": "”یہ کتاب کس کی ہے؟“ کے لیے خالی جگہ پُر کریں۔"
       },
       "mode": "TAP",
       "type": "FILL_BLANK",
       "options": [
         {
+          "ar": "أَيْنَ",
+          "en": "where?",
+          "ur": "کہاں؟",
+          "ar_plain": "أين",
+          "translit": "ayna"
+        },
+        {
           "ar": "لِمَنْ",
-          "en": "whose",
-          "ur": "کس کا",
+          "en": "whose?",
+          "ur": "کس کا؟",
           "ar_plain": "لمن",
-          "translit": "liman"
-        },
-        {
-          "ar": "مَا",
-          "en": "what",
-          "ur": "کیا",
-          "ar_plain": "ما",
-          "translit": "mā"
-        },
-        {
-          "ar": "مَنْ",
-          "en": "who",
-          "ur": "کون",
-          "ar_plain": "من",
-          "translit": "man"
+          "translit": "li-man"
         },
         {
           "ar": "فِي",
@@ -166,230 +115,178 @@
           "ur": "میں",
           "ar_plain": "في",
           "translit": "fī"
+        },
+        {
+          "ar": "مِنْ",
+          "en": "from",
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "min"
         }
       ],
       "xp_value": 1,
-      "sentence_ar": "___ هٰذَا الْكِتَابُ؟",
+      "sentence_ar": "___ هَٰذَا الْكِتَابُ؟",
       "correct_answer": {
         "ar": "لِمَنْ",
-        "en": "whose",
-        "ur": "کس کا",
+        "en": "whose?",
+        "ur": "کس کا؟",
         "ar_plain": "لمن",
-        "translit": "liman"
+        "translit": "li-man"
+      }
+    },
+    {
+      "id": "ch03-l02-ex03",
+      "type": "TRUE_FALSE",
+      "xp_value": 1,
+      "statement": {
+        "en": "لِمَنْ asks where something is.",
+        "ur": "لِمَنْ پوچھتا ہے کہ کوئی چیز کہاں ہے۔"
       },
-      "explanation_on_wrong": {
-        "en": "Use لِمَنْ to ask about ownership.",
-        "ur": "ملکیت پوچھنے کے لیے لِمَنْ استعمال کریں۔"
+      "correct_answer": false
+    },
+    {
+      "id": "ch03-l02-ex04",
+      "type": "BUILD_SENTENCE",
+      "tiles": [
+        {
+          "ar": "الْأُسْتَاذِ",
+          "en": "the teacher",
+          "ur": "استاد",
+          "ar_plain": "الأستاذ",
+          "translit": "al-ustādhi"
+        },
+        {
+          "ar": "هَٰذَا",
+          "en": "this",
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
+        },
+        {
+          "ar": "كِتَابٌ",
+          "en": "a book",
+          "ur": "ایک کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābun"
+        },
+        {
+          "ar": "كِتَابُ",
+          "en": "book of",
+          "ur": "کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābu"
+        }
+      ],
+      "xp_value": 1,
+      "correct_order": [
+        1,
+        3,
+        0
+      ],
+      "target_translation": {
+        "en": "This is the teacher’s book.",
+        "ur": "یہ استاد کی کتاب ہے۔"
       }
     },
     {
       "id": "ch03-l02-ex05",
-      "type": "MATCHING",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "الْمُلْكُ",
+        "en": "the dominion",
+        "ur": "بادشاہت",
+        "ar_plain": "الملك",
+        "translit": "al-mulku"
+      },
+      "options": [
+        {
+          "ar": "الْيَوْمَ",
+          "en": "الْيَوْمَ",
+          "ur": "الْيَوْمَ"
+        },
+        {
+          "ar": "الْكِتَابُ",
+          "en": "الْكِتَابُ",
+          "ur": "الْكِتَابُ"
+        },
+        {
+          "ar": "الْمُلْكُ",
+          "en": "الْمُلْكُ",
+          "ur": "الْمُلْكُ"
+        },
+        {
+          "ar": "الْأُسْتَاذُ",
+          "en": "الْأُسْتَاذُ",
+          "ur": "الْأُسْتَاذُ"
+        }
+      ],
       "xp_value": 1,
-      "left_column": [
-        {
-          "ar": "لِمَنْ هٰذَا؟",
-          "en": "Whose is this?",
-          "ur": "یہ کس کا ہے؟",
-          "ar_plain": "لمن هذا؟",
-          "translit": "liman hādhā"
-        },
-        {
-          "ar": "كِتَابُ الطَّالِبِ",
-          "en": "the student's book",
-          "ur": "طالب کی کتاب",
-          "ar_plain": "كتاب الطالب",
-          "translit": "kitābuṭ-ṭālibi"
-        },
-        {
-          "ar": "بَيْتُ الرَّجُلِ",
-          "en": "the man's house",
-          "ur": "آدمی کا گھر",
-          "ar_plain": "بيت الرجل",
-          "translit": "baytur-rajuli"
-        }
-      ],
-      "right_column": [
-        {
-          "en": "the man's house",
-          "ur": "آدمی کا گھر"
-        },
-        {
-          "en": "Whose is this?",
-          "ur": "یہ کس کا ہے؟"
-        },
-        {
-          "en": "the student's book",
-          "ur": "طالب کی کتاب"
-        }
-      ],
-      "correct_pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          2,
-          0
-        ]
-      ]
+      "direction": "en_to_ar",
+      "correct_index": 2
     },
     {
       "id": "ch3-l2-ex8",
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "لِمَنْ",
-          "en": "لِمَنْ",
-          "ur": "لِمَنْ",
-          "ar_plain": "لمن",
-          "translit": "—"
-        },
-        {
-          "ar": "هٰذَا",
-          "en": "هٰذَا",
-          "ur": "هٰذَا",
-          "ar_plain": "هذا",
-          "translit": "—"
-        },
-        {
           "ar": "الْكِتَابُ",
-          "en": "الْكِتَابُ",
-          "ur": "الْكِتَابُ",
+          "en": "the book",
+          "ur": "کتاب",
           "ar_plain": "الكتاب",
-          "translit": "—"
+          "translit": "al-kitābu"
         },
         {
           "ar": "أَيْنَ",
-          "en": "أَيْنَ",
-          "ur": "أَيْنَ",
+          "en": "where?",
+          "ur": "کہاں؟",
           "ar_plain": "أين",
-          "translit": "—"
+          "translit": "ayna"
         },
         {
-          "ar": "كِتَابٌ",
-          "en": "كِتَابٌ",
-          "ur": "كِتَابٌ",
-          "ar_plain": "كتاب",
-          "translit": "—"
+          "ar": "هَٰذَا",
+          "en": "this",
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
         },
         {
-          "ar": "مَنْ",
-          "en": "مَنْ",
-          "ur": "مَنْ",
-          "ar_plain": "من",
-          "translit": "—"
+          "ar": "لِمَنْ",
+          "en": "whose?",
+          "ur": "کس کا؟",
+          "ar_plain": "لمن",
+          "translit": "li-man"
         }
       ],
       "xp_value": 1,
       "correct_order": [
-        0,
-        1,
-        2
+        3,
+        2,
+        0
       ],
       "target_translation": {
-        "en": "Build the question: 'Whose is this book?'",
-        "ur": "سوال بنائیں: 'یہ کتاب کس کی ہے؟'"
-      },
-      "explanation_on_wrong": {
-        "en": "لِمَنْ (whose?) + هٰذَا (this) + الْكِتَابُ (the book). The definite article ال is needed since we're asking about a specific book.",
-        "ur": "لِمَنْ (کس کا؟) + هٰذَا (یہ) + الْكِتَابُ (کتاب)۔ چونکہ ہم کسی مخصوص کتاب کے بارے میں پوچھ رہے ہیں اس لیے ال ضروری ہے۔"
+        "en": "Whose is this book?",
+        "ur": "یہ کتاب کس کی ہے؟"
       }
-    },
-    {
-      "id": "ch03-l02-ex09",
-      "type": "MATCHING",
-      "xp_value": 1,
-      "left_column": [
-        {
-          "ar": "رَبِّ النَّاسِ",
-          "en": "Lord of mankind",
-          "ur": "انسانوں کا رب",
-          "ar_plain": "رب الناس",
-          "translit": "rabbin-nās"
-        },
-        {
-          "ar": "مَلِكِ النَّاسِ",
-          "en": "King of mankind",
-          "ur": "انسانوں کا بادشاہ",
-          "ar_plain": "ملك الناس",
-          "translit": "malikin-nās"
-        },
-        {
-          "ar": "إِلٰهِ النَّاسِ",
-          "en": "God of mankind",
-          "ur": "انسانوں کا معبود",
-          "ar_plain": "اله الناس",
-          "translit": "ilāhin-nās"
-        }
-      ],
-      "right_column": [
-        {
-          "en": "God of mankind",
-          "ur": "انسانوں کا معبود"
-        },
-        {
-          "en": "Lord of mankind",
-          "ur": "انسانوں کا رب"
-        },
-        {
-          "en": "King of mankind",
-          "ur": "انسانوں کا بادشاہ"
-        }
-      ],
-      "correct_pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          2,
-          0
-        ]
-      ]
-    },
-    {
-      "id": "ch03-l02-ex10",
-      "type": "TRUE_FALSE",
-      "xp_value": 1,
-      "statement": {
-        "en": "مَلِكِ النَّاسِ means 'King of mankind.'",
-        "ur": "مَلِكِ النَّاسِ کا مطلب 'انسانوں کا بادشاہ' ہے۔",
-        "ar_example": {
-          "ar": "مَلِكِ النَّاسِ",
-          "en": "King of mankind",
-          "ur": "انسانوں کا بادشاہ",
-          "ar_plain": "ملك الناس",
-          "translit": "malikin-nās"
-        }
-      },
-      "correct_answer": true
     }
   ],
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "لِمَنْ — للسؤال عن الملكية",
-        "en": "لِمَنْ — Whose? / To Whom?",
-        "ur": "لِمَنْ — کس کا؟ کس کے لیے؟"
+      "text": {
+        "ar": "لِمَنْ",
+        "en": "whose? / for whom?",
+        "ur": "کس کا؟ / کس کے لیے؟",
+        "ar_plain": "لمن",
+        "translit": "li-man"
       },
+      "type": "WORD",
       "explanation": {
-        "en": "لِمَنْ = لِ (to/for) + مَنْ (who). Together: 'to whom?' or 'whose?' It asks about ownership.\n\nلِمَنْ هٰذَا الْكِتَابُ؟ = Whose is this book?\nهٰذَا كِتَابُ الطَّالِبِ = This is the student's book.",
-        "ur": "لِمَنْ = لِ (کے لیے) + مَنْ (کون)۔ مل کر: 'کس کے لیے؟' یا 'کس کا؟' یہ ملکیت کے بارے میں پوچھتا ہے۔"
+        "en": "لِ (for) joins مَنْ (who). Together they ask who something belongs to.",
+        "ur": "لِ (کے لیے) اور مَنْ (کون) مل کر پوچھتے ہیں کہ کوئی چیز کس کی ہے۔"
       }
     },
     {
       "text": {
-        "ar": "لِمَنْ هٰذَا؟",
+        "ar": "لِمَنْ هَٰذَا؟",
         "en": "Whose is this?",
         "ur": "یہ کس کا ہے؟",
         "ar_plain": "لمن هذا",
@@ -403,164 +300,67 @@
     },
     {
       "text": {
-        "ar": "هٰذَا كِتَابُ الطَّالِبِ",
-        "en": "This is the student's book.",
-        "ur": "یہ طالب کی کتاب ہے۔",
-        "ar_plain": "هذا كتاب الطالب",
-        "translit": "hādhā kitābu-t-tālibi"
+        "ar": "لِمَنْ هَٰذَا الْكِتَابُ؟",
+        "en": "Whose is this book?",
+        "ur": "یہ کتاب کس کی ہے؟",
+        "ar_plain": "لمن هذا الكتاب",
+        "translit": "li-man hādhā l-kitābu?"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/hadha-kitab-altaalib.mp3",
-      "introduces_vocab": {
-        "ar_plain": "هذا كتاب الطالب"
+      "explanation": {
+        "en": "Name the thing after هَٰذَا to be exact.",
+        "ur": "بات واضح کرنے کے لیے هَٰذَا کے بعد چیز کا نام لائیں۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "هَٰذَا كِتَابُ الْأُسْتَاذِ",
+        "en": "This is the teacher’s book.",
+        "ur": "یہ استاد کی کتاب ہے۔",
+        "ar_plain": "هذا كتاب الأستاذ",
+        "translit": "hādhā kitābu l-ustādhi"
+      },
+      "type": "WORD",
+      "explanation": {
+        "en": "Answer with the idafa you already know.",
+        "ur": "جواب اسی اضافت سے دیں جو آپ سیکھ چکے ہیں۔"
       }
     },
     {
       "text": {
         "ar": "الْمُلْكُ",
-        "en": "the dominion / the kingdom",
-        "ur": "بادشاہت / سلطنت",
+        "en": "the dominion",
+        "ur": "بادشاہت",
         "ar_plain": "الملك",
         "translit": "al-mulku"
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/almulk.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/mulk.webp",
       "explanation": {
-        "en": "الْمُلْكُ — the dominion. Also the name of Surah 67: تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ (Blessed is He in whose hand is the dominion).",
-        "ur": "الْمُلْكُ — بادشاہت۔ سورۃ الملک (67) کا نام بھی: تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ۔"
+        "en": "You will meet it in the ayah: Whose is the dominion?",
+        "ur": "یہ لفظ آپ آیت میں دیکھیں گے: بادشاہت کس کی ہے؟"
       },
       "introduces_vocab": {
         "ar_plain": "الملك"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/mulk.webp"
+      }
     },
     {
       "text": {
-        "ar": "الْيَوْمُ",
-        "en": "the day / today",
-        "ur": "دن / آج",
+        "ar": "الْيَوْمَ",
+        "en": "today",
+        "ur": "آج",
         "ar_plain": "اليوم",
-        "translit": "al-yawmu"
+        "translit": "al-yawma"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/alyawm.mp3",
       "explanation": {
-        "en": "الْيَوْمُ = the day. يَوْمُ الْقِيَامَةِ = the Day of Resurrection — another idafa you just learned!",
-        "ur": "الْيَوْمُ = دن۔ يَوْمُ الْقِيَامَةِ = قیامت کا دن — ایک اور اضافہ جو آپ نے ابھی سیکھا!"
+        "en": "This is the form used in the ayah. الْيَوْمُ also means the day.",
+        "ur": "آیت میں یہی صورت آئی ہے۔ الْيَوْمُ کا مطلب ”دن“ بھی ہے۔"
       },
       "introduces_vocab": {
         "ar_plain": "اليوم"
       }
-    },
-    {
-      "text": {
-        "ar": "يَوْمُ الْقِيَامَةِ",
-        "en": "the Day of Resurrection",
-        "ur": "قیامت کا دن",
-        "ar_plain": "يوم القيامة",
-        "translit": "yawmu-l-qiyāmati"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/yawm-alqiyaama.mp3",
-      "explanation": {
-        "en": "يَوْمُ (day of — no tanween, mضاف) + الْقِيَامَةِ (the Resurrection — kasra, مضاف إليه). Another idafa.",
-        "ur": "يَوْمُ (دن — بغیر تنوین، مضاف) + الْقِيَامَةِ (قیامت — کسرہ، مضاف إليه)۔ ایک اور اضافہ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "يوم القيامة"
-      }
-    },
-    {
-      "text": {
-        "ar": "أَهْلُ الْجَنَّةِ",
-        "en": "the people of Paradise",
-        "ur": "جنت والے",
-        "ar_plain": "أهل الجنة",
-        "translit": "'ahlu-l-jannati"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ahl-aljanna.mp3",
-      "explanation": {
-        "en": "أَهْلُ (people of, مضاف) + الْجَنَّةِ (Paradise, مضاف إليه with kasra). أَهْلُ is used across the Quran: أَهْلُ الْكِتَابِ (People of the Book), أَهْلُ الْبَيْتِ (the household).",
-        "ur": "أَهْلُ (لوگ، مضاف) + الْجَنَّةِ (جنت، مضاف إليه کسرہ کے ساتھ)۔ أَهْلُ پورے قرآن میں ہے: أَهْلُ الْكِتَابِ، أَهْلُ الْبَيْتِ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "أهل الجنة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/janna-v2.webp"
-    },
-    {
-      "text": {
-        "ar": "سَبِيلُ اللَّهِ",
-        "en": "the path of Allah",
-        "ur": "اللہ کا راستہ",
-        "ar_plain": "سبيل الله",
-        "translit": "sabīlu-l-lāhi"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/sabeel-allah.mp3",
-      "explanation": {
-        "en": "فِي سَبِيلِ اللَّهِ — 'in the path of Allah.' سَبِيلُ (path, مضاف) + اللَّهِ (of Allah, مضاف إليه). Appears over 70 times in the Quran.",
-        "ur": "فِي سَبِيلِ اللَّهِ — 'اللہ کی راہ میں'۔ سَبِيلُ (راستہ، مضاف) + اللَّهِ (اللہ کا، مضاف إليه)۔ قرآن میں 70 سے زیادہ بار آتا ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "سبيل الله"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/sabil.webp"
-    },
-    {
-      "text": {
-        "ar": "رَبِّ النَّاسِ",
-        "en": "Lord of mankind",
-        "ur": "انسانوں کا رب",
-        "ar_plain": "رب الناس",
-        "translit": "rabbin-nās"
-      },
-      "type": "WORD",
-      "explanation": {
-        "en": "رَبِّ النَّاسِ is an idafa: رَبِّ (Lord of) + النَّاسِ (mankind).",
-        "ur": "رَبِّ النَّاسِ ایک اضافت ہے: رَبِّ (رب) + النَّاسِ (انسانوں کا)۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "رب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch20-mankind-lord.webp"
-    },
-    {
-      "text": {
-        "ar": "مَلِكِ النَّاسِ",
-        "en": "King of mankind",
-        "ur": "انسانوں کا بادشاہ",
-        "ar_plain": "ملك الناس",
-        "translit": "malikin-nās"
-      },
-      "type": "WORD",
-      "explanation": {
-        "en": "مَلِك means king or sovereign. مَلِكِ النَّاسِ is 'King of mankind.'",
-        "ur": "مَلِك کا مطلب بادشاہ یا فرمانروا ہے۔ مَلِكِ النَّاسِ کا مطلب 'انسانوں کا بادشاہ' ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "ملك"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch18-king-of-mankind-76460b81.webp"
-    },
-    {
-      "text": {
-        "ar": "إِلٰهِ النَّاسِ",
-        "en": "God of mankind",
-        "ur": "انسانوں کا معبود",
-        "ar_plain": "اله الناس",
-        "translit": "ilāhin-nās"
-      },
-      "type": "WORD",
-      "explanation": {
-        "en": "إِلٰه means a god or one who is worshipped. إِلٰهِ النَّاسِ is 'God of mankind.'",
-        "ur": "إِلٰه کا مطلب معبود ہے۔ إِلٰهِ النَّاسِ کا مطلب 'انسانوں کا معبود' ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "اله"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch20-mankind-lord.webp"
     }
   ],
   "schema_version": "1.0"

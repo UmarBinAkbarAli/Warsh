@@ -1,199 +1,188 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 10 — خَلْفَ — behind.",
-    "chapter_order": 2,
-    "lesson_order": 10,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "ar": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+      "en": "He knows what is before them and what is behind them.",
+      "ur": "وہ جانتا ہے جو کچھ ان کے آگے ہے اور جو کچھ ان کے پیچھے ہے۔",
+      "ayah": 255,
+      "label": "Ayat al-Kursi, Al-Baqarah 2:255",
+      "surah": 2,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn خَلْفَ — behind in one focused lesson.",
       "ur": "خَلْفَ — behind کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "خَلْفَ",
-        "ar_plain": "خلف",
-        "translit": "khalfa",
-        "en": "behind",
-        "ur": "کے پیچھے"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/khalf.mp3",
-      "introduces_vocab": {
-        "ar_plain": "خلف"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/khalfa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "خَلْفَ — behind",
-        "ar": "خَلْفَ",
-        "ur": "کے پیچھے"
-      },
-      "explanation": {
-        "en": "خَلْفَ means “behind”. Use it with a noun in a short phrase.",
-        "ur": "خَلْفَ کا مطلب “کے پیچھے” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/khalfa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "خَلْفَ",
-        "ur": "کے پیچھے"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/khalfa.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "خَلْفَ الْبَيْتِ",
-        "ar_plain": "خلف البيت",
-        "translit": "khalfa al-bayti",
-        "en": "behind the house",
-        "ur": "پیچھے گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 10 — خَلْفَ — behind.",
+    "xp_reward": 10,
+    "lesson_order": 10,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise خَلْفَ — behind.",
+      "ur": "اب آپ خَلْفَ — behind کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+      "en": "He knows what is before them and what is behind them.",
+      "ur": "وہ جانتا ہے جو کچھ ان کے آگے ہے اور جو کچھ ان کے پیچھے ہے۔",
+      "ayah": 255,
+      "label": "Ayat al-Kursi, Al-Baqarah 2:255",
+      "surah": 2,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3"
+    },
+    "concept_name": {
+      "ar": "خَلْفَ",
+      "en": "خَلْفَ — behind",
+      "ur": "کے پیچھے"
+    },
+    "noor_explanation": {
+      "en": "خَلْفَهُمْ is خَلْفَ with ـهُمْ (them) added: behind them.",
+      "ur": "خَلْفَهُمْ میں خَلْفَ کے ساتھ ـهُمْ (ان) جڑا ہے: ان کے پیچھے۔"
+    },
+    "highlighted_word_indices": [
+      5
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l10-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "خَلْفَ",
-        "ar_plain": "خلف",
-        "translit": "khalfa",
         "en": "behind",
-        "ur": "کے پیچھے"
+        "ur": "کے پیچھے",
+        "ar_plain": "خلف",
+        "translit": "khalfa"
       },
       "options": [
         {
-          "en": "behind",
-          "ur": "behind"
+          "en": "in front of",
+          "ur": "کے سامنے"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "to",
+          "ur": "کی طرف"
+        },
+        {
+          "en": "behind",
+          "ur": "کے پیچھے"
         },
         {
           "en": "a book",
-          "ur": "a book"
-        },
-        {
-          "en": "a house",
-          "ur": "a house"
+          "ur": "ایک کتاب"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 2
     },
     {
       "id": "ch02-l10-ex02",
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "خَلْفَ means “behind”.",
-        "ur": "خَلْفَ means “behind”."
+        "en": "خَلْفَ means “in front of”.",
+        "ur": "خَلْفَ کا مطلب ”کے سامنے“ ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     },
     {
       "id": "ch02-l10-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use behind with the mosque.",
-        "ur": "کے پیچھے مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
           "ar": "خَلْفَ",
-          "ar_plain": "خلف",
-          "translit": "khalfa",
           "en": "behind",
-          "ur": "کے پیچھے"
+          "ur": "کے پیچھے",
+          "ar_plain": "خلف",
+          "translit": "khalfa"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "الْمَدْرَسَةِ",
+          "en": "the school",
+          "ur": "اسکول",
+          "ar_plain": "المدرسة",
+          "translit": "al-madrasati"
+        },
+        {
+          "ar": "أَمَامَ",
+          "en": "in front of",
+          "ur": "کے سامنے",
+          "ar_plain": "أمام",
+          "translit": "amāma"
+        },
+        {
+          "ar": "الْمَدْرَسَةُ",
+          "en": "the school",
+          "ur": "اسکول",
+          "ar_plain": "المدرسة",
+          "translit": "al-madrasatu"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
         0,
         1
-      ]
+      ],
+      "target_translation": {
+        "en": "behind the school",
+        "ur": "اسکول کے پیچھے"
+      }
     },
     {
       "id": "ch02-l10-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use behind",
-        "ur": "کے پیچھے"
+        "en": "Complete “The boy is behind the tree”.",
+        "ur": "”لڑکا درخت کے پیچھے ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
+          "ar": "عَلَى",
+          "en": "on",
+          "ur": "پر",
+          "ar_plain": "على",
+          "translit": "ʿalā"
+        },
+        {
+          "ar": "إِلَى",
+          "en": "to",
+          "ur": "کی طرف",
+          "ar_plain": "إلى",
+          "translit": "ilā"
+        },
+        {
+          "ar": "أَمَامَ",
+          "en": "in front of",
+          "ur": "کے سامنے",
+          "ar_plain": "أمام",
+          "translit": "amāma"
+        },
+        {
           "ar": "خَلْفَ",
-          "ar_plain": "خلف",
-          "translit": "khalfa",
           "en": "behind",
-          "ur": "کے پیچھے"
-        },
-        {
-          "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
-          "en": "where?",
-          "ur": "کہاں؟"
-        },
-        {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
-        },
-        {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ur": "کے پیچھے",
+          "ar_plain": "خلف",
+          "translit": "khalfa"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الْوَلَدُ ___ الشَّجَرَةِ",
       "correct_answer": {
         "ar": "خَلْفَ",
-        "ar_plain": "خلف",
-        "translit": "khalfa",
         "en": "behind",
-        "ur": "کے پیچھے"
+        "ur": "کے پیچھے",
+        "ar_plain": "خلف",
+        "translit": "khalfa"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "خَلْفَ is the focus of this lesson.",
-        "ur": "خَلْفَ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "خَلْفَ is the opposite of أَمَامَ.",
+        "ur": "خَلْفَ، أَمَامَ کا الٹ ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "خَلْفَ — behind",
-      "ar": "خَلْفَ",
-      "ur": "کے پیچھے"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "خَلْفَ",
+        "en": "behind",
+        "ur": "کے پیچھے",
+        "ar_plain": "خلف",
+        "translit": "khalfa"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/khalf.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/khalfa.webp",
+      "introduces_vocab": {
+        "ar_plain": "خلف"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "خَلْفَ الْبَابِ",
+        "en": "behind the door",
+        "ur": "دروازے کے پیچھے",
+        "ar_plain": "خلف الباب",
+        "translit": "khalfa l-bābi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "خَلْفَ is the opposite of أَمَامَ.",
+        "ur": "خَلْفَ، أَمَامَ کا الٹ ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is behind.",
-      "ur": "مرکزی معنی کے پیچھے ہے۔"
+    {
+      "text": {
+        "ar": "خَلْفَ الْمَدْرَسَةِ",
+        "en": "behind the school",
+        "ur": "اسکول کے پیچھے",
+        "ar_plain": "خلف المدرسة",
+        "translit": "khalfa l-madrasati"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "The noun after خَلْفَ ends in kasra (ـِ).",
+        "ur": "خَلْفَ کے بعد اسم کے آخر میں زیر (ـِ) آتی ہے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الْوَلَدُ خَلْفَ الشَّجَرَةِ",
+        "en": "The boy is behind the tree.",
+        "ur": "لڑکا درخت کے پیچھے ہے۔",
+        "ar_plain": "الولد خلف الشجرة",
+        "translit": "al-waladu khalfa sh-shajarati"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise خَلْفَ — behind.",
-      "ur": "اب آپ خَلْفَ — behind کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

@@ -44,11 +44,12 @@
       "ur": "قرآن میں اضافہ"
     },
     "noor_explanation": {
-      "en": "رَبِّ الْعَالَمِينَ — another idafa. رَبِّ (Lord of — مضاف, no tanween) + الْعَالَمِينَ (the worlds — مضاف إليه). The very first phrase most of us ever memorized in Arabic — and it is an idafa. You now know the grammar of every word in the first three ayahs of Al-Fatiha.",
-      "ur": "رَبِّ الْعَالَمِينَ — ایک اور اضافہ۔ رَبِّ (رب — مضاف، بغیر تنوین) + الْعَالَمِينَ (جہانوں — مضاف إليه)۔ پہلا جملہ جو ہم میں سے اکثر نے عربی میں حفظ کیا — اور یہ ایک اضافہ ہے۔ اب آپ الفاتحہ کی پہلی تین آیات کے ہر لفظ کی گرامر جانتے ہیں۔"
+      "en": "رَبِّ الْعَالَمِينَ — another idafa. رَبِّ (Lord of — مضاف, no tanween) + الْعَالَمِينَ (the worlds — مضاف إليه). The very first phrase most of us ever memorized in Arabic — and it is an idafa.",
+      "ur": "رَبِّ الْعَالَمِينَ — ایک اور اضافہ۔ رَبِّ (رب — مضاف، بغیر تنوین) + الْعَالَمِينَ (جہانوں — مضاف إليه)۔ پہلا جملہ جو ہم میں سے اکثر نے عربی میں حفظ کیا — اور یہ ایک اضافہ ہے۔"
     },
     "highlighted_word_indices": [
-      2
+      2,
+      3
     ]
   },
   "template": "STANDARD",
@@ -57,212 +58,83 @@
       "id": "ch03-l06-ex01",
       "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "كِتَابُ الطَّالِبِ",
-        "en": "the student's book",
-        "ur": "طالب کی کتاب",
-        "ar_plain": "كتاب الطالب",
-        "translit": "kitābu-t-tālibi"
-      },
-      "options": [
-        {
-          "en": "the student's book",
-          "ur": "طالب علم کی کتاب"
-        },
-        {
-          "en": "a student book",
-          "ur": "ایک طالب علم کی کتاب"
-        },
-        {
-          "en": "the teacher's pen",
-          "ur": "استاد کا قلم"
-        },
-        {
-          "en": "a book in the mosque",
-          "ur": "مسجد میں ایک کتاب"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch03-l06-ex02",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
         "ar": "بَيْتُ اللَّهِ",
         "en": "the House of Allah",
         "ur": "اللہ کا گھر",
         "ar_plain": "بيت الله",
-        "translit": "baytu-l-lāhi"
+        "translit": "baytu llāhi"
       },
       "options": [
+        {
+          "en": "the path of Allah",
+          "ur": "اللہ کا راستہ"
+        },
+        {
+          "en": "the speech of Allah",
+          "ur": "اللہ کا کلام"
+        },
         {
           "en": "the House of Allah",
           "ur": "اللہ کا گھر"
         },
         {
-          "en": "a house near Allah",
-          "ur": "اللہ کے نزدیک گھر"
-        },
-        {
-          "en": "the man's house",
-          "ur": "آدمی کے گھر"
-        },
-        {
-          "en": "Lord of the worlds",
-          "ur": "جہانوں کا رب"
+          "en": "the mercy of Allah",
+          "ur": "اللہ کی رحمت"
         }
       ],
       "xp_value": 1,
-      "correct_index": 0
+      "correct_index": 2
     },
     {
-      "id": "ch03-l06-ex03",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "مَدِينَةُ النَّبِيِّ",
-        "en": "the city of the Prophet",
-        "ur": "نبی کا شہر",
-        "ar_plain": "مدينة النبي",
-        "translit": "madīnatu-n-nabiyyi"
-      },
-      "options": [
-        {
-          "en": "the city of the Prophet",
-          "ur": "نبی کا شہر"
-        },
-        {
-          "en": "مَدِينَةٌ كَبِيرَةٌ",
-          "ur": "مَدِينَةٌ كَبِيرَةٌ"
-        },
-        {
-          "en": "بَيْتُ النَّبِيِّ",
-          "ur": "بَيْتُ النَّبِيِّ"
-        },
-        {
-          "en": "the light of the sky",
-          "ur": "آسمان کی روشنی"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch03-l06-ex04",
-      "type": "TRUE_FALSE",
-      "xp_value": 1,
-      "statement": {
-        "ar": "في الإضافة، المضاف يحتفظ بتنوينه.",
-        "en": "In idafa, the first noun (مضاف) keeps its tanween.",
-        "ur": "اضافہ میں مضاف اپنی تنوین رکھتا ہے۔"
-      },
-      "correct_answer": false,
-      "explanation_on_wrong": {
-        "en": "False — the first noun (مضاف) LOSES its tanween in idafa. كِتَابٌ → كِتَابُ الطَّالِبِ.",
-        "ur": "غلط — مضاف اضافہ میں اپنی تنوین کھو دیتا ہے۔ كِتَابٌ → كِتَابُ الطَّالِبِ۔"
-      }
-    },
-    {
-      "id": "ch03-l06-ex05",
-      "hint": {
-        "en": "the door of the mosque",
-        "ur": "مسجد کا دروازہ"
-      },
-      "mode": "TAP",
-      "type": "FILL_BLANK",
-      "options": [
-        {
-          "ar": "الْمَسْجِدِ",
-          "en": "الْمَسْجِدِ",
-          "ur": "الْمَسْجِدِ",
-          "ar_plain": "المسجد",
-          "translit": "—"
-        },
-        {
-          "ar": "الْمَسْجِدُ",
-          "en": "الْمَسْجِدُ",
-          "ur": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "—"
-        },
-        {
-          "ar": "مَسْجِدٌ",
-          "en": "مَسْجِدٌ",
-          "ur": "مَسْجِدٌ",
-          "ar_plain": "مسجد",
-          "translit": "—"
-        },
-        {
-          "ar": "الْمَسْجِدَ",
-          "en": "الْمَسْجِدَ",
-          "ur": "الْمَسْجِدَ",
-          "ar_plain": "المسجد",
-          "translit": "—"
-        }
-      ],
-      "xp_value": 1,
-      "sentence_ar": "بَابُ ___",
-      "correct_answer": {
-        "ar": "الْمَسْجِدِ",
-        "en": "الْمَسْجِدِ",
-        "ur": "الْمَسْجِدِ",
-        "ar_plain": "المسجد",
-        "translit": "—"
-      },
-      "explanation_on_wrong": {
-        "en": "The second noun (مضاف إليه) must take kasra → الْمَسْجِدِ.",
-        "ur": "دوسرا اسم (مضاف إليه) کسرہ لیتا ہے → الْمَسْجِدِ۔"
-      }
-    },
-    {
-      "id": "ch03-l06-ex06",
+      "id": "ch03-l06-ex02",
       "type": "MATCHING",
       "xp_value": 1,
       "left_column": [
-        {
-          "ar": "كَلَامُ اللَّهِ",
-          "en": "the speech of Allah",
-          "ur": "اللہ کا کلام",
-          "ar_plain": "كلام الله",
-          "translit": "kalāmu-l-lāhi"
-        },
-        {
-          "ar": "قَلَمُ الأُسْتَاذِ",
-          "en": "the teacher's pen",
-          "ur": "استاد کا قلم",
-          "ar_plain": "قلم الأستاذ",
-          "translit": "qalamu-l-ustādhi"
-        },
         {
           "ar": "رَبُّ الْعَالَمِينَ",
           "en": "Lord of the worlds",
           "ur": "جہانوں کا رب",
           "ar_plain": "رب العالمين",
-          "translit": "rabbu-l-'ālamīna"
+          "translit": "rabbu l-ʿālamīna"
         },
         {
-          "ar": "أُمُّ الْوَلَدِ",
-          "en": "the mother of the child",
-          "ur": "بچے کی ماں",
-          "ar_plain": "أم الولد",
-          "translit": "'ummu-l-waladi"
+          "ar": "يَوْمُ الْقِيَامَةِ",
+          "en": "the Day of Resurrection",
+          "ur": "قیامت کا دن",
+          "ar_plain": "يوم القيامة",
+          "translit": "yawmu l-qiyāmati"
+        },
+        {
+          "ar": "أَهْلُ الْجَنَّةِ",
+          "en": "the people of Paradise",
+          "ur": "جنت والے",
+          "ar_plain": "أهل الجنة",
+          "translit": "ahlu l-jannati"
+        },
+        {
+          "ar": "سَبِيلُ اللَّهِ",
+          "en": "the path of Allah",
+          "ur": "اللہ کا راستہ",
+          "ar_plain": "سبيل الله",
+          "translit": "sabīlu llāhi"
         }
       ],
       "right_column": [
         {
-          "en": "the teacher's pen",
-          "ur": "استاد کا قلم"
+          "en": "the Day of Resurrection",
+          "ur": "قیامت کا دن"
+        },
+        {
+          "en": "the people of Paradise",
+          "ur": "جنت والے"
+        },
+        {
+          "en": "the path of Allah",
+          "ur": "اللہ کا راستہ"
         },
         {
           "en": "Lord of the worlds",
           "ur": "جہانوں کا رب"
-        },
-        {
-          "en": "the mother of the child",
-          "ur": "بچے کی ماں"
-        },
-        {
-          "en": "the speech of Allah",
-          "ur": "اللہ کا کلام"
         }
       ],
       "correct_pairs": [
@@ -283,6 +155,143 @@
           2
         ]
       ]
+    },
+    {
+      "id": "ch03-l06-ex03",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "أَهْلُ الْجَنَّةِ",
+        "en": "the people of Paradise",
+        "ur": "جنت والے",
+        "ar_plain": "أهل الجنة",
+        "translit": "ahlu l-jannati"
+      },
+      "options": [
+        {
+          "ar": "أَهْلُ الْجَنَّةِ",
+          "en": "أَهْلُ الْجَنَّةِ",
+          "ur": "أَهْلُ الْجَنَّةِ"
+        },
+        {
+          "ar": "بَابُ الْجَنَّةِ",
+          "en": "بَابُ الْجَنَّةِ",
+          "ur": "بَابُ الْجَنَّةِ"
+        },
+        {
+          "ar": "أَهْلُ الْبَيْتِ",
+          "en": "أَهْلُ الْبَيْتِ",
+          "ur": "أَهْلُ الْبَيْتِ"
+        },
+        {
+          "ar": "يَوْمُ الْقِيَامَةِ",
+          "en": "يَوْمُ الْقِيَامَةِ",
+          "ur": "يَوْمُ الْقِيَامَةِ"
+        }
+      ],
+      "xp_value": 1,
+      "direction": "en_to_ar",
+      "correct_index": 0
+    },
+    {
+      "id": "ch03-l06-ex04",
+      "hint": {
+        "en": "Complete “the speech of Allah”.",
+        "ur": "”اللہ کا کلام“ کے لیے خالی جگہ پُر کریں۔"
+      },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
+      "options": [
+        {
+          "ar": "اللَّهُ",
+          "en": "Allah",
+          "ur": "اللہ",
+          "ar_plain": "الله",
+          "translit": "allāhu"
+        },
+        {
+          "ar": "اللَّهِ",
+          "en": "Allah",
+          "ur": "اللہ",
+          "ar_plain": "الله",
+          "translit": "allāhi"
+        },
+        {
+          "ar": "اللَّهَ",
+          "en": "Allah",
+          "ur": "اللہ",
+          "ar_plain": "الله",
+          "translit": "allāha"
+        },
+        {
+          "ar": "النَّاسِ",
+          "en": "mankind",
+          "ur": "انسان",
+          "ar_plain": "الناس",
+          "translit": "an-nāsi"
+        }
+      ],
+      "xp_value": 1,
+      "sentence_ar": "كَلَامُ ___",
+      "correct_answer": {
+        "ar": "اللَّهِ",
+        "en": "Allah",
+        "ur": "اللہ",
+        "ar_plain": "الله",
+        "translit": "allāhi"
+      }
+    },
+    {
+      "id": "ch03-l06-ex05",
+      "type": "TRUE_FALSE",
+      "xp_value": 1,
+      "statement": {
+        "en": "مَلِكِ النَّاسِ means “Lord of mankind”.",
+        "ur": "مَلِكِ النَّاسِ کا مطلب ”انسانوں کا رب“ ہے۔"
+      },
+      "correct_answer": false
+    },
+    {
+      "id": "ch03-l06-ex06",
+      "type": "BUILD_SENTENCE",
+      "tiles": [
+        {
+          "ar": "رَحْمَةٌ",
+          "en": "a mercy",
+          "ur": "ایک رحمت",
+          "ar_plain": "رحمة",
+          "translit": "raḥmatun"
+        },
+        {
+          "ar": "اللَّهُ",
+          "en": "Allah",
+          "ur": "اللہ",
+          "ar_plain": "الله",
+          "translit": "allāhu"
+        },
+        {
+          "ar": "رَحْمَةُ",
+          "en": "mercy of",
+          "ur": "رحمت",
+          "ar_plain": "رحمة",
+          "translit": "raḥmatu"
+        },
+        {
+          "ar": "اللَّهِ",
+          "en": "Allah",
+          "ur": "اللہ",
+          "ar_plain": "الله",
+          "translit": "allāhi"
+        }
+      ],
+      "xp_value": 1,
+      "correct_order": [
+        2,
+        3
+      ],
+      "target_translation": {
+        "en": "the mercy of Allah",
+        "ur": "اللہ کی رحمت"
+      }
     },
     {
       "id": "ch03-l06-ex07",
@@ -290,189 +299,111 @@
       "xp_value": 1,
       "left_column": [
         {
-          "ar": "بَيْتُ الرَّجُلِ",
-          "en": "the man's house",
-          "ur": "آدمی کا گھر",
-          "ar_plain": "بيت الرجل",
-          "translit": "baytu-r-rajuli"
+          "ar": "رَبِّ النَّاسِ",
+          "en": "Lord of mankind",
+          "ur": "انسانوں کا رب",
+          "ar_plain": "رب الناس",
+          "translit": "rabbin-nās"
         },
         {
-          "ar": "مَلِكُ النَّاسِ",
+          "ar": "مَلِكِ النَّاسِ",
           "en": "King of mankind",
           "ur": "انسانوں کا بادشاہ",
           "ar_plain": "ملك الناس",
-          "translit": "maliku-n-nāsi"
+          "translit": "malikin-nās"
         },
         {
-          "ar": "نُورُ السَّمَاءِ",
-          "en": "the light of the sky",
-          "ur": "آسمان کی روشنی",
-          "ar_plain": "نور السماء",
-          "translit": "nūru-s-samā'i"
-        },
-        {
-          "ar": "مَدِينَةُ النَّبِيِّ",
-          "en": "the city of the Prophet",
-          "ur": "نبی کا شہر",
-          "ar_plain": "مدينة النبي",
-          "translit": "madīnatu-n-nabiyyi"
+          "ar": "إِلٰهِ النَّاسِ",
+          "en": "God of mankind",
+          "ur": "انسانوں کا معبود",
+          "ar_plain": "اله الناس",
+          "translit": "ilāhin-nās"
         }
       ],
       "right_column": [
         {
+          "en": "God of mankind",
+          "ur": "انسانوں کا معبود"
+        },
+        {
+          "en": "Lord of mankind",
+          "ur": "انسانوں کا رب"
+        },
+        {
           "en": "King of mankind",
-          "ur": "بنی نوع انسان کا بادشاہ"
-        },
-        {
-          "en": "the light of the sky",
-          "ur": "آسمان کی روشنی"
-        },
-        {
-          "en": "the city of the Prophet",
-          "ur": "نبی کا شہر"
-        },
-        {
-          "en": "the man's house",
-          "ur": "آدمی کے گھر"
+          "ur": "انسانوں کا بادشاہ"
         }
       ],
       "correct_pairs": [
         [
           0,
-          3
-        ],
-        [
-          1,
-          0
-        ],
-        [
-          2,
           1
         ],
         [
-          3,
+          1,
           2
+        ],
+        [
+          2,
+          0
         ]
       ]
-    },
-    {
-      "id": "ch03-l06-ex08",
-      "type": "BUILD_SENTENCE",
-      "tiles": [
-        {
-          "ar": "بَابُ",
-          "en": "بَابُ",
-          "ur": "بَابُ",
-          "ar_plain": "باب",
-          "translit": "—"
-        },
-        {
-          "ar": "الْمَسْجِدِ",
-          "en": "الْمَسْجِدِ",
-          "ur": "الْمَسْجِدِ",
-          "ar_plain": "المسجد",
-          "translit": "—"
-        },
-        {
-          "ar": "بَابٌ",
-          "en": "بَابٌ",
-          "ur": "بَابٌ",
-          "ar_plain": "باب",
-          "translit": "—"
-        },
-        {
-          "ar": "مَسْجِدٌ",
-          "en": "مَسْجِدٌ",
-          "ur": "مَسْجِدٌ",
-          "ar_plain": "مسجد",
-          "translit": "—"
-        },
-        {
-          "ar": "فِي",
-          "en": "فِي",
-          "ur": "فِي",
-          "ar_plain": "في",
-          "translit": "—"
-        }
-      ],
-      "xp_value": 1,
-      "correct_order": [
-        0,
-        1
-      ],
-      "target_translation": {
-        "en": "Build the idafa phrase: 'the door of the mosque'",
-        "ur": "اضافی ترکیب بنائیں: 'مسجد کا دروازہ'"
-      },
-      "explanation_on_wrong": {
-        "en": "بَابُ (door of — no tanween) + الْمَسْجِدِ (the mosque — kasra ending). Together: 'the door of the mosque.'",
-        "ur": "بَابُ (دروازہ — بغیر تنوین) + الْمَسْجِدِ (مسجد — کسرہ کے ساتھ)۔ مل کر: 'مسجد کا دروازہ'۔"
-      }
     }
   ],
   "discover_cards": [
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "الإِضَافَة فِي العِبَارَات",
-        "en": "Idafa in useful phrases",
-        "ur": "مفید ترکیبوں میں اضافت"
-      },
-      "explanation": {
-        "en": "The same two-noun rule appears in daily and Quranic phrases. Read each phrase as one connected meaning.",
-        "ur": "یہی دو اسموں کا اصول روزمرہ اور قرآنی ترکیبوں میں آتا ہے۔ ہر ترکیب کو ایک مربوط معنی کے طور پر پڑھیں۔"
-      }
-    },
     {
       "text": {
         "ar": "رَبُّ الْعَالَمِينَ",
         "en": "Lord of the worlds",
         "ur": "جہانوں کا رب",
         "ar_plain": "رب العالمين",
-        "translit": "rabbu-l-'ālamīna"
+        "translit": "rabbu l-ʿālamīna"
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/rabb-al-aalameen.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch19-lord-of-worlds.webp",
       "explanation": {
-        "en": "This is in Al-Fatiha 1:2 — رَبِّ الْعَالَمِينَ. رَبّ (Lord) is in idafa with الْعَالَمِينَ (the worlds). The same pattern you just learned.",
-        "ur": "یہ الفاتحہ 1:2 میں ہے — رَبِّ الْعَالَمِينَ۔ رَبّ (رب) الْعَالَمِينَ (جہانوں) کے ساتھ اضافہ میں ہے۔ وہی نمونہ جو آپ نے ابھی سیکھا۔"
+        "en": "You read this in Al-Fatiha 1:2. الْعَالَمِينَ ends in ـِينَ, which does the job of kasra here.",
+        "ur": "آپ اسے الفاتحہ 1:2 میں پڑھتے ہیں۔ الْعَالَمِينَ کے آخر میں ـِينَ ہے، جو یہاں زیر کی جگہ ہے۔"
       },
       "introduces_vocab": {
         "ar_plain": "رب العالمين"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch19-lord-of-worlds.webp"
+      }
     },
     {
       "text": {
-        "ar": "مَلِكُ النَّاسِ",
-        "en": "King of mankind",
-        "ur": "انسانوں کا بادشاہ",
-        "ar_plain": "ملك الناس",
-        "translit": "maliku-n-nāsi"
+        "ar": "بَيْتُ اللَّهِ",
+        "en": "the House of Allah",
+        "ur": "اللہ کا گھر",
+        "ar_plain": "بيت الله",
+        "translit": "baytu llāhi"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/malik-alnaas.mp3",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/bayt-allah.mp3",
       "explanation": {
-        "en": "From Surah An-Nas (114:2) — مَلِكِ النَّاسِ. Another idafa in the Quran you already know.",
-        "ur": "سورۃ الناس (114:2) سے — مَلِكِ النَّاسِ۔ ایک اور قرآنی اضافہ جو آپ پہلے سے جانتے ہیں۔"
+        "en": "This is a name for the Kaaba.",
+        "ur": "یہ کعبہ کا ایک نام ہے۔"
       },
       "introduces_vocab": {
-        "ar_plain": "ملك الناس"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch18-king-of-mankind-76460b81.webp"
+        "ar_plain": "بيت الله"
+      }
     },
     {
       "text": {
-        "ar": "نُورُ السَّمَاءِ",
-        "en": "the light of the sky",
-        "ur": "آسمان کی روشنی",
-        "ar_plain": "نور السماء",
-        "translit": "nūru-s-samā'i"
+        "ar": "كَلَامُ اللَّهِ",
+        "en": "the speech of Allah",
+        "ur": "اللہ کا کلام",
+        "ar_plain": "كلام الله",
+        "translit": "kalāmu llāhi"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/noor-alsamaa.mp3",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/kalam-allah.mp3",
+      "explanation": {
+        "en": "The Quran is كَلَامُ اللَّهِ.",
+        "ur": "قرآن كَلَامُ اللَّهِ ہے۔"
+      },
       "introduces_vocab": {
-        "ar_plain": "نور السماء"
+        "ar_plain": "كلام الله"
       }
     },
     {
@@ -481,122 +412,123 @@
         "en": "the mercy of Allah",
         "ur": "اللہ کی رحمت",
         "ar_plain": "رحمة الله",
-        "translit": "rahmatu-l-lāhi"
+        "translit": "raḥmatu llāhi"
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/rahmat-allah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rahma.webp",
       "explanation": {
-        "en": "رَحْمَةُ اللَّهِ — another idafa. رَحْمَةُ (mercy of, مضاف — no tanween) + اللَّهِ (Allah, مضاف إليه — kasra). وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ is how we end the salaam.",
-        "ur": "رَحْمَةُ اللَّهِ — ایک اور اضافہ۔ رَحْمَةُ (رحمت، مضاف — بغیر تنوین) + اللَّهِ (اللہ، مضاف إليه — کسرہ)۔ السلام کے آخر میں وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ کہتے ہیں۔"
+        "en": "You say it in the full salaam: وَرَحْمَةُ اللَّهِ.",
+        "ur": "آپ اسے پورے سلام میں کہتے ہیں: وَرَحْمَةُ اللَّهِ۔"
       },
       "introduces_vocab": {
         "ar_plain": "رحمة الله"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rahma.webp"
-    },
-    {
-      "text": {
-        "ar": "نِعْمَةُ اللَّهِ",
-        "en": "the blessing of Allah",
-        "ur": "اللہ کی نعمت",
-        "ar_plain": "نعمة الله",
-        "translit": "ni'matu-l-lāhi"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/nima-allah.mp3",
-      "explanation": {
-        "en": "وَإِن تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا — 'If you count the blessings of Allah, you cannot enumerate them.' (Ibrahim 14:34). نِعْمَةُ اللَّهِ — idafa again.",
-        "ur": "وَإِن تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا — 'اگر اللہ کی نعمتیں گنو تو گن نہیں سکتے'۔ (ابراہیم 14:34)۔ نِعْمَةُ اللَّهِ — پھر اضافہ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "نعمة الله"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/nima.webp"
-    },
-    {
-      "text": {
-        "ar": "فَضْلُ اللَّهِ",
-        "en": "the grace/favour of Allah",
-        "ur": "اللہ کا فضل",
-        "ar_plain": "فضل الله",
-        "translit": "fadlu-l-lāhi"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/fadl-allah.mp3",
-      "explanation": {
-        "en": "ذَٰلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَن يَشَاءُ — 'That is the grace of Allah; He gives it to whom He wills.' فَضْلُ اللَّهِ — idafa.",
-        "ur": "ذَٰلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَن يَشَاءُ — 'یہ اللہ کا فضل ہے، وہ جسے چاہے دے'۔ فَضْلُ اللَّهِ — اضافہ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "فضل الله"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/fadl.webp"
-    },
-    {
-      "text": {
-        "ar": "عَبْدُ اللَّهِ",
-        "en": "servant/slave of Allah",
-        "ur": "اللہ کا بندہ",
-        "ar_plain": "عبد الله",
-        "translit": "'abdu-l-lāhi"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/abd-allah.mp3",
-      "explanation": {
-        "en": "عَبْدُ اللَّهِ is one of the most beloved names to Allah — Abdullah. عَبْدٌ (servant) in idafa with اللَّهِ. Also: عَبْدُ الرَّحْمٰنِ, عَبْدُ الرَّحِيمِ — all idafa with divine names.",
-        "ur": "عَبْدُ اللَّهِ اللہ کو سب سے پیارے ناموں میں سے ایک ہے — عبداللہ۔ عَبْدٌ (بندہ) اللَّهِ کے ساتھ اضافہ میں۔ عَبْدُ الرَّحْمٰنِ، عَبْدُ الرَّحِيمِ — سب الہی ناموں کے ساتھ اضافہ ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "عبد الله"
       }
     },
     {
       "text": {
-        "ar": "مَدِينَةُ النَّبِيِّ",
-        "en": "the city of the Prophet",
-        "ur": "نبی کا شہر",
-        "ar_plain": "مدينة النبي",
-        "translit": "madīnatu-n-nabiyyi"
+        "ar": "سَبِيلُ اللَّهِ",
+        "en": "the path of Allah",
+        "ur": "اللہ کا راستہ",
+        "ar_plain": "سبيل الله",
+        "translit": "sabīlu llāhi"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/madinah-alnabbi.mp3",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/sabeel-allah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/sabil.webp",
       "explanation": {
-        "en": "مَدِينَةُ النَّبِيِّ — the City of the Prophet. You know this phrase — it is Al-Madinah. Now you know its grammar.",
-        "ur": "مَدِينَةُ النَّبِيِّ — نبی کا شہر۔ آپ یہ جملہ جانتے ہیں — یہ المدینہ ہے۔ اب آپ اس کی گرامر بھی جانتے ہیں۔"
+        "en": "In the Quran you often meet it as فِي سَبِيلِ اللَّهِ, in the path of Allah.",
+        "ur": "قرآن میں یہ اکثر فِي سَبِيلِ اللَّهِ کی صورت میں آتا ہے، یعنی اللہ کی راہ میں۔"
       },
       "introduces_vocab": {
-        "ar_plain": "مدينة النبي"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madina.webp"
-    },
-    {
-      "text": {
-        "ar": "بَيْتُ اللَّهِ",
-        "en": "the House of Allah",
-        "ur": "اللہ کا گھر",
-        "ar_plain": "بيت الله",
-        "translit": "baytu-l-lāhi"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/bayt-allah.mp3",
-      "explanation": {
-        "en": "بَيْتُ اللَّهِ — the Ka'bah. The sacred house. بَيْتٌ (a house) → بَيْتُ (house of). اللَّهِ = of Allah.",
-        "ur": "بَيْتُ اللَّهِ — کعبہ۔ مقدس گھر۔ بَيْتٌ (ایک گھر) → بَيْتُ (گھر کا)۔ اللَّهِ = اللہ کا۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "بيت الله"
+        "ar_plain": "سبيل الله"
       }
     },
     {
-      "body": {
-        "en": "1. First noun (مضاف): LOSES its tanween. Becomes -u/-i/-a at the end (depending on position).\n2. Second noun (مضاف إليه): ALWAYS takes kasra (ـِ) ending.\n3. No word for 'of' is used — the two nouns together express it.\n\nكِتَابٌ → كِتَابُ الطَّالِبِ\nبَيْتٌ → بَيْتُ اللَّهِ",
-        "ur": "1. پہلا اسم (مضاف): تنوین کھو دیتا ہے۔ آخر میں -u/-i/-a بن جاتا ہے۔\n2. دوسرا اسم (مضاف إليه): ہمیشہ کسرہ (ـِ) لیتا ہے۔\n3. 'کا/کی/کے' کے لیے کوئی الگ لفظ نہیں — دونوں اسم مل کر یہ معنی دیتے ہیں۔"
+      "text": {
+        "ar": "يَوْمُ الْقِيَامَةِ",
+        "en": "the Day of Resurrection",
+        "ur": "قیامت کا دن",
+        "ar_plain": "يوم القيامة",
+        "translit": "yawmu l-qiyāmati"
       },
-      "type": "GRAMMAR_NOTE",
-      "title": {
-        "ar": "قاعدة الإضافة",
-        "en": "The Idafa Rule — Summary",
-        "ur": "اضافے کا اصول"
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/yawm-alqiyaama.mp3",
+      "introduces_vocab": {
+        "ar_plain": "يوم القيامة"
+      }
+    },
+    {
+      "text": {
+        "ar": "أَهْلُ الْجَنَّةِ",
+        "en": "the people of Paradise",
+        "ur": "جنت والے",
+        "ar_plain": "أهل الجنة",
+        "translit": "ahlu l-jannati"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ahl-aljanna.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/janna-v2.webp",
+      "explanation": {
+        "en": "أَهْلُ means the people of a place or a group.",
+        "ur": "أَهْلُ کا مطلب ہے کسی جگہ یا گروہ والے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "أهل الجنة"
+      }
+    },
+    {
+      "text": {
+        "ar": "رَبِّ النَّاسِ",
+        "en": "Lord of mankind",
+        "ur": "انسانوں کا رب",
+        "ar_plain": "رب الناس",
+        "translit": "rabbin-nās"
+      },
+      "type": "WORD",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch20-mankind-lord.webp",
+      "explanation": {
+        "en": "رَبِّ النَّاسِ is an idafa: رَبِّ (Lord of) + النَّاسِ (mankind).",
+        "ur": "رَبِّ النَّاسِ ایک اضافت ہے: رَبِّ (رب) + النَّاسِ (انسانوں کا)۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "رب"
+      }
+    },
+    {
+      "text": {
+        "ar": "مَلِكِ النَّاسِ",
+        "en": "King of mankind",
+        "ur": "انسانوں کا بادشاہ",
+        "ar_plain": "ملك الناس",
+        "translit": "malikin-nās"
+      },
+      "type": "WORD",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch18-king-of-mankind-76460b81.webp",
+      "explanation": {
+        "en": "مَلِك means king or sovereign. مَلِكِ النَّاسِ is 'King of mankind.'",
+        "ur": "مَلِك کا مطلب بادشاہ یا فرمانروا ہے۔ مَلِكِ النَّاسِ کا مطلب 'انسانوں کا بادشاہ' ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "ملك"
+      }
+    },
+    {
+      "text": {
+        "ar": "إِلٰهِ النَّاسِ",
+        "en": "God of mankind",
+        "ur": "انسانوں کا معبود",
+        "ar_plain": "اله الناس",
+        "translit": "ilāhin-nās"
+      },
+      "type": "WORD",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch20-mankind-lord.webp",
+      "explanation": {
+        "en": "إِلٰه means a god or one who is worshipped. إِلٰهِ النَّاسِ is 'God of mankind.'",
+        "ur": "إِلٰه کا مطلب معبود ہے۔ إِلٰهِ النَّاسِ کا مطلب 'انسانوں کا معبود' ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "اله"
       }
     }
   ],

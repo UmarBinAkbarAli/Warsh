@@ -1,112 +1,87 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 12 — تَحْتَ — under.",
-    "chapter_order": 2,
-    "lesson_order": 12,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "ar": "إِذْ يُبَايِعُونَكَ تَحْتَ ٱلشَّجَرَةِ",
+      "en": "When they pledged allegiance to you under the tree.",
+      "ur": "جب وہ درخت کے نیچے آپ سے بیعت کر رہے تھے۔",
+      "ayah": 18,
+      "label": "Al-Fath 48:18",
+      "surah": 48,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/048018.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn تَحْتَ — under in one focused lesson.",
       "ur": "تَحْتَ — under کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "تَحْتَ",
-        "ar_plain": "تحت",
-        "translit": "taḥta",
-        "en": "under",
-        "ur": "نیچے"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/taht.mp3",
-      "introduces_vocab": {
-        "ar_plain": "تحت"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/tahta.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "تَحْتَ — under",
-        "ar": "تَحْتَ",
-        "ur": "نیچے"
-      },
-      "explanation": {
-        "en": "تَحْتَ means “under”. Use it with a noun in a short phrase.",
-        "ur": "تَحْتَ کا مطلب “نیچے” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/tahta.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "تَحْتَ",
-        "ur": "نیچے"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/tahta.webp"
-    },
-    {
-      "type": "EXAMPLE",
-      "text": {
-        "ar": "تَحْتَ الْبَيْتِ",
-        "ar_plain": "تحت البيت",
-        "translit": "taḥta al-bayti",
-        "en": "under the house",
-        "ur": "نیچے گھر"
-      }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 12 — تَحْتَ — under.",
+    "xp_reward": 10,
+    "lesson_order": 12,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise تَحْتَ — under.",
+      "ur": "اب آپ تَحْتَ — under کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "إِذْ يُبَايِعُونَكَ تَحْتَ ٱلشَّجَرَةِ",
+      "en": "When they pledged allegiance to you under the tree.",
+      "ur": "جب وہ درخت کے نیچے آپ سے بیعت کر رہے تھے۔",
+      "ayah": 18,
+      "label": "Al-Fath 48:18",
+      "surah": 48,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/048018.mp3"
+    },
+    "concept_name": {
+      "ar": "تَحْتَ",
+      "en": "تَحْتَ — under",
+      "ur": "کے نیچے"
+    },
+    "noor_explanation": {
+      "en": "تَحْتَ ٱلشَّجَرَةِ is the phrase from your card: under the tree.",
+      "ur": "تَحْتَ ٱلشَّجَرَةِ وہی الفاظ ہیں جو آپ نے کارڈ پر سیکھے: درخت کے نیچے۔"
+    },
+    "highlighted_word_indices": [
+      2
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l12-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "تَحْتَ",
-        "ar_plain": "تحت",
-        "translit": "taḥta",
         "en": "under",
-        "ur": "نیچے"
+        "ur": "کے نیچے",
+        "ar_plain": "تحت",
+        "translit": "taḥta"
       },
       "options": [
         {
           "en": "under",
-          "ur": "under"
+          "ur": "کے نیچے"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "above",
+          "ur": "کے اوپر"
+        },
+        {
+          "en": "behind",
+          "ur": "کے پیچھے"
         },
         {
           "en": "a book",
-          "ur": "a book"
-        },
-        {
-          "en": "a house",
-          "ur": "a house"
+          "ur": "ایک کتاب"
         }
       ],
+      "xp_value": 1,
       "correct_index": 0
     },
     {
@@ -114,86 +89,100 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "تَحْتَ means “under”.",
-        "ur": "تَحْتَ means “under”."
+        "en": "تَحْتَ means “above”.",
+        "ur": "تَحْتَ کا مطلب ”کے اوپر“ ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     },
     {
       "id": "ch02-l12-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use under with the mosque.",
-        "ur": "نیچے مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "تَحْتَ",
-          "ar_plain": "تحت",
-          "translit": "taḥta",
-          "en": "under",
-          "ur": "نیچے"
+          "ar": "فَوْقَ",
+          "en": "above",
+          "ur": "کے اوپر",
+          "ar_plain": "فوق",
+          "translit": "fawqa"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "الشَّجَرَةُ",
+          "en": "the tree",
+          "ur": "درخت",
+          "ar_plain": "الشجرة",
+          "translit": "ash-shajaratu"
+        },
+        {
+          "ar": "تَحْتَ",
+          "en": "under",
+          "ur": "کے نیچے",
+          "ar_plain": "تحت",
+          "translit": "taḥta"
+        },
+        {
+          "ar": "الشَّجَرَةِ",
+          "en": "the tree",
+          "ur": "درخت",
+          "ar_plain": "الشجرة",
+          "translit": "ash-shajarati"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
-      ]
+        2,
+        3
+      ],
+      "target_translation": {
+        "en": "under the tree",
+        "ur": "درخت کے نیچے"
+      }
     },
     {
       "id": "ch02-l12-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use under",
-        "ur": "نیچے"
+        "en": "Complete “The pen is under the book”.",
+        "ur": "”قلم کتاب کے نیچے ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
           "ar": "تَحْتَ",
-          "ar_plain": "تحت",
-          "translit": "taḥta",
           "en": "under",
-          "ur": "نیچے"
+          "ur": "کے نیچے",
+          "ar_plain": "تحت",
+          "translit": "taḥta"
         },
         {
-          "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
-          "en": "where?",
-          "ur": "کہاں؟"
+          "ar": "فَوْقَ",
+          "en": "above",
+          "ur": "کے اوپر",
+          "ar_plain": "فوق",
+          "translit": "fawqa"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "أَمَامَ",
+          "en": "in front of",
+          "ur": "کے سامنے",
+          "ar_plain": "أمام",
+          "translit": "amāma"
         },
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "إِلَى",
+          "en": "to",
+          "ur": "کی طرف",
+          "ar_plain": "إلى",
+          "translit": "ilā"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الْقَلَمُ ___ الْكِتَابِ",
       "correct_answer": {
         "ar": "تَحْتَ",
-        "ar_plain": "تحت",
-        "translit": "taḥta",
         "en": "under",
-        "ur": "نیچے"
+        "ur": "کے نیچے",
+        "ar_plain": "تحت",
+        "translit": "taḥta"
       }
     },
     {
@@ -201,37 +190,66 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "تَحْتَ is the focus of this lesson.",
-        "ur": "تَحْتَ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "تَحْتَ is the opposite of فَوْقَ.",
+        "ur": "تَحْتَ، فَوْقَ کا الٹ ہے۔"
       },
       "correct_answer": true
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "تَحْتَ — under",
-      "ar": "تَحْتَ",
-      "ur": "نیچے"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "تَحْتَ",
+        "en": "under",
+        "ur": "کے نیچے",
+        "ar_plain": "تحت",
+        "translit": "taḥta"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/taht.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/tahta.webp",
+      "introduces_vocab": {
+        "ar_plain": "تحت"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "تَحْتَ الْكُرْسِيِّ",
+        "en": "under the chair",
+        "ur": "کرسی کے نیچے",
+        "ar_plain": "تحت الكرسي",
+        "translit": "taḥta l-kursiyyi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "تَحْتَ is the opposite of فَوْقَ.",
+        "ur": "تَحْتَ، فَوْقَ کا الٹ ہے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is under.",
-      "ur": "مرکزی معنی نیچے ہے۔"
+    {
+      "text": {
+        "ar": "تَحْتَ الشَّجَرَةِ",
+        "en": "under the tree",
+        "ur": "درخت کے نیچے",
+        "ar_plain": "تحت الشجرة",
+        "translit": "taḥta sh-shajarati"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "The noun after تَحْتَ ends in kasra (ـِ). You will meet this exact phrase in the ayah.",
+        "ur": "تَحْتَ کے بعد اسم کے آخر میں زیر (ـِ) آتی ہے۔ یہی الفاظ آپ آیت میں دیکھیں گے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الْقَلَمُ تَحْتَ الْكِتَابِ",
+        "en": "The pen is under the book.",
+        "ur": "قلم کتاب کے نیچے ہے۔",
+        "ar_plain": "القلم تحت الكتاب",
+        "translit": "al-qalamu taḥta l-kitābi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise تَحْتَ — under.",
-      "ur": "اب آپ تَحْتَ — under کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

@@ -44,8 +44,8 @@
       "ur": "قرآن میں صفت"
     },
     "noor_explanation": {
-      "en": "كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ — 'A good word is like a good tree.' Allah pairs two feminine nouns — كَلِمَة and شَجَرَة — each with the same feminine adjective طَيِّبَةٌ. If you had written طَيِّبٌ (masculine), the grammar would break. Allah's words are exact. Now so is your reading.",
-      "ur": "كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ — 'ایک پاکیزہ بات ایک پاکیزہ درخت کی مثل ہے'۔ اللہ دو مؤنث اسموں — كَلِمَة اور شَجَرَة — کو ایک ہی مؤنث صفت طَيِّبَةٌ کے ساتھ جوڑتا ہے۔ اگر طَيِّبٌ (مذکر) لکھتے تو گرامر ٹوٹ جاتی۔ اللہ کے الفاظ بالکل درست ہیں۔ اب آپ کی پڑھائی بھی۔"
+      "en": "كَلِمَة and شَجَرَة are both feminine, so both take طَيِّبَة. The adjective copies its noun’s ending each time.",
+      "ur": "كَلِمَة اور شَجَرَة دونوں مؤنث ہیں، اس لیے دونوں کے ساتھ طَيِّبَة ہے۔ ہر بار صفت کا آخر اپنے اسم جیسا ہے۔"
     },
     "highlighted_word_indices": [
       0,
@@ -68,243 +68,94 @@
       },
       "options": [
         {
+          "en": "the beautiful city",
+          "ur": "(وہ) خوبصورت شہر"
+        },
+        {
+          "en": "a small room",
+          "ur": "ایک چھوٹا کمرہ"
+        },
+        {
           "en": "a beautiful city",
           "ur": "ایک خوبصورت شہر"
         },
         {
-          "en": "a beautiful man",
-          "ur": "ایک خوبصورت آدمی"
-        },
-        {
-          "en": "the beautiful city",
-          "ur": "خوبصورت شہر"
-        },
-        {
-          "en": "a vast paradise",
-          "ur": "ایک وسیع جنت"
+          "en": "a big school",
+          "ur": "ایک بڑا اسکول"
         }
       ],
       "xp_value": 1,
-      "correct_index": 0
+      "correct_index": 2
     },
     {
       "id": "ch4-l3-ex2",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "كَلِمَةٌ طَيِّبَةٌ",
-        "en": "a good / pure word",
-        "ur": "ایک اچھی / پاکیزہ بات",
-        "ar_plain": "كلمة طيبة",
-        "translit": "kalimatun ṭayyibatun"
-      },
-      "options": [
-        {
-          "en": "a good / pure word",
-          "ur": "ایک اچھا / خالص لفظ"
-        },
-        {
-          "en": "a good tree",
-          "ur": "ایک اچھا درخت"
-        },
-        {
-          "en": "a noble surah",
-          "ur": "ایک عظیم سورہ"
-        },
-        {
-          "en": "a vast mercy",
-          "ur": "ایک وسیع رحمت"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch4-l3-ex3",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "نِعْمَةٌ عَظِيمَةٌ",
-        "en": "a great blessing",
-        "ur": "ایک عظیم نعمت",
-        "ar_plain": "نعمة عظيمة",
-        "translit": "niʿmatun ʿaẓīmatun"
-      },
-      "options": [
-        {
-          "en": "a great blessing",
-          "ur": "ایک عظیم نعمت"
-        },
-        {
-          "en": "نِعْمَةٌ عَظِيمٌ",
-          "ur": "نِعْمَةٌ عَظِيمٌ"
-        },
-        {
-          "en": "رَجُلٌ عَظِيمٌ",
-          "ur": "رَجُلٌ عَظِيمٌ"
-        },
-        {
-          "en": "نَبِيٌّ عَظِيمٌ",
-          "ur": "نَبِيٌّ عَظِيمٌ"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch4-l3-ex4",
-      "type": "TRUE_FALSE",
-      "xp_value": 1,
-      "statement": {
-        "ar": "الصحيح في العربية لـ 'رحمة واسعة' هو رَحْمَةٌ وَاسِعٌ.",
-        "en": "The correct Arabic for 'a vast mercy' is رَحْمَةٌ وَاسِعٌ.",
-        "ur": "'ایک وسیع رحمت' کے لیے درست عربی رَحْمَةٌ وَاسِعٌ ہے۔"
-      },
-      "correct_answer": false,
-      "explanation_on_wrong": {
-        "en": "False — رَحْمَةٌ is feminine (ends in ة), so the adjective must also be feminine: وَاسِعَةٌ (not وَاسِعٌ which is masculine). Correct: رَحْمَةٌ وَاسِعَةٌ.",
-        "ur": "غلط — رَحْمَةٌ مؤنث ہے (ة پر ختم)، اس لیے صفت بھی مؤنث ہونی چاہیے: وَاسِعَةٌ (نہ کہ مذکر وَاسِعٌ)۔ درست: رَحْمَةٌ وَاسِعَةٌ۔"
-      }
-    },
-    {
-      "id": "ch4-l3-ex5",
       "hint": {
-        "en": "a humble prayer (صَلَاة is feminine)",
-        "ur": "خشوع والی نماز (صَلَاة مؤنث ہے)"
+        "en": "Complete “a big school”.",
+        "ur": "”ایک بڑا اسکول“ کے لیے خالی جگہ پُر کریں۔"
       },
       "mode": "TAP",
       "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "خَاشِعَةٌ",
-          "en": "خَاشِعَةٌ",
-          "ur": "خَاشِعَةٌ",
-          "ar_plain": "خاشعة",
-          "translit": "—"
+          "ar": "كَبِيرٌ",
+          "en": "big",
+          "ur": "بڑا",
+          "ar_plain": "كبير",
+          "translit": "kabīrun"
         },
         {
-          "ar": "خَاشِعٌ",
-          "en": "خَاشِعٌ",
-          "ur": "خَاشِعٌ",
-          "ar_plain": "خاشع",
-          "translit": "—"
+          "ar": "صَغِيرَةٌ",
+          "en": "small",
+          "ur": "چھوٹی",
+          "ar_plain": "صغيرة",
+          "translit": "ṣaghīratun"
         },
         {
-          "ar": "خَاشِعًا",
-          "en": "خَاشِعًا",
-          "ur": "خَاشِعًا",
-          "ar_plain": "خاشعا",
-          "translit": "—"
+          "ar": "الْكَبِيرَةُ",
+          "en": "the big",
+          "ur": "بڑی",
+          "ar_plain": "الكبيرة",
+          "translit": "al-kabīratu"
         },
         {
-          "ar": "الْخَاشِعَةُ",
-          "en": "الْخَاشِعَةُ",
-          "ur": "الْخَاشِعَةُ",
-          "ar_plain": "الخاشعة",
-          "translit": "—"
+          "ar": "كَبِيرَةٌ",
+          "en": "big",
+          "ur": "بڑی",
+          "ar_plain": "كبيرة",
+          "translit": "kabīratun"
         }
       ],
       "xp_value": 1,
-      "sentence_ar": "صَلَاةٌ ___",
+      "sentence_ar": "مَدْرَسَةٌ ___",
       "correct_answer": {
-        "ar": "خَاشِعَةٌ",
-        "en": "خَاشِعَةٌ",
-        "ur": "خَاشِعَةٌ",
-        "ar_plain": "خاشعة",
-        "translit": "—"
-      },
-      "explanation_on_wrong": {
-        "en": "صَلَاةٌ is feminine (ends in ة) → adjective must be feminine too: خَاشِعَةٌ. The masculine form خَاشِعٌ would be wrong here.",
-        "ur": "صَلَاةٌ مؤنث ہے (ة پر ختم) → صفت بھی مؤنث ہونی چاہیے: خَاشِعَةٌ۔ مذکر خَاشِعٌ یہاں غلط ہوگا۔"
+        "ar": "كَبِيرَةٌ",
+        "en": "big",
+        "ur": "بڑی",
+        "ar_plain": "كبيرة",
+        "translit": "kabīratun"
       }
     },
     {
-      "id": "ch4-l3-ex6",
+      "id": "ch4-l3-ex3",
+      "type": "TRUE_FALSE",
+      "xp_value": 1,
+      "statement": {
+        "en": "رَحْمَةٌ وَاسِعٌ is correct Arabic for “vast mercy”.",
+        "ur": "”وسیع رحمت“ کے لیے رَحْمَةٌ وَاسِعٌ درست عربی ہے۔"
+      },
+      "correct_answer": false
+    },
+    {
+      "id": "ch4-l3-ex4",
       "type": "MATCHING",
       "xp_value": 1,
       "left_column": [
-        {
-          "ar": "مَدِينَةٌ جَمِيلَةٌ",
-          "en": "a beautiful city",
-          "ur": "ایک خوبصورت شہر",
-          "ar_plain": "مدينة جميلة",
-          "translit": "madīnatun jamīlatun"
-        },
-        {
-          "ar": "مَدْرَسَةٌ كَبِيرَةٌ",
-          "en": "a big school",
-          "ur": "ایک بڑا اسکول / مدرسہ",
-          "ar_plain": "مدرسة كبيرة",
-          "translit": "madrasatun kabīratun"
-        },
         {
           "ar": "امْرَأَةٌ صَالِحَةٌ",
           "en": "a righteous woman",
           "ur": "ایک نیک عورت",
           "ar_plain": "امرأة صالحة",
           "translit": "imraʾatun ṣāliḥatun"
-        },
-        {
-          "ar": "جَنَّةٌ وَاسِعَةٌ",
-          "en": "a vast garden (paradise)",
-          "ur": "ایک وسیع باغ (جنت)",
-          "ar_plain": "جنة واسعة",
-          "translit": "jannatun wāsiʿatun"
-        }
-      ],
-      "right_column": [
-        {
-          "en": "a big school",
-          "ur": "ایک بڑا سکول"
-        },
-        {
-          "en": "a righteous woman",
-          "ur": "ایک نیک عورت"
-        },
-        {
-          "en": "a vast paradise",
-          "ur": "ایک وسیع جنت"
-        },
-        {
-          "en": "a beautiful city",
-          "ur": "ایک خوبصورت شہر"
-        }
-      ],
-      "correct_pairs": [
-        [
-          0,
-          3
-        ],
-        [
-          1,
-          0
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          3,
-          2
-        ]
-      ]
-    },
-    {
-      "id": "ch4-l3-ex7",
-      "type": "MATCHING",
-      "xp_value": 1,
-      "left_column": [
-        {
-          "ar": "كَلِمَةٌ طَيِّبَةٌ",
-          "en": "a good / pure word",
-          "ur": "ایک اچھی / پاکیزہ بات",
-          "ar_plain": "كلمة طيبة",
-          "translit": "kalimatun ṭayyibatun"
-        },
-        {
-          "ar": "رَحْمَةٌ وَاسِعَةٌ",
-          "en": "a vast mercy",
-          "ur": "ایک وسیع رحمت",
-          "ar_plain": "رحمة واسعة",
-          "translit": "raḥmatun wāsiʿatun"
         },
         {
           "ar": "نِعْمَةٌ عَظِيمَةٌ",
@@ -314,35 +165,31 @@
           "translit": "niʿmatun ʿaẓīmatun"
         },
         {
-          "ar": "صَلَاةٌ خَاشِعَةٌ",
-          "en": "a humble / focused prayer",
-          "ur": "ایک خشوع والی نماز",
-          "ar_plain": "صلاة خاشعة",
-          "translit": "ṣalātun khāshiʿatun"
+          "ar": "كَلِمَةٌ طَيِّبَةٌ",
+          "en": "a good word",
+          "ur": "ایک پاکیزہ بات",
+          "ar_plain": "كلمة طيبة",
+          "translit": "kalimatun ṭayyibatun"
         }
       ],
       "right_column": [
-        {
-          "en": "a vast mercy",
-          "ur": "ایک وسیع رحمت"
-        },
         {
           "en": "a great blessing",
           "ur": "ایک عظیم نعمت"
         },
         {
-          "en": "a humble prayer",
-          "ur": "ایک عاجزانہ دعا"
+          "en": "a good word",
+          "ur": "ایک پاکیزہ بات"
         },
         {
-          "en": "a good word",
-          "ur": "ایک اچھا لفظ"
+          "en": "a righteous woman",
+          "ur": "ایک نیک عورت"
         }
       ],
       "correct_pairs": [
         [
           0,
-          3
+          2
         ],
         [
           1,
@@ -351,80 +198,137 @@
         [
           2,
           1
-        ],
-        [
-          3,
-          2
         ]
       ]
     },
     {
-      "id": "ch4-l3-ex8",
+      "id": "ch4-l3-ex5",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "امْرَأَةٌ صَالِحَةٌ",
+        "en": "a righteous woman",
+        "ur": "ایک نیک عورت",
+        "ar_plain": "امرأة صالحة",
+        "translit": "imraʾatun ṣāliḥatun"
+      },
+      "options": [
+        {
+          "ar": "امْرَأَةٌ صَالِحٌ",
+          "en": "امْرَأَةٌ صَالِحٌ",
+          "ur": "امْرَأَةٌ صَالِحٌ"
+        },
+        {
+          "ar": "امْرَأَةٌ صَالِحَةٌ",
+          "en": "امْرَأَةٌ صَالِحَةٌ",
+          "ur": "امْرَأَةٌ صَالِحَةٌ"
+        },
+        {
+          "ar": "صَالِحَةٌ امْرَأَةٌ",
+          "en": "صَالِحَةٌ امْرَأَةٌ",
+          "ur": "صَالِحَةٌ امْرَأَةٌ"
+        },
+        {
+          "ar": "امْرَأَةٌ جَمِيلَةٌ",
+          "en": "امْرَأَةٌ جَمِيلَةٌ",
+          "ur": "امْرَأَةٌ جَمِيلَةٌ"
+        }
+      ],
+      "xp_value": 1,
+      "direction": "en_to_ar",
+      "correct_index": 1
+    },
+    {
+      "id": "ch4-l3-ex6",
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "غُرْفَةٌ",
-          "en": "غُرْفَةٌ",
-          "ur": "غُرْفَةٌ",
-          "ar_plain": "غرفة",
-          "translit": "—"
-        },
-        {
           "ar": "صَغِيرَةٌ",
-          "en": "صَغِيرَةٌ",
-          "ur": "صَغِيرَةٌ",
+          "en": "small",
+          "ur": "چھوٹی",
           "ar_plain": "صغيرة",
-          "translit": "—"
+          "translit": "ṣaghīratun"
         },
         {
           "ar": "صَغِيرٌ",
-          "en": "صَغِيرٌ",
-          "ur": "صَغِيرٌ",
+          "en": "small",
+          "ur": "چھوٹا",
           "ar_plain": "صغير",
-          "translit": "—"
+          "translit": "ṣaghīrun"
+        },
+        {
+          "ar": "غُرْفَةٌ",
+          "en": "a room",
+          "ur": "ایک کمرہ",
+          "ar_plain": "غرفة",
+          "translit": "ghurfatun"
         },
         {
           "ar": "كَبِيرَةٌ",
-          "en": "كَبِيرَةٌ",
-          "ur": "كَبِيرَةٌ",
+          "en": "big",
+          "ur": "بڑی",
           "ar_plain": "كبيرة",
-          "translit": "—"
-        },
-        {
-          "ar": "الْغُرْفَةُ",
-          "en": "الْغُرْفَةُ",
-          "ur": "الْغُرْفَةُ",
-          "ar_plain": "الغرفة",
-          "translit": "—"
+          "translit": "kabīratun"
         }
       ],
       "xp_value": 1,
       "correct_order": [
-        0,
-        1
+        2,
+        0
       ],
       "target_translation": {
-        "en": "Build: 'a small room' (feminine)",
-        "ur": "جملہ بنائیں: 'ایک چھوٹا کمرہ' (مؤنث)"
-      },
-      "explanation_on_wrong": {
-        "en": "غُرْفَةٌ (a room — feminine, has ة) + صَغِيرَةٌ (small — feminine adjective, also ة). صَغِيرٌ would be wrong because the noun is feminine.",
-        "ur": "غُرْفَةٌ (ایک کمرہ — مؤنث، ة ہے) + صَغِيرَةٌ (چھوٹا — مؤنث صفت، ة بھی)۔ صَغِيرٌ غلط ہوتا کیونکہ اسم مؤنث ہے۔"
+        "en": "a small room",
+        "ur": "ایک چھوٹا کمرہ"
       }
     }
   ],
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "مُطَابَقَةُ الْمُفْرَدِ الْمُؤَنَّثِ",
-        "en": "Feminine singular agreement",
-        "ur": "واحد مؤنث کی ہم آہنگی"
+      "text": {
+        "ar": "الْمُؤَنَّثُ مَعَ الْمُؤَنَّثِ",
+        "en": "Feminine goes with feminine",
+        "ur": "مؤنث کے ساتھ مؤنث",
+        "ar_plain": "المؤنث مع المؤنث",
+        "translit": "al-muʾannathu maʿa l-muʾannathi"
       },
+      "type": "WORD",
       "image_url": "/images/discover/ch04-feminine-agreement-v1.png",
       "explanation": {
-        "en": "For the familiar ة-ending nouns in this lesson, the adjective also takes its feminine ة form.",
-        "ur": "اس سبق کے مانوس ة والے اسموں کے ساتھ صفت بھی اپنی مؤنث ة والی صورت میں آتی ہے۔"
+        "en": "Add ة to the adjective: كَبِيرٌ becomes كَبِيرَةٌ.",
+        "ur": "صفت کے آخر میں ة لگائیں: كَبِيرٌ سے كَبِيرَةٌ۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "مَدْرَسَةٌ كَبِيرَةٌ",
+        "en": "a big school",
+        "ur": "ایک بڑا اسکول",
+        "ar_plain": "مدرسة كبيرة",
+        "translit": "madrasatun kabīratun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/madrasah-kabirah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madrasa.webp",
+      "explanation": {
+        "en": "Urdu says بڑا, but مَدْرَسَةٌ is feminine in Arabic. Follow the Arabic noun.",
+        "ur": "اردو میں ہم ”بڑا“ کہتے ہیں، مگر عربی میں مَدْرَسَةٌ مؤنث ہے۔ عربی اسم کو دیکھیں۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "مدرسة كبيرة"
+      }
+    },
+    {
+      "text": {
+        "ar": "غُرْفَةٌ صَغِيرَةٌ",
+        "en": "a small room",
+        "ur": "ایک چھوٹا کمرہ",
+        "ar_plain": "غرفة صغيرة",
+        "translit": "ghurfatun ṣaghīratun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ghurfah-saghirah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ghurfa.webp",
+      "introduces_vocab": {
+        "ar_plain": "غرفة صغيرة"
       }
     },
     {
@@ -437,44 +341,10 @@
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/madinah-jamilah.mp3",
-      "explanation": {
-        "en": "مَدِينَةٌ (a city — feminine, ends in ة) → the adjective جَمِيلَةٌ also takes ة. Masculine would be جَمِيلٌ.",
-        "ur": "مَدِينَةٌ (ایک شہر — مؤنث، ة پر ختم) → صفت جَمِيلَةٌ کو بھی ة ملتی ہے۔ مذکر ہوتا: جَمِيلٌ۔"
-      },
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madina.webp",
       "introduces_vocab": {
         "ar_plain": "مدينة جميلة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madina.webp"
-    },
-    {
-      "text": {
-        "ar": "مَدْرَسَةٌ كَبِيرَةٌ",
-        "en": "a big school",
-        "ur": "ایک بڑا اسکول / مدرسہ",
-        "ar_plain": "مدرسة كبيرة",
-        "translit": "madrasatun kabīratun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/madrasah-kabirah.mp3",
-      "introduces_vocab": {
-        "ar_plain": "مدرسة كبيرة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madrasa.webp"
-    },
-    {
-      "text": {
-        "ar": "غُرْفَةٌ صَغِيرَةٌ",
-        "en": "a small room",
-        "ur": "ایک چھوٹا کمرہ",
-        "ar_plain": "غرفة صغيرة",
-        "translit": "ghurfatun ṣaghīratun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ghurfah-saghirah.mp3",
-      "introduces_vocab": {
-        "ar_plain": "غرفة صغيرة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ghurfa.webp"
+      }
     },
     {
       "text": {
@@ -486,67 +356,29 @@
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/imraah-salihah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/imraa.webp",
+      "explanation": {
+        "en": "Compare وَلَدٌ صَالِحٌ, a righteous boy, from lesson 1.",
+        "ur": "سبق 1 کے وَلَدٌ صَالِحٌ (ایک نیک لڑکا) سے موازنہ کریں۔"
+      },
       "introduces_vocab": {
         "ar_plain": "امرأة صالحة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/imraa.webp"
-    },
-    {
-      "text": {
-        "ar": "جَنَّةٌ وَاسِعَةٌ",
-        "en": "a vast garden (paradise)",
-        "ur": "ایک وسیع باغ (جنت)",
-        "ar_plain": "جنة واسعة",
-        "translit": "jannatun wāsiʿatun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/jannah-wasiiah.mp3",
-      "explanation": {
-        "en": "جَنَّةٌ (paradise / garden — feminine) + وَاسِعَةٌ (vast — feminine adjective). وَاسِعٌ is the masculine form; وَاسِعَةٌ adds ة for the feminine noun.",
-        "ur": "جَنَّةٌ (جنت / باغ — مؤنث) + وَاسِعَةٌ (وسیع — مؤنث صفت)۔ وَاسِعٌ مذکر ہے؛ وَاسِعَةٌ مؤنث اسم کے لیے ة لیتی ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "جنة واسعة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/janna-v2.webp"
-    },
-    {
-      "text": {
-        "ar": "كَلِمَةٌ طَيِّبَةٌ",
-        "en": "a good / pure word",
-        "ur": "ایک اچھی / پاکیزہ بات",
-        "ar_plain": "كلمة طيبة",
-        "translit": "kalimatun ṭayyibatun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/kalimah-tayyibah.mp3",
-      "explanation": {
-        "en": "From Ibrahim 14:24 — كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ. A good word is like a good tree. Both كَلِمَة and شَجَرَة are feminine — both adjectives take ة.",
-        "ur": "ابراہیم 14:24 سے — كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ۔ اچھی بات پاکیزہ درخت کی مثل ہے۔ كَلِمَة اور شَجَرَة دونوں مؤنث — دونوں صفتوں کو ة ملتی ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "كلمة طيبة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kalima.webp"
+      }
     },
     {
       "text": {
         "ar": "رَحْمَةٌ وَاسِعَةٌ",
-        "en": "a vast mercy",
-        "ur": "ایک وسیع رحمت",
+        "en": "vast mercy",
+        "ur": "وسیع رحمت",
         "ar_plain": "رحمة واسعة",
         "translit": "raḥmatun wāsiʿatun"
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/rahmah-wasiiah.mp3",
-      "explanation": {
-        "en": "رَحْمَةٌ (mercy — feminine) + وَاسِعَةٌ (vast — feminine adjective). رَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ — 'My mercy encompasses all things' (Al-A'raf 7:156). Allah's mercy is vast.",
-        "ur": "رَحْمَةٌ (رحمت — مؤنث) + وَاسِعَةٌ (وسیع — مؤنث صفت)۔ رَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ — 'میری رحمت ہر چیز کو محیط ہے' (اعراف 7:156)۔"
-      },
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rahma.webp",
       "introduces_vocab": {
         "ar_plain": "رحمة واسعة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rahma.webp"
+      }
     },
     {
       "text": {
@@ -558,56 +390,29 @@
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/nimah-azimah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/nima.webp",
       "introduces_vocab": {
         "ar_plain": "نعمة عظيمة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/nima.webp"
-    },
-    {
-      "text": {
-        "ar": "سُورَةٌ كَرِيمَةٌ",
-        "en": "a noble surah",
-        "ur": "ایک شریف/معزز سورت",
-        "ar_plain": "سورة كريمة",
-        "translit": "sūratun karīmatun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/surah-karimah.mp3",
-      "introduces_vocab": {
-        "ar_plain": "سورة كريمة"
       }
     },
     {
       "text": {
-        "ar": "صَلَاةٌ خَاشِعَةٌ",
-        "en": "a humble / focused prayer",
-        "ur": "ایک خشوع والی نماز",
-        "ar_plain": "صلاة خاشعة",
-        "translit": "ṣalātun khāshiʿatun"
+        "ar": "كَلِمَةٌ طَيِّبَةٌ",
+        "en": "a good word",
+        "ur": "ایک پاکیزہ بات",
+        "ar_plain": "كلمة طيبة",
+        "translit": "kalimatun ṭayyibatun"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/salah-khashiah.mp3",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/kalimah-tayyibah.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kalima.webp",
       "explanation": {
-        "en": "صَلَاةٌ (prayer — feminine) + خَاشِعَةٌ (humble/focused — feminine adjective). الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ — 'those who are humble in their prayers' (Al-Mu'minun 23:2).",
-        "ur": "صَلَاةٌ (نماز — مؤنث) + خَاشِعَةٌ (خشوع والی — مؤنث صفت)۔ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ — 'جو اپنی نمازوں میں خشوع رکھتے ہیں' (مؤمنون 23:2)۔"
+        "en": "You will meet this phrase in the ayah.",
+        "ur": "یہ الفاظ آپ آیت میں دیکھیں گے۔"
       },
       "introduces_vocab": {
-        "ar_plain": "صلاة خاشعة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/salah.webp"
-    },
-    {
-      "body": {
-        "en": "An adjective agrees with its noun in gender, definiteness, number, and case. This beginner chapter focuses on singular gender and definiteness; number and fuller case patterns come later.\n\nرَجُلٌ كَرِيمٌ ↔ اِمْرَأَةٌ كَرِيمَةٌ\nبَيْتٌ كَبِيرٌ ↔ الْبَيْتُ الْكَبِيرُ",
-        "ur": "صفت اپنے اسم کے ساتھ جنس، معرفہ و نکرہ، عدد اور اعراب میں مطابقت رکھتی ہے۔ یہ ابتدائی باب واحد کی جنس اور معرفہ و نکرہ پر مرکوز ہے؛ عدد اور اعراب کی مزید صورتیں بعد میں آئیں گی۔\n\nرَجُلٌ كَرِيمٌ ↔ اِمْرَأَةٌ كَرِيمَةٌ\nبَيْتٌ كَبِيرٌ ↔ الْبَيْتُ الْكَبِيرُ"
-      },
-      "type": "GRAMMAR_NOTE",
-      "title": {
-        "ar": "ثَلَاثَة قَوَاعِد اتِّفَاق الصِّفَة",
-        "en": "Three Rules of Adjective Agreement",
-        "ur": "صفت کی ہم آہنگی کے تین اصول"
-      },
-      "image_url": "/images/discover/ch04-feminine-agreement-v1.png"
+        "ar_plain": "كلمة طيبة"
+      }
     }
   ],
   "schema_version": "1.0"

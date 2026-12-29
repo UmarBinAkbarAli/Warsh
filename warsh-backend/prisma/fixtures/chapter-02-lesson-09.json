@@ -1,104 +1,88 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 9 — أَمَامَ — in front of.",
-    "chapter_order": 2,
-    "lesson_order": 9,
-    "estimated_minutes": 5,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+      "ar": "بَلْ يُرِيدُ ٱلْإِنسَٰنُ لِيَفْجُرَ أَمَامَهُۥ",
+      "en": "But man wants to keep sinning in the time ahead of him.",
+      "ur": "بلکہ انسان چاہتا ہے کہ آگے بھی گناہ کرتا رہے۔",
+      "ayah": 5,
+      "label": "Al-Qiyamah 75:5",
+      "surah": 75,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/075005.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Learn أَمَامَ — in front of in one focused lesson.",
       "ur": "أَمَامَ — in front of کو ایک مرکوز سبق میں سیکھیں۔"
-    },
-    "autoplay": false
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "أَمَامَ",
-        "ar_plain": "أمام",
-        "translit": "amāma",
-        "en": "in front of",
-        "ur": "کے سامنے"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/amam.mp3",
-      "introduces_vocab": {
-        "ar_plain": "أمام"
-      }
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "أَمَامَ — in front of",
-        "ar": "أَمَامَ",
-        "ur": "کے سامنے"
-      },
-      "explanation": {
-        "en": "أَمَامَ means “in front of”. Use it with a noun in a short phrase.",
-        "ur": "أَمَامَ کا مطلب “کے سامنے” ہے۔ اسے اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      }
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Short practice phrase",
-        "ar": "أَمَامَ",
-        "ur": "کے سامنے"
-      },
-      "explanation": {
-        "en": "Use this word in a short phrase with a noun.",
-        "ur": "اس لفظ کو اسم کے ساتھ مختصر جملے میں استعمال کریں۔"
-      }
-    },
-    {
-      "type": "EXAMPLE",
-      "text": { "ar": "أَمَامَ الْبَيْتِ", "ar_plain": "أمام البيت", "translit": "amāma al-bayti", "en": "in front of the house", "ur": "سامنے گھر" }
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 9 — أَمَامَ — in front of.",
+    "xp_reward": 10,
+    "lesson_order": 9,
+    "chapter_order": 2,
+    "estimated_minutes": 5
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognise أَمَامَ — in front of.",
+      "ur": "اب آپ أَمَامَ — in front of کو پہچان سکتے ہیں۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "بَلْ يُرِيدُ ٱلْإِنسَٰنُ لِيَفْجُرَ أَمَامَهُۥ",
+      "en": "But man wants to keep sinning in the time ahead of him.",
+      "ur": "بلکہ انسان چاہتا ہے کہ آگے بھی گناہ کرتا رہے۔",
+      "ayah": 5,
+      "label": "Al-Qiyamah 75:5",
+      "surah": 75,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/075005.mp3"
+    },
+    "concept_name": {
+      "ar": "أَمَامَ",
+      "en": "أَمَامَ — in front of",
+      "ur": "کے سامنے"
+    },
+    "noor_explanation": {
+      "en": "أَمَامَهُۥ is أَمَامَ with ـهُ (him) added. Here it means the time ahead of him.",
+      "ur": "أَمَامَهُۥ میں أَمَامَ کے ساتھ ـهُ (اس) جڑا ہے۔ یہاں مراد آگے آنے والا وقت ہے۔"
+    },
+    "highlighted_word_indices": [
+      4
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l09-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "أَمَامَ",
-        "ar_plain": "أمام",
-        "translit": "amāma",
         "en": "in front of",
-        "ur": "کے سامنے"
+        "ur": "کے سامنے",
+        "ar_plain": "أمام",
+        "translit": "amāma"
       },
       "options": [
         {
-          "en": "in front of",
-          "ur": "in front of"
+          "en": "to",
+          "ur": "کی طرف"
         },
         {
-          "en": "where?",
-          "ur": "where?"
+          "en": "in front of",
+          "ur": "کے سامنے"
+        },
+        {
+          "en": "on",
+          "ur": "پر"
         },
         {
           "en": "a book",
-          "ur": "a book"
-        },
-        {
-          "en": "a house",
-          "ur": "a house"
+          "ur": "ایک کتاب"
         }
       ],
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 1
     },
     {
       "id": "ch02-l09-ex02",
@@ -106,85 +90,99 @@
       "xp_value": 1,
       "statement": {
         "en": "أَمَامَ means “in front of”.",
-        "ur": "أَمَامَ means “in front of”."
+        "ur": "أَمَامَ کا مطلب ”کے سامنے“ ہے۔"
       },
       "correct_answer": true
     },
     {
       "id": "ch02-l09-ex03",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Use in front of with the mosque.",
-        "ur": "کے سامنے مسجد کے ساتھ استعمال کریں۔"
-      },
       "tiles": [
         {
-          "ar": "أَمَامَ",
-          "ar_plain": "أمام",
-          "translit": "amāma",
-          "en": "in front of",
-          "ur": "کے سامنے"
+          "ar": "الْبَابِ",
+          "en": "the door",
+          "ur": "دروازہ",
+          "ar_plain": "الباب",
+          "translit": "al-bābi"
         },
         {
-          "ar": "الْمَسْجِدُ",
-          "ar_plain": "المسجد",
-          "translit": "al-masjidu",
-          "en": "the mosque",
-          "ur": "مسجد"
+          "ar": "إِلَى",
+          "en": "to",
+          "ur": "کی طرف",
+          "ar_plain": "إلى",
+          "translit": "ilā"
+        },
+        {
+          "ar": "أَمَامَ",
+          "en": "in front of",
+          "ur": "کے سامنے",
+          "ar_plain": "أمام",
+          "translit": "amāma"
+        },
+        {
+          "ar": "الْبَابُ",
+          "en": "the door",
+          "ur": "دروازہ",
+          "ar_plain": "الباب",
+          "translit": "al-bābu"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
-      ]
+        2,
+        0
+      ],
+      "target_translation": {
+        "en": "in front of the door",
+        "ur": "دروازے کے سامنے"
+      }
     },
     {
       "id": "ch02-l09-ex04",
-      "type": "FILL_BLANK",
-      "mode": "TAP",
-      "xp_value": 1,
-      "sentence_ar": "الْمَسْجِدِ ___",
       "hint": {
-        "en": "Use in front of",
-        "ur": "کے سامنے"
+        "en": "Complete “The man is in front of the mosque”.",
+        "ur": "”آدمی مسجد کے سامنے ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
           "ar": "أَمَامَ",
-          "ar_plain": "أمام",
-          "translit": "amāma",
           "en": "in front of",
-          "ur": "کے سامنے"
+          "ur": "کے سامنے",
+          "ar_plain": "أمام",
+          "translit": "amāma"
         },
         {
-          "ar": "أَيْنَ",
-          "ar_plain": "أين",
-          "translit": "ayna",
-          "en": "where?",
-          "ur": "کہاں؟"
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
         },
         {
-          "ar": "بِ",
-          "ar_plain": "ب",
-          "translit": "bi",
-          "en": "with / by",
-          "ur": "کے ساتھ"
+          "ar": "مِنَ",
+          "en": "from",
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "mina"
         },
         {
-          "ar": "وَ",
-          "ar_plain": "و",
-          "translit": "wa",
-          "en": "and",
-          "ur": "اور"
+          "ar": "إِلَى",
+          "en": "to",
+          "ur": "کی طرف",
+          "ar_plain": "إلى",
+          "translit": "ilā"
         }
       ],
+      "xp_value": 1,
+      "sentence_ar": "الرَّجُلُ ___ الْمَسْجِدِ",
       "correct_answer": {
         "ar": "أَمَامَ",
-        "ar_plain": "أمام",
-        "translit": "amāma",
         "en": "in front of",
-        "ur": "کے سامنے"
+        "ur": "کے سامنے",
+        "ar_plain": "أمام",
+        "translit": "amāma"
       }
     },
     {
@@ -192,37 +190,65 @@
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "en": "أَمَامَ is the focus of this lesson.",
-        "ur": "أَمَامَ اس سبق کا مرکزی لفظ ہے۔"
+        "en": "After أَمَامَ, the noun ends in ḍamma (ـُ).",
+        "ur": "أَمَامَ کے بعد اسم کے آخر میں پیش (ـُ) آتا ہے۔"
       },
-      "correct_answer": true
+      "correct_answer": false
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "أَمَامَ — in front of",
-      "ar": "أَمَامَ",
-      "ur": "کے سامنے"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "أَمَامَ",
+        "en": "in front of",
+        "ur": "کے سامنے",
+        "ar_plain": "أمام",
+        "translit": "amāma"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/amam.mp3",
+      "introduces_vocab": {
+        "ar_plain": "أمام"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "أَمَامَ الْبَيْتِ",
+        "en": "in front of the house",
+        "ur": "گھر کے سامنے",
+        "ar_plain": "أمام البيت",
+        "translit": "amāma l-bayti"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "أَمَامَ tells you the place: in front.",
+        "ur": "أَمَامَ جگہ بتاتا ہے: سامنے۔"
+      }
     },
-    "highlighted_word_indices": [],
-    "noor_explanation": {
-      "en": "The focus is in front of.",
-      "ur": "مرکزی معنی کے سامنے ہے۔"
+    {
+      "text": {
+        "ar": "أَمَامَ الْبَابِ",
+        "en": "in front of the door",
+        "ur": "دروازے کے سامنے",
+        "ar_plain": "أمام الباب",
+        "translit": "amāma l-bābi"
+      },
+      "type": "EXAMPLE",
+      "explanation": {
+        "en": "The noun after أَمَامَ ends in kasra (ـِ).",
+        "ur": "أَمَامَ کے بعد اسم کے آخر میں زیر (ـِ) آتی ہے۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الرَّجُلُ أَمَامَ الْمَسْجِدِ",
+        "en": "The man is in front of the mosque.",
+        "ur": "آدمی مسجد کے سامنے ہے۔",
+        "ar_plain": "الرجل أمام المسجد",
+        "translit": "ar-rajulu amāma l-masjidi"
+      },
+      "type": "EXAMPLE"
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You can now recognise أَمَامَ — in front of.",
-      "ur": "اب آپ أَمَامَ — in front of کو پہچان سکتے ہیں۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }

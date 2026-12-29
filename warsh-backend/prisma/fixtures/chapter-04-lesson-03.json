@@ -1,18 +1,18 @@
 {
   "hook": {
     "ayah": {
-      "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-      "en": "Guide us to the straight path.",
-      "ur": "ہمیں سیدھے راستے کی ہدایت دے۔",
-      "ayah": 6,
-      "label": "Al-Fatiha 1:6",
-      "surah": 1,
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/001006.mp3"
+      "ar": "وَٱلصُّلْحُ خَيْرٌ",
+      "en": "And making peace is better.",
+      "ur": "اور صلح بہتر ہے۔",
+      "ayah": 128,
+      "label": "An-Nisa 4:128",
+      "surah": 4,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/004128.mp3"
     },
     "autoplay": true,
     "noor_intro": {
-      "en": "You learned رَجُلٌ كَرِيمٌ. Now compare it with الرَّجُلُ الْكَرِيمُ. When this noun phrase is definite, both the noun and its adjective carry ال.",
-      "ur": "آپ نے رَجُلٌ كَرِيمٌ سیکھا۔ اب اس کا الرَّجُلُ الْكَرِيمُ سے موازنہ کریں۔ جب یہ اسمی ترکیب معرفہ ہو تو اسم اور صفت دونوں پر ال آتا ہے۔"
+      "en": "One ال decides whether you are describing something or making a full sentence. Compare الْبَيْتُ الْكَبِيرُ with الْبَيْتُ كَبِيرٌ.",
+      "ur": "ایک ال سے طے ہوتا ہے کہ آپ کسی چیز کی صفت بتا رہے ہیں یا پورا جملہ بنا رہے ہیں۔ الْبَيْتُ الْكَبِيرُ کا الْبَيْتُ كَبِيرٌ سے موازنہ کریں۔"
     }
   },
   "_meta": {
@@ -30,13 +30,13 @@
   },
   "reveal": {
     "ayah": {
-      "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-      "en": "Guide us to the straight path.",
-      "ur": "ہمیں سیدھے راستے کی ہدایت دے۔",
-      "ayah": 6,
-      "label": "Al-Fatiha 1:6",
-      "surah": 1,
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/001006.mp3"
+      "ar": "وَٱلصُّلْحُ خَيْرٌ",
+      "en": "And making peace is better.",
+      "ur": "اور صلح بہتر ہے۔",
+      "ayah": 128,
+      "label": "An-Nisa 4:128",
+      "surah": 4,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/004128.mp3"
     },
     "concept_name": {
       "ar": "الصِّفَة فِي الْقُرْآن",
@@ -44,12 +44,12 @@
       "ur": "قرآن میں صفت"
     },
     "noor_explanation": {
-      "en": "الصِّرَاطَ الْمُسْتَقِيمَ — both words carry ال. They are not a sentence — they are a noun phrase. A phrase that carries all of your hope. The difference between الصِّرَاطُ مُسْتَقِيمٌ ('the path is straight') and الصِّرَاطُ الْمُسْتَقِيمُ ('the straight path') is two letters — ال — and all the meaning in the world.",
-      "ur": "الصِّرَاطَ الْمُسْتَقِيمَ — دونوں پر ال۔ یہ جملہ نہیں — اسمی ترکیب ہے۔ ایسی ترکیب جو آپ کی تمام امیدیں سموئے ہوئے ہے۔ الصِّرَاطُ مُسْتَقِيمٌ ('راستہ سیدھا ہے') اور الصِّرَاطُ الْمُسْتَقِيمُ ('سیدھا راستہ') میں فرق صرف دو حروف — ال — کا ہے۔"
+      "en": "ٱلصُّلْحُ (making peace) has ال and خَيْرٌ (better) has tanween, so this is a full sentence.",
+      "ur": "ٱلصُّلْحُ (صلح) پر ال ہے اور خَيْرٌ (بہتر) پر تنوین، اس لیے یہ پورا جملہ ہے۔"
     },
     "highlighted_word_indices": [
-      1,
-      2
+      0,
+      1
     ]
   },
   "template": "STANDARD",
@@ -58,40 +58,9 @@
       "id": "ch04-l05-ex01",
       "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "الْبَيْتُ الْكَبِيرُ",
-        "en": "the big house",
-        "ur": "بڑا گھر",
-        "ar_plain": "البيت الكبير",
-        "translit": "al-baytu al-kabīru"
-      },
-      "options": [
-        {
-          "en": "the big house",
-          "ur": "بڑا گھر"
-        },
-        {
-          "en": "the house is big",
-          "ur": "گھر بڑا ہے"
-        },
-        {
-          "en": "a big house",
-          "ur": "ایک بڑا گھر"
-        },
-        {
-          "en": "the new house",
-          "ur": "نیا گھر"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch04-l05-ex02",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
         "ar": "الْبَيْتُ كَبِيرٌ",
-        "en": "the house is big",
-        "ur": "گھر بڑا ہے",
+        "en": "The house is big.",
+        "ur": "گھر بڑا ہے۔",
         "ar_plain": "البيت كبير",
         "translit": "al-baytu kabīrun"
       },
@@ -101,86 +70,108 @@
           "ur": "بڑا گھر"
         },
         {
-          "en": "the house is big",
-          "ur": "گھر بڑا ہے"
+          "en": "The house is big.",
+          "ur": "گھر بڑا ہے۔"
         },
         {
           "en": "a big house",
           "ur": "ایک بڑا گھر"
         },
         {
-          "en": "the house is new",
-          "ur": "گھر نیا ہے"
+          "en": "The house is new.",
+          "ur": "گھر نیا ہے۔"
         }
       ],
       "xp_value": 1,
       "correct_index": 1
     },
     {
+      "id": "ch04-l05-ex02",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "الْكِتَابُ الْجَدِيدُ",
+        "en": "the new book",
+        "ur": "نئی کتاب",
+        "ar_plain": "الكتاب الجديد",
+        "translit": "al-kitābu l-jadīdu"
+      },
+      "options": [
+        {
+          "en": "the new book",
+          "ur": "نئی کتاب"
+        },
+        {
+          "en": "The book is new.",
+          "ur": "کتاب نئی ہے۔"
+        },
+        {
+          "en": "a new book",
+          "ur": "ایک نئی کتاب"
+        },
+        {
+          "en": "The book is big.",
+          "ur": "کتاب بڑی ہے۔"
+        }
+      ],
+      "xp_value": 1,
+      "correct_index": 0
+    },
+    {
       "id": "ch04-l05-ex03",
       "type": "TRUE_FALSE",
       "xp_value": 1,
       "statement": {
-        "ar": "الْكِتَابُ الْجَدِيدُ تَرْكِيبٌ وَصْفِيٌّ",
-        "en": "الْكِتَابُ الْجَدِيدُ is a noun phrase, not a complete sentence.",
-        "ur": "الْكِتَابُ الْجَدِيدُ اسمی ترکیب ہے، مکمل جملہ نہیں۔"
+        "en": "الْمَسْجِدُ الْقَرِيبُ is a full sentence.",
+        "ur": "الْمَسْجِدُ الْقَرِيبُ پورا جملہ ہے۔"
       },
-      "correct_answer": true,
-      "explanation_on_wrong": {
-        "en": "Both words carry ال, so they form one definite phrase.",
-        "ur": "دونوں لفظوں پر ال ہے، اس لیے یہ ایک معرفہ ترکیب ہے۔"
-      }
+      "correct_answer": false
     },
     {
       "id": "ch04-l05-ex04",
       "hint": {
-        "en": "The book is new.",
-        "ur": "کتاب نئی ہے۔"
+        "en": "Complete “The man is generous”.",
+        "ur": "”آدمی سخی ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
       "mode": "TAP",
       "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "جَدِيدٌ",
-          "en": "new",
-          "ur": "نئی",
-          "ar_plain": "جديد",
-          "translit": "jadīdun"
+          "ar": "الْكَرِيمُ",
+          "en": "the generous",
+          "ur": "سخی",
+          "ar_plain": "الكريم",
+          "translit": "al-karīmu"
         },
         {
-          "ar": "الْجَدِيدُ",
-          "en": "the new",
-          "ur": "نئی",
-          "ar_plain": "الجديد",
-          "translit": "al-jadīdu"
+          "ar": "قَرِيبٌ",
+          "en": "near",
+          "ur": "قریب",
+          "ar_plain": "قريب",
+          "translit": "qarībun"
         },
         {
-          "ar": "جَدِيدًا",
-          "en": "new",
-          "ur": "نئی",
-          "ar_plain": "جديدا",
-          "translit": "jadīdan"
+          "ar": "الْقَرِيبُ",
+          "en": "the nearby",
+          "ur": "قریبی",
+          "ar_plain": "القريب",
+          "translit": "al-qarību"
         },
         {
-          "ar": "الْكَبِيرُ",
-          "en": "the big",
-          "ur": "بڑی",
-          "ar_plain": "الكبير",
-          "translit": "al-kabīru"
+          "ar": "كَرِيمٌ",
+          "en": "generous",
+          "ur": "سخی",
+          "ar_plain": "كريم",
+          "translit": "karīmun"
         }
       ],
       "xp_value": 1,
-      "sentence_ar": "الْكِتَابُ ___",
+      "sentence_ar": "الرَّجُلُ ___",
       "correct_answer": {
-        "ar": "جَدِيدٌ",
-        "en": "new",
-        "ur": "نئی",
-        "ar_plain": "جديد",
-        "translit": "jadīdun"
-      },
-      "explanation_on_wrong": {
-        "en": "A predicate here is indefinite: جَدِيدٌ.",
-        "ur": "یہاں خبر نکرہ ہوگی: جَدِيدٌ۔"
+        "ar": "كَرِيمٌ",
+        "en": "generous",
+        "ur": "سخی",
+        "ar_plain": "كريم",
+        "translit": "karīmun"
       }
     },
     {
@@ -193,12 +184,12 @@
           "en": "the nearby mosque",
           "ur": "قریبی مسجد",
           "ar_plain": "المسجد القريب",
-          "translit": "al-masjidu al-qarību"
+          "translit": "al-masjidu l-qarību"
         },
         {
           "ar": "الْمَسْجِدُ قَرِيبٌ",
-          "en": "the mosque is near",
-          "ur": "مسجد قریب ہے",
+          "en": "The mosque is near.",
+          "ur": "مسجد قریب ہے۔",
           "ar_plain": "المسجد قريب",
           "translit": "al-masjidu qarībun"
         },
@@ -207,17 +198,17 @@
           "en": "the generous man",
           "ur": "سخی آدمی",
           "ar_plain": "الرجل الكريم",
-          "translit": "ar-rajulu al-karīmu"
+          "translit": "ar-rajulu l-karīmu"
         }
       ],
       "right_column": [
         {
-          "en": "the generous man",
-          "ur": "سخی آدمی"
+          "en": "The mosque is near.",
+          "ur": "مسجد قریب ہے۔"
         },
         {
-          "en": "the mosque is near",
-          "ur": "مسجد قریب ہے"
+          "en": "the generous man",
+          "ur": "سخی آدمی"
         },
         {
           "en": "the nearby mosque",
@@ -231,11 +222,11 @@
         ],
         [
           1,
-          1
+          0
         ],
         [
           2,
-          0
+          1
         ]
       ]
     },
@@ -244,69 +235,74 @@
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "الْبَيْتُ",
-          "en": "the house",
-          "ur": "گھر",
-          "ar_plain": "البيت",
-          "translit": "al-baytu"
+          "ar": "الْجَدِيدُ",
+          "en": "the new",
+          "ur": "نیا",
+          "ar_plain": "الجديد",
+          "translit": "al-jadīdu"
         },
         {
-          "ar": "كَبِيرٌ",
-          "en": "is big",
-          "ur": "بڑا ہے",
-          "ar_plain": "كبير",
-          "translit": "kabīrun"
+          "ar": "كِتَابٌ",
+          "en": "a book",
+          "ur": "ایک کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābun"
         },
         {
-          "ar": "الْكَبِيرُ",
-          "en": "the big",
-          "ur": "بڑا",
-          "ar_plain": "الكبير",
-          "translit": "al-kabīru"
+          "ar": "الْكِتَابُ",
+          "en": "the book",
+          "ur": "کتاب",
+          "ar_plain": "الكتاب",
+          "translit": "al-kitābu"
         },
         {
-          "ar": "بَيْتٌ",
-          "en": "a house",
-          "ur": "ایک گھر",
-          "ar_plain": "بيت",
-          "translit": "baytun"
+          "ar": "جَدِيدٌ",
+          "en": "new",
+          "ur": "نیا",
+          "ar_plain": "جديد",
+          "translit": "jadīdun"
         }
       ],
       "xp_value": 1,
       "correct_order": [
-        0,
-        1
+        2,
+        3
       ],
       "target_translation": {
-        "en": "Build: the house is big",
-        "ur": "بنائیں: گھر بڑا ہے"
-      },
-      "explanation_on_wrong": {
-        "en": "Use الْبَيْتُ + كَبِيرٌ for a complete sentence.",
-        "ur": "مکمل جملے کے لیے الْبَيْتُ + كَبِيرٌ استعمال کریں۔"
+        "en": "The book is new.",
+        "ur": "کتاب نئی ہے۔"
       }
     }
   ],
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
+      "text": {
         "ar": "تَرْكِيبٌ أَمْ جُمْلَةٌ؟",
-        "en": "Phrase or complete sentence?",
-        "ur": "ترکیب یا مکمل جملہ؟"
+        "en": "Phrase or sentence?",
+        "ur": "ترکیب یا جملہ؟",
+        "ar_plain": "تركيب أم جملة",
+        "translit": "tarkībun am jumlatun?"
       },
+      "type": "WORD",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch14-phrase-or-sentence.webp",
       "explanation": {
-        "en": "A definite adjective has ال: الْبَيْتُ الْكَبِيرُ means 'the big house'. Without ال on the second word, الْبَيْتُ كَبِيرٌ means 'the house is big'.",
-        "ur": "معرفہ صفت پر ال آتا ہے: الْبَيْتُ الْكَبِيرُ کا مطلب ’بڑا گھر‘ ہے۔ دوسرے لفظ پر ال نہ ہو تو الْبَيْتُ كَبِيرٌ کا مطلب ’گھر بڑا ہے‘ بنتا ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch14-phrase-or-sentence.webp"
+        "en": "Look at the second word. With ال it is a phrase: “the … house”. With tanween it is a sentence: “the house is …”.",
+        "ur": "دوسرے لفظ کو دیکھیں۔ اس پر ال ہو تو ترکیب ہے۔ تنوین ہو تو پورا جملہ ہے، جس کا ترجمہ ”ہے“ کے ساتھ ہوتا ہے۔"
+      }
     },
     {
+      "text": {
+        "ar": "الْبَيْتُ الْكَبِيرُ / الْبَيْتُ كَبِيرٌ",
+        "en": "the big house / The house is big.",
+        "ur": "بڑا گھر / گھر بڑا ہے۔",
+        "ar_plain": "البيت الكبير / البيت كبير",
+        "translit": "al-baytu l-kabīru / al-baytu kabīrun"
+      },
       "type": "CONTRAST",
       "concept": {
         "ar": "الْبَيْتُ الْكَبِيرُ / الْبَيْتُ كَبِيرٌ",
-        "en": "The big house / The house is big",
-        "ur": "بڑا گھر / گھر بڑا ہے"
+        "en": "the big house / The house is big.",
+        "ur": "بڑا گھر / گھر بڑا ہے۔"
       },
       "examples": [
         {
@@ -314,27 +310,30 @@
           "en": "the big house",
           "ur": "بڑا گھر",
           "ar_plain": "البيت الكبير",
-          "translit": "al-baytu al-kabīru"
+          "translit": "al-baytu l-kabīru"
         },
         {
           "ar": "الْبَيْتُ كَبِيرٌ",
-          "en": "the house is big",
-          "ur": "گھر بڑا ہے",
+          "en": "The house is big.",
+          "ur": "گھر بڑا ہے۔",
           "ar_plain": "البيت كبير",
           "translit": "al-baytu kabīrun"
         }
-      ],
-      "explanation": {
-        "en": "Watch the adjective: الْكَبِيرُ continues the phrase; كَبِيرٌ completes a sentence.",
-        "ur": "صفت کو دیکھیں: الْكَبِيرُ ترکیب کو جاری رکھتا ہے؛ كَبِيرٌ جملہ مکمل کرتا ہے۔"
-      }
+      ]
     },
     {
+      "text": {
+        "ar": "الْكِتَابُ الْجَدِيدُ / الْكِتَابُ جَدِيدٌ",
+        "en": "the new book / The book is new.",
+        "ur": "نئی کتاب / کتاب نئی ہے۔",
+        "ar_plain": "الكتاب الجديد / الكتاب جديد",
+        "translit": "al-kitābu l-jadīdu / al-kitābu jadīdun"
+      },
       "type": "CONTRAST",
       "concept": {
         "ar": "الْكِتَابُ الْجَدِيدُ / الْكِتَابُ جَدِيدٌ",
-        "en": "The new book / The book is new",
-        "ur": "نئی کتاب / کتاب نئی ہے"
+        "en": "the new book / The book is new.",
+        "ur": "نئی کتاب / کتاب نئی ہے۔"
       },
       "examples": [
         {
@@ -342,60 +341,30 @@
           "en": "the new book",
           "ur": "نئی کتاب",
           "ar_plain": "الكتاب الجديد",
-          "translit": "al-kitābu al-jadīdu"
+          "translit": "al-kitābu l-jadīdu"
         },
         {
           "ar": "الْكِتَابُ جَدِيدٌ",
-          "en": "the book is new",
-          "ur": "کتاب نئی ہے",
+          "en": "The book is new.",
+          "ur": "کتاب نئی ہے۔",
           "ar_plain": "الكتاب جديد",
           "translit": "al-kitābu jadīdun"
         }
-      ],
-      "explanation": {
-        "en": "The same difference works with other adjective pairs.",
-        "ur": "یہی فرق دوسری صفتی ترکیبوں میں بھی ہوتا ہے۔"
-      }
+      ]
     },
     {
+      "text": {
+        "ar": "الْمَسْجِدُ الْقَرِيبُ / الْمَسْجِدُ قَرِيبٌ",
+        "en": "the nearby mosque / The mosque is near.",
+        "ur": "قریبی مسجد / مسجد قریب ہے۔",
+        "ar_plain": "المسجد القريب / المسجد قريب",
+        "translit": "al-masjidu l-qarību / al-masjidu qarībun"
+      },
       "type": "CONTRAST",
       "concept": {
-        "ar": "الرَّجُلُ الْكَرِيمُ / الرَّجُلُ كَرِيمٌ",
-        "en": "The generous man / The man is generous",
-        "ur": "سخی آدمی / آدمی سخی ہے"
-      },
-      "examples": [
-        {
-          "ar": "الرَّجُلُ الْكَرِيمُ",
-          "en": "the generous man",
-          "ur": "سخی آدمی",
-          "ar_plain": "الرجل الكريم",
-          "translit": "ar-rajulu al-karīmu"
-        },
-        {
-          "ar": "الرَّجُلُ كَرِيمٌ",
-          "en": "the man is generous",
-          "ur": "آدمی سخی ہے",
-          "ar_plain": "الرجل كريم",
-          "translit": "ar-rajulu karīmun"
-        }
-      ],
-      "explanation": {
-        "en": "Both forms are correct, but they communicate different meanings.",
-        "ur": "دونوں صورتیں درست ہیں، مگر ان کے معنی مختلف ہیں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rajul.webp"
-    },
-    {
-      "body": {
-        "en": "If both words carry ال, read them together as one definite noun phrase. If only the first carries ال, read the second as information about it: a nominal sentence.",
-        "ur": "اگر دونوں لفظوں پر ال ہو تو انہیں ایک معرفہ صفتی ترکیب سمجھیں۔ اگر صرف پہلے لفظ پر ال ہو تو دوسرا لفظ اس کے بارے میں خبر دیتا ہے: یہ جملہ اسمیہ ہے۔"
-      },
-      "type": "GRAMMAR_NOTE",
-      "title": {
-        "ar": "اِخْتِبَارٌ سَرِيعٌ",
-        "en": "A quick reading test",
-        "ur": "فوری پہچان"
+        "ar": "الْمَسْجِدُ الْقَرِيبُ / الْمَسْجِدُ قَرِيبٌ",
+        "en": "the nearby mosque / The mosque is near.",
+        "ur": "قریبی مسجد / مسجد قریب ہے۔"
       },
       "examples": [
         {
@@ -403,16 +372,20 @@
           "en": "the nearby mosque",
           "ur": "قریبی مسجد",
           "ar_plain": "المسجد القريب",
-          "translit": "al-masjidu al-qarību"
+          "translit": "al-masjidu l-qarību"
         },
         {
           "ar": "الْمَسْجِدُ قَرِيبٌ",
-          "en": "the mosque is near",
-          "ur": "مسجد قریب ہے",
+          "en": "The mosque is near.",
+          "ur": "مسجد قریب ہے۔",
           "ar_plain": "المسجد قريب",
           "translit": "al-masjidu qarībun"
         }
-      ]
+      ],
+      "explanation": {
+        "en": "قَرِيب means near.",
+        "ur": "قَرِيب کا مطلب ہے نزدیک۔"
+      }
     }
   ],
   "schema_version": "1.0"

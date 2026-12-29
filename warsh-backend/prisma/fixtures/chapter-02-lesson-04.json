@@ -1,75 +1,237 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 4 — simple nominal sentences with an adjective predicate.",
-    "chapter_order": 2,
-    "lesson_order": 4,
-    "estimated_minutes": 10,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 2,
-      "ayah": 2,
-      "label": "Al-Baqarah 2:2",
       "ar": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ",
       "en": "That is the Book; there is no doubt in it.",
       "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں۔",
+      "ayah": 2,
+      "label": "Al-Baqarah 2:2",
+      "surah": 2,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3"
     },
+    "autoplay": false,
     "noor_intro": {
       "en": "Arabic can say The book is new without a separate word for is: a definite noun comes first, followed by its predicate.",
       "ur": "عربی میں 'ہے' کے الگ لفظ کے بغیر بھی جملہ بنتا ہے: پہلے معرفہ اسم، پھر اس کی خبر آتی ہے۔"
-    },
-    "autoplay": false
+    }
   },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 4 — simple nominal sentences with an adjective predicate.",
+    "xp_reward": 10,
+    "lesson_order": 4,
+    "chapter_order": 2,
+    "estimated_minutes": 10
+  },
+  "close": {
+    "noor_message": {
+      "en": "You can now recognize a simple Arabic nominal sentence. Next, each location word gets its own focused lesson.",
+      "ur": "اب آپ سادہ عربی اسمیہ جملہ پہچان سکتے ہیں۔ اگلے اسباق میں ہر جگہ بتانے والے لفظ کو الگ سیکھیں گے۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ",
+      "en": "That is the Book; there is no doubt in it.",
+      "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں۔",
+      "ayah": 2,
+      "label": "Al-Baqarah 2:2",
+      "surah": 2,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3"
+    },
+    "concept_name": {
+      "ar": "الْكِتَابُ جَدِيدٌ",
+      "en": "الْكِتَابُ جَدِيدٌ — The book is new",
+      "ur": "کتاب نئی ہے"
+    },
+    "noor_explanation": {
+      "en": "A nominal sentence places the definite noun first and its predicate after it. The meaning of ‘is’ is understood.",
+      "ur": "اسمیہ جملے میں معرفہ اسم پہلے اور اس کی خبر بعد میں آتی ہے۔ 'ہے' کا مفہوم سمجھا جاتا ہے۔"
+    },
+    "highlighted_words": [
+      "الْكِتَابُ"
+    ],
+    "highlighted_word_indices": [
+      1
+    ]
+  },
+  "template": "STANDARD",
+  "exercises": [
+    {
+      "id": "ch02-l04-nom-ex01",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "الْكِتَابُ جَدِيدٌ",
+        "en": "The book is new.",
+        "ur": "کتاب نئی ہے۔",
+        "ar_plain": "الكتاب جديد",
+        "translit": "al-kitābu jadīdun"
+      },
+      "options": [
+        {
+          "en": "The book is new.",
+          "ur": "کتاب نئی ہے۔"
+        },
+        {
+          "en": "A new book.",
+          "ur": "ایک نئی کتاب۔"
+        },
+        {
+          "en": "The house is big.",
+          "ur": "گھر بڑا ہے۔"
+        },
+        {
+          "en": "The road is long.",
+          "ur": "راستہ لمبا ہے۔"
+        }
+      ],
+      "xp_value": 1,
+      "correct_index": 0
+    },
+    {
+      "id": "ch02-l04-nom-ex02",
+      "type": "BUILD_SENTENCE",
+      "tiles": [
+        {
+          "ar": "الْكِتَابُ",
+          "en": "the book",
+          "ur": "کتاب",
+          "ar_plain": "الكتاب",
+          "translit": "al-kitābu"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "en": "big",
+          "ur": "بڑا",
+          "ar_plain": "كبير",
+          "translit": "kabīrun"
+        },
+        {
+          "ar": "الْبَيْتُ",
+          "en": "the house",
+          "ur": "گھر",
+          "ar_plain": "البيت",
+          "translit": "al-baytu"
+        },
+        {
+          "ar": "جَدِيدٌ",
+          "en": "new",
+          "ur": "نیا",
+          "ar_plain": "جديد",
+          "translit": "jadīdun"
+        }
+      ],
+      "xp_value": 1,
+      "correct_order": [
+        2,
+        1
+      ],
+      "target_translation": {
+        "en": "The house is big.",
+        "ur": "گھر بڑا ہے۔"
+      }
+    },
+    {
+      "id": "ch02-l04-nom-ex03",
+      "type": "TRUE_FALSE",
+      "xp_value": 1,
+      "statement": {
+        "en": "In الْكِتَابُ جَدِيدٌ, الْكِتَابُ comes first.",
+        "ur": "الْكِتَابُ جَدِيدٌ میں الْكِتَابُ پہلے آتا ہے۔"
+      },
+      "correct_answer": true
+    },
+    {
+      "id": "ch02-l04-nom-ex04",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "الطَّرِيقُ طَوِيلٌ",
+        "en": "The road is long.",
+        "ur": "راستہ لمبا ہے۔",
+        "ar_plain": "الطريق طويل",
+        "translit": "aṭ-ṭarīqu ṭawīlun"
+      },
+      "options": [
+        {
+          "en": "The road is long.",
+          "ur": "راستہ لمبا ہے۔"
+        },
+        {
+          "en": "The road is short.",
+          "ur": "راستہ چھوٹا ہے۔"
+        },
+        {
+          "en": "The house is big.",
+          "ur": "گھر بڑا ہے۔"
+        },
+        {
+          "en": "A long road.",
+          "ur": "ایک لمبا راستہ۔"
+        }
+      ],
+      "xp_value": 1,
+      "correct_index": 0
+    },
+    {
+      "id": "ch02-l04-nom-ex05",
+      "type": "TRUE_FALSE",
+      "xp_value": 1,
+      "statement": {
+        "en": "Arabic needs a separate word for ‘is’ in this pattern.",
+        "ur": "اس ساخت میں عربی کو 'ہے' کے الگ لفظ کی ضرورت ہوتی ہے۔"
+      },
+      "correct_answer": false
+    }
+  ],
   "discover_cards": [
     {
       "type": "CONCEPT",
-      "concept": { "en": "A simple nominal sentence", "ar": "الْجُمْلَةُ الاسْمِيَّةُ", "ur": "اسمیہ جملہ" },
-      "explanation": { "en": "Put a definite noun first and an indefinite predicate after it. الْكِتَابُ جَدِيدٌ means The book is new.", "ur": "پہلے معرفہ اسم اور اس کے بعد نکرہ خبر لائیں۔ الْكِتَابُ جَدِيدٌ کا مطلب ہے: کتاب نئی ہے۔" }
+      "concept": {
+        "ar": "الْجُمْلَةُ الاسْمِيَّةُ",
+        "en": "A simple nominal sentence",
+        "ur": "اسمیہ جملہ"
+      },
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l04-01-nominal-sentence-917b9656fa9203e1.webp",
+      "explanation": {
+        "en": "Put a definite noun first and an indefinite predicate after it. الْكِتَابُ جَدِيدٌ means The book is new.",
+        "ur": "پہلے معرفہ اسم اور اس کے بعد نکرہ خبر لائیں۔ الْكِتَابُ جَدِيدٌ کا مطلب ہے: کتاب نئی ہے۔"
+      }
     },
     {
+      "text": {
+        "ar": "جَدِيدٌ",
+        "en": "new",
+        "ur": "نیا",
+        "ar_plain": "جديد",
+        "translit": "jadīdun"
+      },
       "type": "WORD",
-      "text": { "ar": "جَدِيدٌ", "ar_plain": "جديد", "translit": "jadīdun", "en": "new", "ur": "نیا" },
-      "word_type": "ADJECTIVE",
-      "introduces_vocab": { "ar_plain": "جديد" }
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l04-02-new-448b256774311852.webp",
+      "introduces_vocab": {
+        "ar_plain": "جديد"
+      }
     },
     {
+      "text": {
+        "ar": "الْبَيْتُ كَبِيرٌ",
+        "en": "The house is big.",
+        "ur": "گھر بڑا ہے۔",
+        "ar_plain": "البيت كبير",
+        "translit": "al-baytu kabīrun"
+      },
       "type": "EXAMPLE",
-      "text": { "ar": "الْبَيْتُ كَبِيرٌ", "ar_plain": "البيت كبير", "translit": "al-baytu kabīrun", "en": "The house is big.", "ur": "گھر بڑا ہے۔" }
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l04-03-house-is-big-4ff92b6622765196.webp"
     },
     {
+      "text": {
+        "ar": "الطَّرِيقُ طَوِيلٌ",
+        "en": "The road is long.",
+        "ur": "راستہ لمبا ہے۔",
+        "ar_plain": "الطريق طويل",
+        "translit": "aṭ-ṭarīqu ṭawīlun"
+      },
       "type": "EXAMPLE",
-      "text": { "ar": "الطَّرِيقُ طَوِيلٌ", "ar_plain": "الطريق طويل", "translit": "aṭ-ṭarīqu ṭawīlun", "en": "The road is long.", "ur": "راستہ لمبا ہے۔" }
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l04-04-road-is-long-31fed9ba8bf117bd.webp"
     }
   ],
-  "exercises": [
-    {
-      "id": "ch02-l04-nom-ex01", "type": "TAP_TRANSLATION", "xp_value": 1,
-      "prompt": { "ar": "الْكِتَابُ جَدِيدٌ", "ar_plain": "الكتاب جديد", "translit": "al-kitābu jadīdun", "en": "The book is new.", "ur": "کتاب نئی ہے۔" },
-      "options": [
-        { "en": "The book is new.", "ur": "کتاب نئی ہے۔" }, { "en": "A new book.", "ur": "ایک نئی کتاب۔" }, { "en": "The house is big.", "ur": "گھر بڑا ہے۔" }, { "en": "The road is long.", "ur": "راستہ لمبا ہے۔" }
-      ], "correct_index": 0
-    },
-    {
-      "id": "ch02-l04-nom-ex02", "type": "BUILD_SENTENCE", "xp_value": 1,
-      "target_translation": { "en": "The house is big.", "ur": "گھر بڑا ہے۔" },
-      "tiles": [
-        { "ar": "الْبَيْتُ", "ar_plain": "البيت", "translit": "al-baytu", "en": "the house", "ur": "گھر" },
-        { "ar": "كَبِيرٌ", "ar_plain": "كبير", "translit": "kabīrun", "en": "big", "ur": "بڑا" }
-      ], "correct_order": [0, 1]
-    },
-    { "id": "ch02-l04-nom-ex03", "type": "TRUE_FALSE", "xp_value": 1, "statement": { "en": "In الْكِتَابُ جَدِيدٌ, الْكِتَابُ comes first.", "ur": "الْكِتَابُ جَدِيدٌ میں الْكِتَابُ پہلے آتا ہے۔" }, "correct_answer": true },
-    { "id": "ch02-l04-nom-ex04", "type": "TAP_TRANSLATION", "xp_value": 1, "prompt": { "ar": "الطَّرِيقُ طَوِيلٌ", "ar_plain": "الطريق طويل", "translit": "aṭ-ṭarīqu ṭawīlun", "en": "The road is long.", "ur": "راستہ لمبا ہے۔" }, "options": [ { "en": "The road is long.", "ur": "راستہ لمبا ہے۔" }, { "en": "The road is short.", "ur": "راستہ چھوٹا ہے۔" }, { "en": "The house is big.", "ur": "گھر بڑا ہے۔" }, { "en": "A long road.", "ur": "ایک لمبا راستہ۔" } ], "correct_index": 0 },
-    { "id": "ch02-l04-nom-ex05", "type": "TRUE_FALSE", "xp_value": 1, "statement": { "en": "Arabic needs a separate word for ‘is’ in this pattern.", "ur": "اس ساخت میں عربی کو 'ہے' کے الگ لفظ کی ضرورت ہوتی ہے۔" }, "correct_answer": false }
-  ],
-  "reveal": {
-    "concept_name": { "en": "الْكِتَابُ جَدِيدٌ — The book is new", "ar": "الْكِتَابُ جَدِيدٌ", "ur": "کتاب نئی ہے" },
-    "ayah": { "surah": 2, "ayah": 2, "label": "Al-Baqarah 2:2", "ar": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ", "en": "That is the Book; there is no doubt in it.", "ur": "یہ وہ کتاب ہے جس میں کوئی شک نہیں۔", "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002002.mp3" },
-    "highlighted_word_indices": [1], "highlighted_words": ["الْكِتَابُ"],
-    "noor_explanation": { "en": "A nominal sentence places the definite noun first and its predicate after it. The meaning of ‘is’ is understood.", "ur": "اسمیہ جملے میں معرفہ اسم پہلے اور اس کی خبر بعد میں آتی ہے۔ 'ہے' کا مفہوم سمجھا جاتا ہے۔" }
-  },
-  "close": { "noor_message": { "en": "You can now recognize a simple Arabic nominal sentence. Next, each location word gets its own focused lesson.", "ur": "اب آپ سادہ عربی اسمیہ جملہ پہچان سکتے ہیں۔ اگلے اسباق میں ہر جگہ بتانے والے لفظ کو الگ سیکھیں گے۔" } }
+  "schema_version": "1.0"
 }

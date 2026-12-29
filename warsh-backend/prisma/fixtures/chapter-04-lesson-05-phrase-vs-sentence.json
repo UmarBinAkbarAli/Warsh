@@ -1,13 +1,13 @@
 {
   "hook": {
     "ayah": {
-      "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-      "en": "Guide us to the straight path.",
-      "ur": "ہمیں سیدھے راستے کی ہدایت دے۔",
-      "ayah": 6,
-      "label": "Al-Fatiha 1:6",
-      "surah": 1,
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/001006.mp3"
+      "ar": "بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ",
+      "en": "A good land, and a forgiving Lord.",
+      "ur": "پاکیزہ شہر، اور بخشنے والا رب۔",
+      "ayah": 15,
+      "label": "Saba 34:15",
+      "surah": 34,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/034015.mp3"
     },
     "autoplay": true,
     "noor_intro": {
@@ -30,13 +30,13 @@
   },
   "reveal": {
     "ayah": {
-      "ar": "كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ",
-      "en": "A good word is like a good tree.",
-      "ur": "ایک پاکیزہ بات ایک پاکیزہ درخت کی مثل ہے۔",
-      "ayah": 24,
-      "label": "Ibrahim 14:24",
-      "surah": 14,
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/014024.mp3"
+      "ar": "بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ",
+      "en": "A good land, and a forgiving Lord.",
+      "ur": "پاکیزہ شہر، اور بخشنے والا رب۔",
+      "ayah": 15,
+      "label": "Saba 34:15",
+      "surah": 34,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/034015.mp3"
     },
     "concept_name": {
       "ar": "الصِّفَة فِي الْقُرْآن",
@@ -44,8 +44,8 @@
       "ur": "قرآن میں صفت"
     },
     "noor_explanation": {
-      "en": "كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ — 'A good word is like a good tree.' Allah pairs two feminine nouns — كَلِمَة and شَجَرَة — each with the same feminine adjective طَيِّبَةٌ. If you had written طَيِّبٌ (masculine), the grammar would break. Allah's words are exact. Now so is your reading.",
-      "ur": "كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ — 'ایک پاکیزہ بات ایک پاکیزہ درخت کی مثل ہے'۔ اللہ دو مؤنث اسموں — كَلِمَة اور شَجَرَة — کو ایک ہی مؤنث صفت طَيِّبَةٌ کے ساتھ جوڑتا ہے۔ اگر طَيِّبٌ (مذکر) لکھتے تو گرامر ٹوٹ جاتی۔ اللہ کے الفاظ بالکل درست ہیں۔ اب آپ کی پڑھائی بھی۔"
+      "en": "Two phrases joined by وَ. The first pair has ة on both words. The second pair has it on neither.",
+      "ur": "وَ سے جڑی دو ترکیبیں۔ پہلی میں دونوں لفظوں پر ة ہے۔ دوسری میں کسی پر نہیں۔"
     },
     "highlighted_word_indices": [
       0,
@@ -60,389 +60,283 @@
       "id": "ch04-l06-ex01",
       "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "الْبَيْتُ الْكَبِيرُ",
-        "en": "the big house",
-        "ur": "وہ بڑا گھر",
-        "ar_plain": "البيت الكبير",
-        "translit": "al-baytu al-kabīru"
+        "ar": "رَبٌّ غَفُورٌ",
+        "en": "a forgiving Lord",
+        "ur": "بخشنے والا رب",
+        "ar_plain": "رب غفور",
+        "translit": "rabbun ghafūrun"
       },
       "options": [
         {
-          "en": "the big house",
-          "ur": "بڑا گھر"
+          "en": "a good land",
+          "ur": "پاکیزہ شہر"
         },
         {
-          "en": "a big house",
-          "ur": "ایک بڑا گھر"
+          "en": "a forgiving Lord",
+          "ur": "بخشنے والا رب"
         },
         {
-          "en": "the house is big",
-          "ur": "گھر بڑا ہے"
+          "en": "a generous reward",
+          "ur": "عزت والا اجر"
         },
         {
-          "en": "the new book",
-          "ur": "نئی کتاب"
+          "en": "the great success",
+          "ur": "بڑی کامیابی"
         }
       ],
       "xp_value": 1,
-      "correct_index": 0
+      "correct_index": 1
     },
     {
       "id": "ch04-l06-ex02",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "الْعَمَلُ الصَّالِحُ",
-        "en": "the righteous deed",
-        "ur": "نیک عمل",
-        "ar_plain": "العمل الصالح",
-        "translit": "al-ʿamalu aṣ-ṣāliḥu"
-      },
-      "options": [
+      "type": "MATCHING",
+      "xp_value": 1,
+      "left_column": [
+        {
+          "ar": "قُرْآنٌ مَجِيدٌ",
+          "en": "a glorious Quran",
+          "ur": "بڑی شان والا قرآن",
+          "ar_plain": "قرآن مجيد",
+          "translit": "qurʾānun majīdun"
+        },
+        {
+          "ar": "أَجْرٌ كَرِيمٌ",
+          "en": "a generous reward",
+          "ur": "عزت والا اجر",
+          "ar_plain": "أجر كريم",
+          "translit": "ajrun karīmun"
+        },
+        {
+          "ar": "الْعَمَلُ الصَّالِحُ",
+          "en": "the righteous deed",
+          "ur": "نیک عمل",
+          "ar_plain": "العمل الصالح",
+          "translit": "al-ʿamalu ṣ-ṣāliḥu"
+        }
+      ],
+      "right_column": [
+        {
+          "en": "a generous reward",
+          "ur": "عزت والا اجر"
+        },
         {
           "en": "the righteous deed",
           "ur": "نیک عمل"
         },
         {
-          "en": "the righteous boy",
-          "ur": "نیک لڑکا"
-        },
-        {
-          "en": "a righteous deed",
-          "ur": "ایک نیک عمل"
-        },
-        {
-          "en": "the generous man",
-          "ur": "سخی آدمی"
+          "en": "a glorious Quran",
+          "ur": "بڑی شان والا قرآن"
         }
       ],
-      "xp_value": 1,
-      "correct_index": 0
+      "correct_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
     },
     {
       "id": "ch04-l06-ex03",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "كَلِمَةٌ طَيِّبَةٌ",
-        "en": "a good / pure word",
-        "ur": "ایک اچھی / پاکیزہ بات",
-        "ar_plain": "كلمة طيبة",
-        "translit": "kalimatun ṭayyibatun"
+      "hint": {
+        "en": "Complete “the great success”.",
+        "ur": "”بڑی کامیابی“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
-          "en": "a good / pure word",
-          "ur": "ایک اچھا / خالص لفظ"
+          "ar": "عَظِيمٌ",
+          "en": "great",
+          "ur": "عظیم",
+          "ar_plain": "عظيم",
+          "translit": "ʿaẓīmun"
         },
         {
-          "en": "a good tree",
-          "ur": "ایک اچھا درخت"
+          "ar": "الْعَظِيمَةُ",
+          "en": "the great",
+          "ur": "عظیم",
+          "ar_plain": "العظيمة",
+          "translit": "al-ʿaẓīmatu"
         },
         {
-          "en": "a noble surah",
-          "ur": "ایک عظیم سورہ"
+          "ar": "الْعَظِيمُ",
+          "en": "the great",
+          "ur": "عظیم",
+          "ar_plain": "العظيم",
+          "translit": "al-ʿaẓīmu"
         },
         {
-          "en": "a vast mercy",
-          "ur": "ایک وسیع رحمت"
+          "ar": "عَظِيمَةٌ",
+          "en": "great",
+          "ur": "عظیم",
+          "ar_plain": "عظيمة",
+          "translit": "ʿaẓīmatun"
         }
       ],
       "xp_value": 1,
-      "correct_index": 0
+      "sentence_ar": "الْفَوْزُ ___",
+      "correct_answer": {
+        "ar": "الْعَظِيمُ",
+        "en": "the great",
+        "ur": "عظیم",
+        "ar_plain": "العظيم",
+        "translit": "al-ʿaẓīmu"
+      }
     },
     {
       "id": "ch04-l06-ex04",
       "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "نِعْمَةٌ عَظِيمَةٌ",
-        "en": "a great blessing",
-        "ur": "ایک عظیم نعمت",
-        "ar_plain": "نعمة عظيمة",
-        "translit": "niʿmatun ʿaẓīmatun"
+        "ar": "بَلْدَةٌ طَيِّبَةٌ",
+        "en": "a good land",
+        "ur": "پاکیزہ شہر",
+        "ar_plain": "بلدة طيبة",
+        "translit": "baldatun ṭayyibatun"
       },
       "options": [
         {
-          "en": "a great blessing",
-          "ur": "ایک عظیم نعمت"
+          "ar": "بَلْدَةٌ طَيِّبَةٌ",
+          "en": "بَلْدَةٌ طَيِّبَةٌ",
+          "ur": "بَلْدَةٌ طَيِّبَةٌ"
         },
         {
-          "en": "نِعْمَةٌ عَظِيمٌ",
-          "ur": "نِعْمَةٌ عَظِيمٌ"
+          "ar": "بَلْدَةٌ طَيِّبٌ",
+          "en": "بَلْدَةٌ طَيِّبٌ",
+          "ur": "بَلْدَةٌ طَيِّبٌ"
         },
         {
-          "en": "رَجُلٌ عَظِيمٌ",
-          "ur": "رَجُلٌ عَظِيمٌ"
+          "ar": "كَلِمَةٌ طَيِّبَةٌ",
+          "en": "كَلِمَةٌ طَيِّبَةٌ",
+          "ur": "كَلِمَةٌ طَيِّبَةٌ"
         },
         {
-          "en": "نَبِيٌّ عَظِيمٌ",
-          "ur": "نَبِيٌّ عَظِيمٌ"
+          "ar": "طَيِّبَةٌ بَلْدَةٌ",
+          "en": "طَيِّبَةٌ بَلْدَةٌ",
+          "ur": "طَيِّبَةٌ بَلْدَةٌ"
         }
       ],
       "xp_value": 1,
+      "direction": "en_to_ar",
       "correct_index": 0
     },
     {
       "id": "ch04-l06-ex05",
-      "hint": {
-        "en": "the true religion (a definite noun phrase)",
-        "ur": "سچا دین (معرفہ ترکیب)"
-      },
-      "mode": "TAP",
-      "type": "FILL_BLANK",
-      "options": [
-        {
-          "ar": "الْحَقُّ",
-          "en": "الْحَقُّ",
-          "ur": "الْحَقُّ",
-          "ar_plain": "الحق",
-          "translit": "—"
-        },
-        {
-          "ar": "حَقٌّ",
-          "en": "حَقٌّ",
-          "ur": "حَقٌّ",
-          "ar_plain": "حق",
-          "translit": "—"
-        },
-        {
-          "ar": "حَقًّا",
-          "en": "حَقًّا",
-          "ur": "حَقًّا",
-          "ar_plain": "حقا",
-          "translit": "—"
-        },
-        {
-          "ar": "الْحَقِّ",
-          "en": "الْحَقِّ",
-          "ur": "الْحَقِّ",
-          "ar_plain": "الحق",
-          "translit": "—"
-        }
-      ],
+      "type": "TRUE_FALSE",
       "xp_value": 1,
-      "sentence_ar": "الدِّينُ ___",
-      "correct_answer": {
-        "ar": "الْحَقُّ",
-        "en": "الْحَقُّ",
-        "ur": "الْحَقُّ",
-        "ar_plain": "الحق",
-        "translit": "—"
+      "statement": {
+        "en": "الْعَمَلُ الصَّالِحُ is a phrase, not a full sentence.",
+        "ur": "الْعَمَلُ الصَّالِحُ ترکیب ہے، پورا جملہ نہیں۔"
       },
-      "explanation_on_wrong": {
-        "en": "الدِّينُ is definite (has ال) so its adjective must also be definite: الْحَقُّ. حَقٌّ (with tanween, no ال) would make it a sentence — 'The religion is true.'",
-        "ur": "الدِّينُ معرفہ ہے (ال ہے) اس لیے اس کی صفت بھی معرفہ ہونی چاہیے: الْحَقُّ۔ حَقٌّ (تنوین کے ساتھ، بغیر ال) جملہ بناتا ہے — 'دین سچا ہے'۔"
-      }
+      "correct_answer": true
     },
     {
       "id": "ch04-l06-ex06",
-      "hint": {
-        "en": "a humble prayer (صَلَاة is feminine)",
-        "ur": "خشوع والی نماز (صَلَاة مؤنث ہے)"
-      },
-      "mode": "TAP",
-      "type": "FILL_BLANK",
-      "options": [
-        {
-          "ar": "خَاشِعَةٌ",
-          "en": "خَاشِعَةٌ",
-          "ur": "خَاشِعَةٌ",
-          "ar_plain": "خاشعة",
-          "translit": "—"
-        },
-        {
-          "ar": "خَاشِعٌ",
-          "en": "خَاشِعٌ",
-          "ur": "خَاشِعٌ",
-          "ar_plain": "خاشع",
-          "translit": "—"
-        },
-        {
-          "ar": "خَاشِعًا",
-          "en": "خَاشِعًا",
-          "ur": "خَاشِعًا",
-          "ar_plain": "خاشعا",
-          "translit": "—"
-        },
-        {
-          "ar": "الْخَاشِعَةُ",
-          "en": "الْخَاشِعَةُ",
-          "ur": "الْخَاشِعَةُ",
-          "ar_plain": "الخاشعة",
-          "translit": "—"
-        }
-      ],
-      "xp_value": 1,
-      "sentence_ar": "صَلَاةٌ ___",
-      "correct_answer": {
-        "ar": "خَاشِعَةٌ",
-        "en": "خَاشِعَةٌ",
-        "ur": "خَاشِعَةٌ",
-        "ar_plain": "خاشعة",
-        "translit": "—"
-      },
-      "explanation_on_wrong": {
-        "en": "صَلَاةٌ is feminine (ends in ة) → adjective must be feminine too: خَاشِعَةٌ. The masculine form خَاشِعٌ would be wrong here.",
-        "ur": "صَلَاةٌ مؤنث ہے (ة پر ختم) → صفت بھی مؤنث ہونی چاہیے: خَاشِعَةٌ۔ مذکر خَاشِعٌ یہاں غلط ہوگا۔"
-      }
-    },
-    {
-      "id": "ch04-l06-ex07",
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "الْقَوْلُ",
-          "en": "الْقَوْلُ",
-          "ur": "الْقَوْلُ",
-          "ar_plain": "القول",
-          "translit": "—"
-        },
-        {
           "ar": "الْكَرِيمُ",
-          "en": "الْكَرِيمُ",
-          "ur": "الْكَرِيمُ",
+          "en": "the generous",
+          "ur": "سخی",
           "ar_plain": "الكريم",
-          "translit": "—"
-        },
-        {
-          "ar": "قَوْلٌ",
-          "en": "قَوْلٌ",
-          "ur": "قَوْلٌ",
-          "ar_plain": "قول",
-          "translit": "—"
+          "translit": "al-karīmu"
         },
         {
           "ar": "كَرِيمٌ",
-          "en": "كَرِيمٌ",
-          "ur": "كَرِيمٌ",
+          "en": "generous",
+          "ur": "سخی",
           "ar_plain": "كريم",
-          "translit": "—"
+          "translit": "karīmun"
         },
         {
-          "ar": "الْحَسَنُ",
-          "en": "الْحَسَنُ",
-          "ur": "الْحَسَنُ",
-          "ar_plain": "الحسن",
-          "translit": "—"
+          "ar": "كَرِيمَةٌ",
+          "en": "generous",
+          "ur": "عزت والی",
+          "ar_plain": "كريمة",
+          "translit": "karīmatun"
+        },
+        {
+          "ar": "أَجْرٌ",
+          "en": "a reward",
+          "ur": "اجر",
+          "ar_plain": "أجر",
+          "translit": "ajrun"
         }
       ],
       "xp_value": 1,
       "correct_order": [
-        0,
+        3,
         1
       ],
       "target_translation": {
-        "en": "Build the definite noun phrase: 'the noble word'",
-        "ur": "معرفہ ترکیب بنائیں: 'عزت والی بات'"
-      },
-      "explanation_on_wrong": {
-        "en": "الْقَوْلُ (the word/speech — definite) + الْكَرِيمُ (the noble — also definite). Both carry ال. Together: 'the noble word.' This phrase echoes قَوْلًا كَرِيمًا from Al-Isra 17:23.",
-        "ur": "الْقَوْلُ (بات — معرفہ) + الْكَرِيمُ (عزت والا — بھی معرفہ)۔ دونوں پر ال۔ مل کر: 'عزت والی بات'۔ یہ سورۃ الاسراء 17:23 کے قَوْلًا كَرِيمًا کی گونج ہے۔"
-      }
-    },
-    {
-      "id": "ch04-l06-ex08",
-      "type": "BUILD_SENTENCE",
-      "tiles": [
-        {
-          "ar": "غُرْفَةٌ",
-          "en": "غُرْفَةٌ",
-          "ur": "غُرْفَةٌ",
-          "ar_plain": "غرفة",
-          "translit": "—"
-        },
-        {
-          "ar": "صَغِيرَةٌ",
-          "en": "صَغِيرَةٌ",
-          "ur": "صَغِيرَةٌ",
-          "ar_plain": "صغيرة",
-          "translit": "—"
-        },
-        {
-          "ar": "صَغِيرٌ",
-          "en": "صَغِيرٌ",
-          "ur": "صَغِيرٌ",
-          "ar_plain": "صغير",
-          "translit": "—"
-        },
-        {
-          "ar": "كَبِيرَةٌ",
-          "en": "كَبِيرَةٌ",
-          "ur": "كَبِيرَةٌ",
-          "ar_plain": "كبيرة",
-          "translit": "—"
-        },
-        {
-          "ar": "الْغُرْفَةُ",
-          "en": "الْغُرْفَةُ",
-          "ur": "الْغُرْفَةُ",
-          "ar_plain": "الغرفة",
-          "translit": "—"
-        }
-      ],
-      "xp_value": 1,
-      "correct_order": [
-        0,
-        1
-      ],
-      "target_translation": {
-        "en": "Build: 'a small room' (feminine)",
-        "ur": "جملہ بنائیں: 'ایک چھوٹا کمرہ' (مؤنث)"
-      },
-      "explanation_on_wrong": {
-        "en": "غُرْفَةٌ (a room — feminine, has ة) + صَغِيرَةٌ (small — feminine adjective, also ة). صَغِيرٌ would be wrong because the noun is feminine.",
-        "ur": "غُرْفَةٌ (ایک کمرہ — مؤنث، ة ہے) + صَغِيرَةٌ (چھوٹا — مؤنث صفت، ة بھی)۔ صَغِيرٌ غلط ہوتا کیونکہ اسم مؤنث ہے۔"
+        "en": "a generous reward",
+        "ur": "عزت والا اجر"
       }
     }
   ],
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "ثَلَاثَةُ مَفَاتِيحَ",
-        "en": "Three reading checks",
-        "ur": "پڑھنے کے تین اصول"
+      "text": {
+        "ar": "ثَلَاثَةُ أَسْئِلَةٍ",
+        "en": "Three questions to ask",
+        "ur": "تین سوال",
+        "ar_plain": "ثلاثة أسئلة",
+        "translit": "thalāthatu asʾilatin"
       },
+      "type": "WORD",
       "explanation": {
-        "en": "Ask: Does the adjective follow? Does definiteness match? Does singular gender match? Number and case agreement will be expanded later.",
-        "ur": "پوچھیں: کیا صفت بعد میں ہے؟ کیا معرفہ یا نکرہ ہونا یکساں ہے؟ کیا واحد کی جنس یکساں ہے؟ عدد اور اعراب کی مزید تفصیل بعد میں آئے گی۔"
+        "en": "Does the adjective come second? Do both have ال, or neither? Do both have ة, or neither?",
+        "ur": "کیا صفت بعد میں ہے؟ کیا دونوں پر ال ہے، یا کسی پر نہیں؟ کیا دونوں میں ة ہے، یا کسی میں نہیں؟"
       }
     },
     {
       "text": {
-        "ar": "الصِّرَاطُ الْمُسْتَقِيمُ",
-        "en": "the straight path",
-        "ur": "سیدھا راستہ",
-        "ar_plain": "الصراط المستقيم",
-        "translit": "aṣ-ṣirāṭu al-mustaqīmu"
+        "ar": "قُرْآنٌ مَجِيدٌ",
+        "en": "a glorious Quran",
+        "ur": "بڑی شان والا قرآن",
+        "ar_plain": "قرآن مجيد",
+        "translit": "qurʾānun majīdun"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/alsirat-almustaqim.mp3",
       "explanation": {
-        "en": "الصِّرَاطُ الْمُسْتَقِيمُ — the phrase you ask Allah for in every rakah. الصِّرَاطُ (the path) + الْمُسْتَقِيمُ (the straight). Two ال. One beautiful noun phrase that carries the meaning of a lifetime.",
-        "ur": "الصِّرَاطُ الْمُسْتَقِيمُ — وہ جملہ جو آپ ہر رکعت میں مانگتے ہیں۔ الصِّرَاطُ (راستہ) + الْمُسْتَقِيمُ (سیدھا)۔ دو ال۔ ایک خوبصورت اسمی ترکیب جو پوری زندگی کا مفہوم رکھتی ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "الصراط المستقيم"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/sirat-mustaqim.webp"
+        "en": "Al-Buruj 85:21.",
+        "ur": "البروج 85:21۔"
+      }
     },
     {
       "text": {
-        "ar": "كَلِمَةٌ طَيِّبَةٌ",
-        "en": "a good / pure word",
-        "ur": "ایک اچھی / پاکیزہ بات",
-        "ar_plain": "كلمة طيبة",
-        "translit": "kalimatun ṭayyibatun"
+        "ar": "أَجْرٌ كَرِيمٌ",
+        "en": "a generous reward",
+        "ur": "عزت والا اجر",
+        "ar_plain": "أجر كريم",
+        "translit": "ajrun karīmun"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/kalimah-tayyibah.mp3",
       "explanation": {
-        "en": "From Ibrahim 14:24 — كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ. A good word is like a good tree. Both كَلِمَة and شَجَرَة are feminine — both adjectives take ة.",
-        "ur": "ابراہیم 14:24 سے — كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ۔ اچھی بات پاکیزہ درخت کی مثل ہے۔ كَلِمَة اور شَجَرَة دونوں مؤنث — دونوں صفتوں کو ة ملتی ہے۔"
+        "en": "Al-Hadid 57:11. You know كَرِيمٌ from lesson 1.",
+        "ur": "الحدید 57:11۔ كَرِيمٌ آپ سبق 1 میں سیکھ چکے ہیں۔"
+      }
+    },
+    {
+      "text": {
+        "ar": "الْفَوْزُ الْعَظِيمُ",
+        "en": "the great success",
+        "ur": "بڑی کامیابی",
+        "ar_plain": "الفوز العظيم",
+        "translit": "al-fawzu l-ʿaẓīmu"
       },
-      "introduces_vocab": {
-        "ar_plain": "كلمة طيبة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kalima.webp"
+      "type": "WORD",
+      "explanation": {
+        "en": "At-Tawbah 9:72. The Quran uses this phrase many times.",
+        "ur": "التوبہ 9:72۔ قرآن میں یہ الفاظ کئی بار آئے ہیں۔"
+      }
     },
     {
       "text": {
@@ -450,13 +344,13 @@
         "en": "the righteous deed",
         "ur": "نیک عمل",
         "ar_plain": "العمل الصالح",
-        "translit": "al-ʿamalu aṣ-ṣāliḥu"
+        "translit": "al-ʿamalu ṣ-ṣāliḥu"
       },
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/alamal-alsalih.mp3",
       "explanation": {
-        "en": "الْعَمَلُ الصَّالِحُ appears dozens of times in the Quran — often as الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ. You now know the grammatical core of this famous phrase.",
-        "ur": "الْعَمَلُ الصَّالِحُ قرآن میں درجنوں مرتبہ آتا ہے — اکثر الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ کی صورت میں۔ آپ اب اس مشہور جملے کی گرامر جانتے ہیں۔"
+        "en": "Fatir 35:10.",
+        "ur": "فاطر 35:10۔"
       },
       "introduces_vocab": {
         "ar_plain": "العمل الصالح"
@@ -464,95 +358,31 @@
     },
     {
       "text": {
-        "ar": "نِعْمَةٌ عَظِيمَةٌ",
-        "en": "a great blessing",
-        "ur": "ایک عظیم نعمت",
-        "ar_plain": "نعمة عظيمة",
-        "translit": "niʿmatun ʿaẓīmatun"
+        "ar": "بَلْدَةٌ طَيِّبَةٌ",
+        "en": "a good land",
+        "ur": "پاکیزہ شہر",
+        "ar_plain": "بلدة طيبة",
+        "translit": "baldatun ṭayyibatun"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/nimah-azimah.mp3",
-      "introduces_vocab": {
-        "ar_plain": "نعمة عظيمة"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/nima.webp"
-    },
-    {
-      "text": {
-        "ar": "نَبِيٌّ عَظِيمٌ",
-        "en": "a great prophet",
-        "ur": "ایک عظیم نبی",
-        "ar_plain": "نبي عظيم",
-        "translit": "nabiyyun ʿaẓīmun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/nabi-azim.mp3",
-      "introduces_vocab": {
-        "ar_plain": "نبي عظيم"
+      "explanation": {
+        "en": "Saba 34:15. بَلْدَةٌ has ة, so the adjective does too.",
+        "ur": "سبأ 34:15۔ بَلْدَةٌ میں ة ہے، اس لیے صفت میں بھی ہے۔"
       }
     },
     {
       "text": {
-        "ar": "دِينٌ حَقٌّ",
-        "en": "a true religion",
-        "ur": "ایک سچا دین",
-        "ar_plain": "دين حق",
-        "translit": "dīnun ḥaqqun"
+        "ar": "رَبٌّ غَفُورٌ",
+        "en": "a forgiving Lord",
+        "ur": "بخشنے والا رب",
+        "ar_plain": "رب غفور",
+        "translit": "rabbun ghafūrun"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/deen-haqq.mp3",
-      "introduces_vocab": {
-        "ar_plain": "دين حق"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch19-my-religion.webp"
-    },
-    {
-      "text": {
-        "ar": "عِلْمٌ نَافِعٌ",
-        "en": "beneficial knowledge",
-        "ur": "فائدہ مند علم",
-        "ar_plain": "علم نافع",
-        "translit": "ʿilmun nāfiʿun"
-      },
-      "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ilm-nafi.mp3",
       "explanation": {
-        "en": "عِلْمٌ نَافِعٌ — 'beneficial knowledge.' The Prophet ﷺ used to supplicate: اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا. You have already seen this phrase without knowing the grammar.",
-        "ur": "عِلْمٌ نَافِعٌ — 'مفید علم'۔ نبی ﷺ دعا کرتے تھے: اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا۔ آپ یہ جملہ پہلے سے جانتے ہیں۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "علم نافع"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ilm.webp"
-    },
-    {
-      "body": {
-        "en": "This chapter teaches singular adjective foundations. Plural agreement and fuller case patterns remain in later chapters.",
-        "ur": "یہ باب واحد صفت کی بنیاد سکھاتا ہے۔ جمع کی مطابقت اور اعراب کے مزید نمونے بعد کے ابواب میں آئیں گے۔"
-      },
-      "type": "GRAMMAR_NOTE",
-      "title": {
-        "ar": "حُدُودُ هٰذَا الْبَابِ",
-        "en": "Scope of this chapter",
-        "ur": "اس باب کی حد"
-      },
-      "examples": [
-        {
-          "ar": "الصِّرَاطُ الْمُسْتَقِيمُ",
-          "en": "the straight path",
-          "ur": "سیدھا راستہ",
-          "ar_plain": "الصراط المستقيم",
-          "translit": "aṣ-ṣirāṭu al-mustaqīmu"
-        },
-        {
-          "ar": "كَلِمَةٌ طَيِّبَةٌ",
-          "en": "a good word",
-          "ur": "پاکیزہ بات",
-          "ar_plain": "كلمة طيبة",
-          "translit": "kalimatun ṭayyibatun"
-        }
-      ],
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/sirat-mustaqim.webp"
+        "en": "Saba 34:15, right after بَلْدَةٌ طَيِّبَةٌ.",
+        "ur": "سبأ 34:15 میں بَلْدَةٌ طَيِّبَةٌ کے فوراً بعد۔"
+      }
     }
   ],
   "schema_version": "1.0"
