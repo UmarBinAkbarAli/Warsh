@@ -223,15 +223,16 @@ export async function setupNotificationSchedules(
 
   let risk;
   if (!skipToday && prefs.streakRiskEnabled && currentStreak >= 3) {
-    const daysToGoal = streakGoalDays ? streakGoalDays - currentStreak : 0;
-    const streakRiskBody =
-      streakGoalDays && daysToGoal > 0
-        ? t(daysToGoal === 1 ? "notifications.streakBodyGoalOne" : "notifications.streakBodyGoal", {
-            left: daysToGoal,
-            goal: streakGoalDays,
-          })
-        : t("notifications.streakBody");
-    risk = { title: t("notifications.streakTitle", { count: currentStreak }), body: streakRiskBody };
+    const left = streakGoalDays ? streakGoalDays - currentStreak : 0;
+    if (streakGoalDays && left > 0) {
+      const one = left === 1 ? "One" : "";
+      risk = {
+        title: t(`notifications.goalTitle${one}`, { left, goal: streakGoalDays }),
+        body: t(`notifications.goalBody${one}`, { next: left - 1 }),
+      };
+    } else {
+      risk = { title: t("notifications.streakTitle", { next: currentStreak + 1 }), body: t("notifications.streakBody") };
+    }
   }
   await scheduleDailyReminders(
     Notifications,
@@ -383,7 +384,7 @@ export async function initReminders(): Promise<void> {
   }
 }
 
-export async function fireMilestoneNotification(milestoneTitle: string): Promise<void> {
+export async function fireMilestoneNotification(milestoneKey: string, arabicTitle: string): Promise<void> {
   const Notifications = await getNotifications();
   if (!Notifications) return;
 
@@ -394,9 +395,13 @@ export async function fireMilestoneNotification(milestoneTitle: string): Promise
   const { default: storage } = await import("@react-native-async-storage/async-storage");
   const raw = await storage.getItem(SETTINGS_PREFS_KEY);
   if (raw && JSON.parse(raw).milestoneEnabled === false) return;
+  // What was achieved in plain words; a milestone this version does not know
+  // yet falls back to its Arabic name.
+  const meaningKey = `milestones.meaning.${milestoneKey}`;
+  const meaning = t(meaningKey);
   await Notifications.scheduleNotificationAsync({
     content: {
-      title: t("notifications.milestoneTitle", { title: milestoneTitle }),
+      title: meaning === meaningKey ? arabicTitle : meaning,
       body: t("notifications.milestoneBody"),
       data: { screen: "milestones" },
       sound: false,

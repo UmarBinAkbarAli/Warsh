@@ -9,10 +9,11 @@ import { AnswerContours, AnswerProgressFill, AnswerRise, AnsweredWord } from "@c
 import { useAnswerMotion } from "@components/answer/answerMotion";
 import { AnswerOptions, type AnswerTone } from "@components/answer/AnswerOptions";
 import { ArabicText } from "@components/ArabicText";
+import { LessonCompleteCard } from "@components/celebration/LessonCompleteCard";
+import { StreakStep } from "@components/celebration/StreakStep";
 import { BrandButton } from "@components/BrandButton";
 import { PlayButton } from "@components/PlayButton";
 import { ShadowRepeatExercise } from "@components/ShadowRepeatExercise";
-import { StreakWeekRow } from "@components/StreakWeekRow";
 import { getConversationLab, LabCanDoCard, LabIntroScreen, LabListenAndPhrases, LabSpeakAndMission } from "@components/ConversationLab";
 import { Animation, Colors, Fonts, FontSizes, LineHeights, Radii, Spacing, WarshAlpha, WarshPalette, desktopFontSize, desktopLineHeight } from "../../../../constants/theme";
 import AsyncStorage from "@react-native-async-storage/async-storage";
@@ -881,7 +882,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         // once the daily goal is met.
         enableReminders({ ask: true, goalMet: dailyGoalMet }).catch(() => {});
         for (const achievement of achievements as { key: string; title: string; xpReward: number }[]) {
-          fireMilestoneNotification(achievement.title).catch(() => {});
+          fireMilestoneNotification(achievement.key, achievement.title).catch(() => {});
           trackMilestoneUnlocked(achievement.key ?? "", achievement.title, achievement.xpReward ?? 0);
         }
       } catch (err: any) {
@@ -953,6 +954,16 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
       }),
     [swipeX, windowWidth],
   );
+
+  // Each step plays its animation once; going back shows it finished.
+  const closeStepsSeen = useRef(new Set<number>());
+  useEffect(() => {
+    if (currentBeat !== 5) return;
+    const seen = closeStepsSeen.current;
+    return () => {
+      seen.add(closeStep);
+    };
+  }, [currentBeat, closeStep]);
 
   // Hardware back inside the lesson-complete steps returns to the previous step.
   useEffect(() => {
@@ -2239,52 +2250,26 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         {renderStepDots(index, total)}
         {error ? <Text style={styles.errorText}>{error}</Text> : null}
 
-        <View style={styles.celebrateCard}>
-          <View style={styles.completionCornerTop} />
-          <View style={styles.completionCornerBottom} />
-          <View style={styles.celebrateRingOuter}>
-            <View style={styles.celebrateRingInner}>
-              <Icon name="checkmark" size={44} color={WarshPalette.parchment} />
-            </View>
-          </View>
-          <Text style={styles.celebrateTitle} accessibilityRole="header">
-            {lab ? t("lab.completeTitle") : t("player.lessonComplete")}
-          </Text>
-          <ArabicText size="md" style={styles.celebrateArabic}>بَارَكَ اللَّهُ فِيكَ</ArabicText>
-          <Text style={styles.celebrateArabicMeaning}>{t("player.blessingMeaning")}</Text>
-
-          {/* Without a server result these would be guesses (+10, 1 day). */}
-          {!error && completionResult ? (
-            <View style={styles.celebrateMetrics}>
-              <View style={styles.celebrateMetric}>
-                <Text style={styles.celebrateMetricValue}>+{earnedPoints}</Text>
-                <Text style={styles.celebrateMetricLabel}>{t("player.completionPoints")}</Text>
-              </View>
-              <View style={styles.celebrateMetric}>
-                <Text style={styles.celebrateMetricValue}>{wordsLearned > 0 ? wordsLearned : practiceCount}</Text>
-                <Text style={styles.celebrateMetricLabel}>
-                  {wordsLearned > 0 ? t("player.completionWords") : t("player.completionPractice")}
-                </Text>
-              </View>
-              <View style={styles.celebrateMetric}>
-                <Text style={styles.celebrateMetricValue}>{showLessonsToday ? lessonsToday : streak}</Text>
-                <Text style={styles.celebrateMetricLabel}>
-                  {showLessonsToday ? t("player.completionLessonsToday") : t("player.completionStreak")}
-                </Text>
-              </View>
-            </View>
-          ) : null}
-
-          {completionResult?.chapterJustCompleted ? (
-            <Text style={styles.chapterUnlockedBadge}>{t("player.nextChapterUnlocked")}</Text>
-          ) : null}
-          {completionResult && !completionResult.streakCelebration ? (
-            <View style={styles.streakSafeRow}>
-              <Icon name="flame-outline" size={14} color={WarshPalette.gold} />
-              <Text style={styles.streakSafeText}>{t("player.streakAlreadySafe")}</Text>
-            </View>
-          ) : null}
-        </View>
+        <LessonCompleteCard
+          title={lab ? t("lab.completeTitle") : t("player.lessonComplete")}
+          meaning={t("player.blessingMeaning")}
+          saved={Boolean(completionResult || error)}
+          instant={closeStepsSeen.current.has(index)}
+          // Without a server result these would be guesses (+10, 1 day).
+          stats={!error && completionResult ? [
+            { value: earnedPoints, label: t("player.completionPoints"), prefix: "+" },
+            {
+              value: wordsLearned > 0 ? wordsLearned : practiceCount,
+              label: wordsLearned > 0 ? t("player.completionWords") : t("player.completionPractice"),
+            },
+            {
+              value: showLessonsToday ? lessonsToday : streak,
+              label: showLessonsToday ? t("player.completionLessonsToday") : t("player.completionStreak"),
+            },
+          ] : []}
+          badge={completionResult?.chapterJustCompleted ? t("player.nextChapterUnlocked") : null}
+          note={completionResult && !completionResult.streakCelebration ? t("player.streakAlreadySafe") : null}
+        />
 
         {lab ? <LabCanDoCard content={c} language={language} /> : null}
         {isSpoken && !lab && phrasesLearned > 0 ? (
@@ -2354,29 +2339,7 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         showsVerticalScrollIndicator={false}
       >
         {renderStepDots(index, total)}
-        <View style={styles.streakStepBody}>
-          <View style={styles.streakFlameCircle}>
-            <Icon name="flame-outline" size={56} color={WarshPalette.gold} />
-          </View>
-          <Text style={styles.streakStepNumber}>{streak}</Text>
-          <Text style={styles.streakStepLabel} accessibilityRole="header">{t("player.completionStreak")}</Text>
-          <Text style={styles.streakStepText}>{t("player.streakStepBody", { next: streak + 1 })}</Text>
-
-          <View style={styles.streakStepWeek}>
-            <StreakWeekRow streak={streak} lastActiveDate={new Date()} showUpcoming />
-          </View>
-          <View style={styles.streakLegend}>
-            <View style={styles.streakLegendItem}>
-              <View style={styles.streakLegendDone} />
-              <Text style={styles.streakLegendText}>{t("player.streakLegendDone")}</Text>
-            </View>
-            <View style={styles.streakLegendItem}>
-              <View style={styles.streakLegendUpcoming} />
-              <Text style={styles.streakLegendText}>{t("player.streakLegendUpcoming")}</Text>
-            </View>
-          </View>
-          {streak < 7 ? <Text style={styles.streakFreezeHint}>{t("player.streakFreezeHint")}</Text> : null}
-        </View>
+        <StreakStep streak={streak} instant={closeStepsSeen.current.has(index)} />
       </ScrollView>
     );
   }
@@ -3968,96 +3931,6 @@ const styles = StyleSheet.create({
     width: 22,
     backgroundColor: WarshPalette.navy,
   },
-  celebrateCard: {
-    flexGrow: 1,
-    alignItems: "center",
-    justifyContent: "center",
-    overflow: "hidden",
-    borderRadius: Radii.xl,
-    paddingHorizontal: 20,
-    paddingVertical: 36,
-    backgroundColor: WarshPalette.navy,
-  },
-  celebrateRingOuter: {
-    width: 132,
-    height: 132,
-    borderRadius: 66,
-    borderWidth: 1,
-    borderColor: WarshAlpha.goldBorder,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  celebrateRingInner: {
-    width: 96,
-    height: 96,
-    borderRadius: 48,
-    borderWidth: 1.5,
-    borderColor: WarshPalette.gold,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: WarshPalette.navyDeep,
-  },
-  celebrateTitle: {
-    marginTop: 24,
-    color: WarshPalette.white,
-    fontFamily: Fonts.bold,
-    fontSize: desktopFontSize(28),
-    lineHeight: desktopLineHeight(34, 28),
-    textAlign: "center",
-  },
-  celebrateArabic: {
-    marginTop: 8,
-    color: WarshPalette.parchment,
-    fontSize: desktopFontSize(26, "display"),
-    lineHeight: desktopLineHeight(40, 26, "display"),
-    textAlign: "center",
-  },
-  celebrateArabicMeaning: {
-    color: WarshAlpha.onNavyMuted,
-    fontFamily: Fonts.regular,
-    fontSize: desktopFontSize(14),
-    lineHeight: desktopLineHeight(20, 14),
-    textAlign: "center",
-  },
-  celebrateMetrics: {
-    alignSelf: "stretch",
-    flexDirection: "row",
-    gap: 8,
-    marginTop: 32,
-  },
-  celebrateMetric: {
-    flex: 1,
-    alignItems: "center",
-    borderRadius: 14,
-    paddingHorizontal: 6,
-    paddingVertical: 14,
-    backgroundColor: WarshAlpha.onNavySurfaceFaint,
-  },
-  celebrateMetricValue: {
-    color: WarshPalette.parchment,
-    fontFamily: Fonts.bold,
-    fontSize: desktopFontSize(24),
-    lineHeight: desktopLineHeight(30, 24),
-  },
-  celebrateMetricLabel: {
-    color: WarshAlpha.onNavyMuted,
-    fontFamily: Fonts.regular,
-    fontSize: desktopFontSize(12),
-    lineHeight: desktopLineHeight(16, 12),
-    textAlign: "center",
-  },
-  streakSafeRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 6,
-    marginTop: 18,
-  },
-  streakSafeText: {
-    color: WarshAlpha.onNavyMuted,
-    fontFamily: Fonts.regular,
-    fontSize: desktopFontSize(13),
-    lineHeight: desktopLineHeight(18, 13),
-  },
   stepTitle: {
     color: WarshPalette.ink,
     fontFamily: Fonts.bold,
@@ -4129,93 +4002,6 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
     backgroundColor: WarshPalette.correctBg,
   },
-  streakStepBody: {
-    flexGrow: 1,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  streakFlameCircle: {
-    width: 112,
-    height: 112,
-    borderRadius: 56,
-    borderWidth: 1,
-    borderColor: WarshPalette.cream,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: WarshPalette.parchmentSoft,
-  },
-  streakStepNumber: {
-    marginTop: 16,
-    color: WarshPalette.ink,
-    fontFamily: Fonts.bold,
-    fontSize: desktopFontSize(64),
-    lineHeight: desktopLineHeight(72, 64),
-    fontVariant: ["tabular-nums"],
-  },
-  streakStepLabel: {
-    color: WarshPalette.ink,
-    fontFamily: Fonts.semiBold,
-    fontSize: desktopFontSize(20),
-    lineHeight: desktopLineHeight(26, 20),
-  },
-  streakStepText: {
-    maxWidth: 300,
-    marginTop: 8,
-    color: WarshPalette.bodyBrown,
-    fontFamily: Fonts.regular,
-    fontSize: desktopFontSize(15),
-    lineHeight: desktopLineHeight(22, 15),
-    textAlign: "center",
-  },
-  streakStepWeek: {
-    alignSelf: "stretch",
-    marginTop: 28,
-    borderWidth: StyleSheet.hairlineWidth,
-    borderColor: WarshPalette.parchmentCardBorder,
-    borderRadius: 16,
-    paddingHorizontal: 10,
-    paddingVertical: 14,
-    backgroundColor: WarshPalette.white,
-  },
-  streakLegend: {
-    flexDirection: "row",
-    justifyContent: "center",
-    gap: 16,
-    marginTop: 10,
-  },
-  streakLegendItem: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 6,
-  },
-  streakLegendDone: {
-    width: 10,
-    height: 10,
-    borderRadius: 5,
-    backgroundColor: WarshPalette.navy,
-  },
-  streakLegendUpcoming: {
-    width: 10,
-    height: 10,
-    borderRadius: 5,
-    borderWidth: 1.5,
-    borderStyle: "dashed",
-    borderColor: WarshPalette.goldDeep,
-  },
-  streakLegendText: {
-    color: WarshPalette.subtleBrown,
-    fontFamily: Fonts.regular,
-    fontSize: desktopFontSize(12),
-    lineHeight: desktopLineHeight(16, 12),
-  },
-  streakFreezeHint: {
-    marginTop: 18,
-    color: WarshPalette.sageDeep,
-    fontFamily: Fonts.regular,
-    fontSize: desktopFontSize(13),
-    lineHeight: desktopLineHeight(18, 13),
-    textAlign: "center",
-  },
   closeScreen: {
     backgroundColor: WarshPalette.creamBg,
   },
@@ -4263,28 +4049,6 @@ const styles = StyleSheet.create({
   retryRecapCard: {
     borderColor: WarshPalette.wrongBorderSoft,
     backgroundColor: WarshPalette.wrongBg,
-  },
-  completionCornerTop: {
-    position: "absolute",
-    top: 12,
-    left: 12,
-    width: 32,
-    height: 32,
-    borderTopWidth: 1,
-    borderLeftWidth: 1,
-    borderColor: WarshPalette.gold,
-    borderTopLeftRadius: 6,
-  },
-  completionCornerBottom: {
-    position: "absolute",
-    right: 12,
-    bottom: 12,
-    width: 32,
-    height: 32,
-    borderRightWidth: 1,
-    borderBottomWidth: 1,
-    borderColor: WarshPalette.gold,
-    borderBottomRightRadius: 6,
   },
   completionKicker: {
     color: WarshPalette.parchment,
@@ -4576,17 +4340,6 @@ const styles = StyleSheet.create({
   },
   verbPatternNameAr: {
     color: WarshPalette.bodyBrown,
-  },
-  chapterUnlockedBadge: {
-    marginTop: 8,
-    paddingHorizontal: 12,
-    paddingVertical: 4,
-    borderRadius: Radii.full,
-    backgroundColor: WarshPalette.sage,
-    color: WarshPalette.creamBg,
-    fontFamily: Fonts.bold,
-    fontSize: desktopFontSize(12),
-    overflow: "hidden",
   },
   verbPatternContinueButton: {
     alignSelf: "stretch",
