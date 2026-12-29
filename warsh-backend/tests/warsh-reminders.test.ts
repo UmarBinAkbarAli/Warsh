@@ -169,6 +169,16 @@ test("Android reminder reconciliation, consent and study-day boundaries", async 
     assert.equal(alarms.get("warsh-daily-reminder-2026-12-18").content.title,"notifications.dailyTitle:Amina");
     assert.ok(alarms.has("warsh-word-of-day-2026-12-18"));
 
+    // Once the saved words have run out, the general reminder comes back.
+    const before=h.now;
+    h.now+=9*86400000;
+    for(const id of [...alarms.keys()]) if(id.startsWith("warsh-word-of-day")) alarms.delete(id);
+    await refresh();
+    assert.deepEqual([...alarms.keys()].filter(id=>id.startsWith("warsh-word-of-day")),["warsh-word-of-day"]);
+    await refresh();
+    assert.ok(alarms.has("warsh-word-of-day"));
+    h.now=before;
+
     // A milestone is announced only to a learner who leaves before seeing it.
     const award={key:"streak_7",title:"أُسْبُوع",xpReward:50};
     const settle=()=>new Promise(resolve=>setTimeout(resolve,20));

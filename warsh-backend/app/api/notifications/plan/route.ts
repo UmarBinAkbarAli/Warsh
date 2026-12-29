@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "../../../../lib/prisma";
 import { getUserIdFromRequest } from "../../../../lib/auth";
 import { getUserCourseState } from "../../../../lib/course";
-import { PLAN_DAYS, lessonWord, wordDayIndex, wordForDay } from "../../../../lib/notificationPlan";
+import { PLAN_DAYS, lessonWord, nextLesson, wordDayIndex, wordForDay } from "../../../../lib/notificationPlan";
 
 export const dynamic = "force-dynamic";
 
@@ -19,14 +19,7 @@ export async function GET(request: Request) {
     }),
   ]);
 
-  // The same lesson the Learn tab offers next.
-  const chapter = course.chapters.find(({ id }) => {
-    const state = course.chapterStateById.get(id);
-    return !state?.isLocked && !state?.isCompleted && !state?.isSkippedByPlacement;
-  });
-  const next = chapter?.lessons.find(
-    ({ id }) => !course.completedLessonIds.has(id) && !course.skippedLessonIds.has(id),
-  );
+  const next = nextLesson(course);
   const lesson = next
     ? await prisma.lesson.findUnique({ where: { id: next.id }, select: { content: true } })
     : null;
