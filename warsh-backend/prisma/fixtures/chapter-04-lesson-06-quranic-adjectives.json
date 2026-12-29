@@ -25,7 +25,7 @@
   "close": {
     "noor_message": {
       "en": "Review complete. You can distinguish adjective order, definiteness, phrase versus sentence, and feminine singular agreement.",
-      "ur": "مراجعہ مکمل۔ اب آپ صفت کی ترتیب، معرفہ و نکرہ، ترکیب و جملہ، اور واحد مؤنث کی مطابقت میں فرق کر سکتے ہیں۔"
+      "ur": "دہرائی مکمل۔ اب آپ صفت کی ترتیب، معرفہ و نکرہ، ترکیب و جملہ، اور واحد مؤنث کی مطابقت میں فرق کر سکتے ہیں۔"
     }
   },
   "reveal": {
@@ -41,7 +41,7 @@
     "concept_name": {
       "ar": "الصِّرَاطَ الْمُسْتَقِيمَ — تَحْلِيل كَامِل",
       "en": "الصِّرَاطَ الْمُسْتَقِيمَ — beginner analysis",
-      "ur": "الصِّرَاطَ الْمُسْتَقِيمَ — مکمل پارسنگ"
+      "ur": "الصِّرَاطَ الْمُسْتَقِيمَ — مکمل تجزیہ"
     },
     "noor_explanation": {
       "en": "الصِّرَاطَ الْمُسْتَقِيمَ contains a definite masculine noun followed by its definite masculine adjective. You can now identify its order, definiteness, and singular gender agreement.",
@@ -62,164 +62,154 @@
         "en": "the straight path",
         "ur": "سیدھا راستہ",
         "ar_plain": "الصراط المستقيم",
-        "translit": "aṣ-ṣirāṭu al-mustaqīmu"
+        "translit": "aṣ-ṣirāṭu l-mustaqīmu"
       },
       "options": [
-        {
-          "en": "the straight path",
-          "ur": "سیدھا راستہ"
-        },
         {
           "en": "a straight path",
           "ur": "ایک سیدھا راستہ"
         },
         {
-          "en": "the path is straight",
-          "ur": "راستہ سیدھا ہے"
+          "en": "The path is straight.",
+          "ur": "راستہ سیدھا ہے۔"
         },
         {
           "en": "the nearby mosque",
           "ur": "قریبی مسجد"
+        },
+        {
+          "en": "the straight path",
+          "ur": "(وہ) سیدھا راستہ"
         }
       ],
-      "xp_value": 5,
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/alsirat-almustaqim.mp3",
-      "correct_index": 0
+      "xp_value": 1,
+      "correct_index": 3
     },
     {
       "id": "ch04-l04-ex02",
       "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "كَلِمَةٌ طَيِّبَةٌ",
-        "en": "a good word",
-        "ur": "ایک اچھا لفظ",
-        "ar_plain": "كلمة طيبة",
-        "translit": "kalimatun ṭayyibatun"
+        "ar": "الْمَسْجِدُ قَرِيبٌ",
+        "en": "The mosque is near.",
+        "ur": "مسجد قریب ہے۔",
+        "ar_plain": "المسجد قريب",
+        "translit": "al-masjidu qarībun"
       },
       "options": [
         {
-          "en": "a good tree",
-          "ur": "ایک اچھا درخت"
+          "en": "The mosque is near.",
+          "ur": "مسجد قریب ہے۔"
         },
         {
-          "en": "a righteous woman",
-          "ur": "ایک نیک عورت"
+          "en": "the nearby mosque",
+          "ur": "قریبی مسجد"
         },
         {
-          "en": "a good word",
-          "ur": "ایک اچھی بات"
+          "en": "The mosque is big.",
+          "ur": "مسجد بڑی ہے۔"
         },
         {
-          "en": "a vast mercy",
-          "ur": "ایک وسیع رحمت"
+          "en": "a nearby mosque",
+          "ur": "ایک قریبی مسجد"
         }
       ],
-      "xp_value": 5,
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/kalimah-tayyibah.mp3",
-      "correct_index": 2
+      "xp_value": 1,
+      "correct_index": 0
     },
     {
       "id": "ch04-l04-ex03",
       "hint": {
-        "en": "'A beautiful city' — مَدِينَة is feminine. Choose the correct adjective form.",
-        "ur": "'ایک خوبصورت شہر' — مَدِينَة مؤنث ہے۔ درست صفت منتخب کریں۔"
+        "en": "Complete “a beautiful city”.",
+        "ur": "”ایک خوبصورت شہر“ کے لیے خالی جگہ پُر کریں۔"
       },
       "mode": "TAP",
       "type": "FILL_BLANK",
       "options": [
         {
           "ar": "جَمِيلٌ",
-          "en": "beautiful (masc)",
-          "ur": "خوبصورت (مذکر)",
+          "en": "beautiful",
+          "ur": "خوبصورت",
           "ar_plain": "جميل",
           "translit": "jamīlun"
         },
         {
           "ar": "جَمِيلَةٌ",
-          "en": "beautiful (fem)",
-          "ur": "خوبصورت (مؤنث)",
+          "en": "beautiful",
+          "ur": "خوبصورت",
           "ar_plain": "جميلة",
           "translit": "jamīlatun"
         },
         {
           "ar": "الْجَمِيلَةُ",
-          "en": "the beautiful (def. fem)",
-          "ur": "خوبصورت (معرفہ مؤنث)",
+          "en": "the beautiful",
+          "ur": "خوبصورت",
           "ar_plain": "الجميلة",
           "translit": "al-jamīlatu"
         },
         {
-          "ar": "جَمِيلًا",
-          "en": "beautiful (acc.)",
-          "ur": "خوبصورت (منصوب)",
-          "ar_plain": "جميلا",
-          "translit": "jamīlan"
+          "ar": "كَبِيرَةٌ",
+          "en": "big",
+          "ur": "بڑی",
+          "ar_plain": "كبيرة",
+          "translit": "kabīratun"
         }
       ],
-      "xp_value": 5,
+      "xp_value": 1,
       "sentence_ar": "مَدِينَةٌ ___",
       "correct_answer": {
         "ar": "جَمِيلَةٌ",
-        "en": "beautiful (fem)",
-        "ur": "خوبصورت (مؤنث)",
+        "en": "beautiful",
+        "ur": "خوبصورت",
         "ar_plain": "جميلة",
         "translit": "jamīlatun"
-      },
-      "explanation_on_wrong": {
-        "en": "مَدِينَةٌ is feminine (ends in ة) → adjective must be feminine too: جَمِيلَةٌ. The masculine form جَمِيلٌ only goes with masculine nouns.",
-        "ur": "مَدِينَةٌ مؤنث ہے (ة پر ختم) → صفت بھی مؤنث: جَمِيلَةٌ۔ مذکر صفت جَمِيلٌ صرف مذکر اسموں کے ساتھ جاتی ہے۔"
       }
     },
     {
       "id": "ch04-l04-ex04",
       "hint": {
-        "en": "'The true religion' — definite noun. Choose the correct adjective.",
-        "ur": "'سچا دین' — معرفہ اسم۔ درست صفت منتخب کریں۔"
+        "en": "Complete “the righteous deed”.",
+        "ur": "”نیک عمل“ کے لیے خالی جگہ پُر کریں۔"
       },
       "mode": "TAP",
       "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "حَقٌّ",
-          "en": "true (indef.)",
-          "ur": "سچا (نکرہ)",
-          "ar_plain": "حق",
-          "translit": "ḥaqqun"
+          "ar": "صَالِحٌ",
+          "en": "righteous",
+          "ur": "نیک",
+          "ar_plain": "صالح",
+          "translit": "ṣāliḥun"
         },
         {
-          "ar": "الْحَقُّ",
-          "en": "the true (def.)",
-          "ur": "سچا (معرفہ)",
-          "ar_plain": "الحق",
-          "translit": "al-ḥaqqu"
+          "ar": "صَالِحَةٌ",
+          "en": "righteous",
+          "ur": "نیک",
+          "ar_plain": "صالحة",
+          "translit": "ṣāliḥatun"
         },
         {
-          "ar": "حَقَّةٌ",
-          "en": "true (fem.)",
-          "ur": "سچی (مؤنث)",
-          "ar_plain": "حقة",
-          "translit": "ḥaqqatun"
+          "ar": "الصَّالِحَةُ",
+          "en": "the righteous",
+          "ur": "نیک",
+          "ar_plain": "الصالحة",
+          "translit": "aṣ-ṣāliḥatu"
         },
         {
-          "ar": "الْحَقِّ",
-          "en": "the true (gen.)",
-          "ur": "سچا (مجرور)",
-          "ar_plain": "الحق",
-          "translit": "al-ḥaqqi"
+          "ar": "الصَّالِحُ",
+          "en": "the righteous",
+          "ur": "نیک",
+          "ar_plain": "الصالح",
+          "translit": "aṣ-ṣāliḥu"
         }
       ],
-      "xp_value": 5,
-      "sentence_ar": "الدِّينُ ___",
+      "xp_value": 1,
+      "sentence_ar": "الْعَمَلُ ___",
       "correct_answer": {
-        "ar": "الْحَقُّ",
-        "en": "the true (def.)",
-        "ur": "سچا (معرفہ)",
-        "ar_plain": "الحق",
-        "translit": "al-ḥaqqu"
-      },
-      "explanation_on_wrong": {
-        "en": "الدِّينُ is definite (has ال) → adjective must also be definite: الْحَقُّ. Using حَقٌّ (no ال) would make it a sentence: 'The religion is true.'",
-        "ur": "الدِّينُ معرفہ ہے (ال ہے) → صفت بھی معرفہ: الْحَقُّ۔ حَقٌّ (بغیر ال) جملہ بناتا: 'دین سچا ہے'۔"
+        "ar": "الصَّالِحُ",
+        "en": "the righteous",
+        "ur": "نیک",
+        "ar_plain": "الصالح",
+        "translit": "aṣ-ṣāliḥu"
       }
     },
     {
@@ -227,46 +217,42 @@
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "عَمَلٌ",
-          "en": "a deed",
-          "ur": "ایک عمل",
-          "ar_plain": "عمل",
-          "translit": "ʿamalun"
-        },
-        {
-          "ar": "صَالِحٌ",
-          "en": "righteous (masc)",
-          "ur": "نیک (مذکر)",
-          "ar_plain": "صالح",
-          "translit": "ṣāliḥun"
-        },
-        {
           "ar": "صَالِحَةٌ",
-          "en": "righteous (fem)",
-          "ur": "نیک (مؤنث)",
+          "en": "righteous",
+          "ur": "نیک",
           "ar_plain": "صالحة",
           "translit": "ṣāliḥatun"
         },
         {
-          "ar": "الصَّالِحُ",
-          "en": "the righteous (def)",
-          "ur": "نیک (معرفہ)",
-          "ar_plain": "الصالح",
-          "translit": "aṣ-ṣāliḥu"
+          "ar": "وَلَدٌ",
+          "en": "a boy",
+          "ur": "ایک لڑکا",
+          "ar_plain": "ولد",
+          "translit": "waladun"
+        },
+        {
+          "ar": "صَالِحٌ",
+          "en": "righteous",
+          "ur": "نیک",
+          "ar_plain": "صالح",
+          "translit": "ṣāliḥun"
+        },
+        {
+          "ar": "الْوَلَدُ",
+          "en": "the boy",
+          "ur": "لڑکا",
+          "ar_plain": "الولد",
+          "translit": "al-waladu"
         }
       ],
-      "xp_value": 5,
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
+        1,
+        2
       ],
       "target_translation": {
-        "en": "a righteous deed (indefinite, masculine)",
-        "ur": "ایک نیک عمل (نکرہ، مذکر)"
-      },
-      "explanation_on_wrong": {
-        "en": "عَمَلٌ صَالِحٌ — 'a righteous deed.' Both indefinite (tanween). Masculine noun عَمَلٌ → masculine adjective صَالِحٌ (no ة). The adjective comes after.",
-        "ur": "عَمَلٌ صَالِحٌ — 'ایک نیک عمل'۔ دونوں نکرہ (تنوین)۔ مذکر اسم عَمَلٌ → مذکر صفت صَالِحٌ (بغیر ة)۔ صفت بعد میں آتی ہے۔"
+        "en": "a righteous boy",
+        "ur": "ایک نیک لڑکا"
       }
     },
     {
@@ -274,73 +260,58 @@
       "type": "BUILD_SENTENCE",
       "tiles": [
         {
-          "ar": "الْعِلْمُ",
-          "en": "the knowledge",
-          "ur": "علم",
-          "ar_plain": "العلم",
-          "translit": "al-ʿilmu"
+          "ar": "كَبِيرٌ",
+          "en": "big",
+          "ur": "بڑا",
+          "ar_plain": "كبير",
+          "translit": "kabīrun"
         },
         {
-          "ar": "النَّافِعُ",
-          "en": "the beneficial (def)",
-          "ur": "فائدہ مند (def)",
-          "ar_plain": "النافع",
-          "translit": "an-nāfiʿu"
+          "ar": "الْكَبِيرُ",
+          "en": "the big",
+          "ur": "بڑا",
+          "ar_plain": "الكبير",
+          "translit": "al-kabīru"
         },
         {
-          "ar": "نَافِعٌ",
-          "en": "beneficial (indef)",
-          "ur": "فائدہ مند (نکرہ)",
-          "ar_plain": "نافع",
-          "translit": "nāfiʿun"
+          "ar": "بَيْتٌ",
+          "en": "a house",
+          "ur": "ایک گھر",
+          "ar_plain": "بيت",
+          "translit": "baytun"
         },
         {
-          "ar": "عِلْمٌ",
-          "en": "knowledge (indef)",
-          "ur": "علم (نکرہ)",
-          "ar_plain": "علم",
-          "translit": "ʿilmun"
+          "ar": "الْبَيْتُ",
+          "en": "the house",
+          "ur": "گھر",
+          "ar_plain": "البيت",
+          "translit": "al-baytu"
         }
       ],
-      "xp_value": 5,
+      "xp_value": 1,
       "correct_order": [
-        0,
-        1
+        3,
+        0
       ],
       "target_translation": {
-        "en": "the beneficial knowledge (definite noun phrase)",
-        "ur": "مفید علم (معرفہ ترکیب)"
-      },
-      "explanation_on_wrong": {
-        "en": "الْعِلْمُ النَّافِعُ — 'the beneficial knowledge.' Definite noun (الْعِلْمُ) → definite adjective (النَّافِعُ). Both carry ال. Using نَافِعٌ (no ال) would make it a sentence: 'The knowledge is beneficial.'",
-        "ur": "الْعِلْمُ النَّافِعُ — 'مفید علم'۔ معرفہ اسم (الْعِلْمُ) → معرفہ صفت (النَّافِعُ)۔ دونوں پر ال۔ نَافِعٌ (بغیر ال) جملہ بناتا: 'علم فائدہ مند ہے'۔"
+        "en": "The house is big.",
+        "ur": "گھر بڑا ہے۔"
       }
     },
     {
       "id": "ch04-l04-ex07",
       "type": "TRUE_FALSE",
-      "xp_value": 5,
+      "xp_value": 1,
       "statement": {
-        "en": "In Arabic, an adjective describing a definite feminine noun must carry both ال and ة.",
-        "ur": "عربی میں معرفہ مؤنث اسم کی صفت پر ال اور ة دونوں ہونی چاہئیں۔",
-        "ar_example": {
-          "ar": "الْمَدِينَةُ الْجَمِيلَةُ",
-          "en": "the beautiful city",
-          "ur": "خوبصورت شہر",
-          "ar_plain": "المدينة الجميلة",
-          "translit": "al-madīnatu al-jamīlatu"
-        }
+        "en": "In الْمَدِينَةُ الْجَمِيلَةُ, the adjective has both ال and ة.",
+        "ur": "الْمَدِينَةُ الْجَمِيلَةُ میں صفت پر ال بھی ہے اور ة بھی۔"
       },
-      "correct_answer": true,
-      "explanation_on_wrong": {
-        "en": "True — الْمَدِينَةُ الْجَمِيلَةُ shows both: ال (definite) AND ة (feminine) on the adjective الْجَمِيلَةُ. Both rules apply together when the noun is definite AND feminine.",
-        "ur": "درست — الْمَدِينَةُ الْجَمِيلَةُ میں دونوں ہیں: ال (معرفہ) اور ة (مؤنث) صفت الْجَمِيلَةُ پر۔ دونوں اصول اکٹھے لاگو ہوتے ہیں جب اسم معرفہ اور مؤنث ہو۔"
-      }
+      "correct_answer": true
     },
     {
       "id": "ch04-l04-ex08",
       "type": "MATCHING",
-      "xp_value": 5,
+      "xp_value": 1,
       "left_column": [
         {
           "ar": "رَجُلٌ كَرِيمٌ",
@@ -352,12 +323,12 @@
         {
           "ar": "الرَّجُلُ الْكَرِيمُ",
           "en": "the generous man",
-          "ur": "سخی آدمی",
+          "ur": "(وہ) سخی آدمی",
           "ar_plain": "الرجل الكريم",
-          "translit": "ar-rajulu al-karīmu"
+          "translit": "ar-rajulu l-karīmu"
         },
         {
-          "ar": "اِمْرَأَةٌ كَرِيمَةٌ",
+          "ar": "امْرَأَةٌ كَرِيمَةٌ",
           "en": "a generous woman",
           "ur": "ایک سخی عورت",
           "ar_plain": "امرأة كريمة",
@@ -365,38 +336,38 @@
         },
         {
           "ar": "الرَّجُلُ كَرِيمٌ",
-          "en": "the man is generous",
-          "ur": "آدمی سخی ہے",
+          "en": "The man is generous.",
+          "ur": "آدمی سخی ہے۔",
           "ar_plain": "الرجل كريم",
           "translit": "ar-rajulu karīmun"
         }
       ],
       "right_column": [
         {
-          "en": "the man is generous (sentence)",
-          "ur": "آدمی سخی ہے (جملہ)"
+          "en": "the generous man",
+          "ur": "(وہ) سخی آدمی"
         },
         {
-          "en": "a generous woman (indef. fem.)",
-          "ur": "ایک سخی عورت (نکرہ مؤنث)"
+          "en": "a generous woman",
+          "ur": "ایک سخی عورت"
         },
         {
-          "en": "a generous man (indef. masc.)",
-          "ur": "ایک سخی آدمی (نکرہ مذکر)"
+          "en": "The man is generous.",
+          "ur": "آدمی سخی ہے۔"
         },
         {
-          "en": "the generous man (def. phrase)",
-          "ur": "سخی آدمی (معرفہ ترکیب)"
+          "en": "a generous man",
+          "ur": "ایک سخی آدمی"
         }
       ],
       "correct_pairs": [
         [
           0,
-          2
+          3
         ],
         [
           1,
-          3
+          0
         ],
         [
           2,
@@ -404,50 +375,58 @@
         ],
         [
           3,
-          0
+          2
         ]
       ]
     }
   ],
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "الصِّفَة تَأتِي بَعْدَ الْمَوْصُوف",
-        "en": "Rule 1 — Adjective follows noun",
-        "ur": "اصول 1 — صفت اسم کے بعد"
+      "text": {
+        "ar": "رَجُلٌ كَرِيمٌ",
+        "en": "1. The adjective comes second",
+        "ur": "۱۔ صفت بعد میں آتی ہے",
+        "ar_plain": "رجل كريم",
+        "translit": "rajulun karīmun"
       },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/rajul-kareem.mp3",
+      "image_url": "/images/discover/ch04-adjective-after-noun-v1.png",
       "explanation": {
-        "en": "The Arabic adjective always follows its noun — never before. For indefinite nouns, both carry tanween:\n\nرَجُلٌ كَرِيمٌ — a generous man\nكِتَابٌ جَدِيدٌ — a new book\nوَلَدٌ صَالِحٌ — a righteous boy\nمَسْجِدٌ قَرِيبٌ — a nearby mosque",
-        "ur": "عربی صفت ہمیشہ اپنے موصوف کے بعد آتی ہے — پہلے کبھی نہیں۔ نکرہ اسموں کے لیے دونوں پر تنوین:\n\nرَجُلٌ كَرِيمٌ — ایک سخی آدمی\nكِتَابٌ جَدِيدٌ — ایک نئی کتاب\nوَلَدٌ صَالِحٌ — ایک نیک لڑکا\nمَسْجِدٌ قَرِيبٌ — ایک قریبی مسجد"
-      },
-      "image_url": "/images/discover/ch04-adjective-after-noun-v1.png"
+        "en": "Without ال, both words take tanween.",
+        "ur": "ال نہ ہو تو دونوں پر تنوین آتی ہے۔"
+      }
     },
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "الاسم الْمَعْرِفَة يَسْتَدْعِي صِفَةً مَعْرِفَة",
-        "en": "Rule 2 — Definite noun = definite adjective",
-        "ur": "اصول 2 — معرفہ اسم = معرفہ صفت"
+      "text": {
+        "ar": "الرَّجُلُ الْكَرِيمُ",
+        "en": "2. ال goes on both",
+        "ur": "۲۔ ال دونوں پر آتا ہے",
+        "ar_plain": "الرجل الكريم",
+        "translit": "ar-rajulu l-karīmu"
       },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/alrajul-alkarim.mp3",
+      "image_url": "/images/discover/ch04-definite-agreement-v1.png",
       "explanation": {
-        "en": "When the noun carries ال, the adjective must also carry ال:\n\nالْبَيْتُ الْكَبِيرُ — the big house (noun phrase)\nالرَّجُلُ الْكَرِيمُ — the generous man\nالصِّرَاطُ الْمُسْتَقِيمُ — the straight path\n\nALERT: الْبَيْتُ كَبِيرٌ (ال on noun only) = 'The house is big' — a complete sentence!",
-        "ur": "جب اسم پر ال ہو تو صفت کو بھی ال ہونی چاہیے:\n\nالْبَيْتُ الْكَبِيرُ — بڑا گھر (اسمی ترکیب)\nالرَّجُلُ الْكَرِيمُ — سخی آدمی\nالصِّرَاطُ الْمُسْتَقِيمُ — سیدھا راستہ\n\nتنبیہ: الْبَيْتُ كَبِيرٌ (صرف اسم پر ال) = 'گھر بڑا ہے' — مکمل جملہ!"
-      },
-      "image_url": "/images/discover/ch04-definite-agreement-v1.png"
+        "en": "ال on the noun only makes a sentence: الرَّجُلُ كَرِيمٌ.",
+        "ur": "صرف اسم پر ال ہو تو جملہ بنتا ہے: الرَّجُلُ كَرِيمٌ۔"
+      }
     },
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "الاسم الْمُؤَنَّث يَسْتَدْعِي صِفَةً مُؤَنَّثَة",
-        "en": "Rule 3 — Feminine noun = feminine adjective (add ة)",
-        "ur": "اصول 3 — مؤنث اسم = مؤنث صفت (ة لگائیں)"
+      "text": {
+        "ar": "امْرَأَةٌ كَرِيمَةٌ",
+        "en": "3. ة goes on both",
+        "ur": "۳۔ ة دونوں پر آتی ہے",
+        "ar_plain": "امرأة كريمة",
+        "translit": "imraʾatun karīmatun"
       },
+      "type": "WORD",
+      "image_url": "/images/discover/ch04-feminine-agreement-v1.png",
       "explanation": {
-        "en": "Feminine nouns (often ending in ة) require feminine adjectives (add ة to the masculine form):\n\nمَدِينَةٌ جَمِيلَةٌ — a beautiful city\nكَلِمَةٌ طَيِّبَةٌ — a good word\nرَحْمَةٌ وَاسِعَةٌ — a vast mercy\nامْرَأَةٌ صَالِحَةٌ — a righteous woman\n\nجَمِيلٌ (masc) → جَمِيلَةٌ (fem)\nطَيِّبٌ (masc) → طَيِّبَةٌ (fem)",
-        "ur": "مؤنث اسم (اکثر ة پر ختم) کو مؤنث صفت چاہیے (مذکر صفت میں ة لگائیں):\n\nمَدِينَةٌ جَمِيلَةٌ — ایک خوبصورت شہر\nكَلِمَةٌ طَيِّبَةٌ — ایک اچھی بات\nرَحْمَةٌ وَاسِعَةٌ — ایک وسیع رحمت\nامْرَأَةٌ صَالِحَةٌ — ایک نیک عورت"
-      },
-      "image_url": "/images/discover/ch04-feminine-agreement-v1.png"
+        "en": "A feminine noun takes a feminine adjective.",
+        "ur": "مؤنث اسم کے ساتھ مؤنث صفت آتی ہے۔"
+      }
     }
   ],
   "schema_version": "1.0"
