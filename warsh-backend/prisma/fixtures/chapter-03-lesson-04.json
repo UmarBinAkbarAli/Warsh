@@ -44,8 +44,8 @@
       "ur": "قرآن میں يَا"
     },
     "noor_explanation": {
-      "en": "The ayah begins with يَا because people are being addressed directly.",
-      "ur": "آیت يَا سے شروع ہوتی ہے کیونکہ لوگوں کو براہِ راست مخاطب کیا گیا ہے۔"
+      "en": "The ayah begins with يَا because people are being addressed directly. Before a word with ال, Arabic says يَا أَيُّهَا, as in يَا أَيُّهَا النَّاسُ.",
+      "ur": "آیت يَا سے شروع ہوتی ہے کیونکہ لوگوں کو براہِ راست مخاطب کیا گیا ہے۔ ال والے لفظ سے پہلے عربی میں يَا أَيُّهَا آتا ہے، جیسے يَا أَيُّهَا النَّاسُ۔"
     },
     "highlighted_words": [
       "يَا"
@@ -68,189 +68,47 @@
       },
       "options": [
         {
-          "en": "O my Lord!",
-          "ur": "اے میرے رب!"
-        },
-        {
           "en": "my Lord",
           "ur": "میرا رب"
         },
         {
-          "en": "whose Lord?",
-          "ur": "کس کا رب؟"
+          "en": "O my Lord!",
+          "ur": "اے میرے رب!"
         },
         {
-          "en": "the Lord",
-          "ur": "رب"
-        }
-      ],
-      "xp_value": 1,
-      "correct_index": 0
-    },
-    {
-      "id": "ch03-l07-ex02",
-      "type": "TAP_TRANSLATION",
-      "prompt": {
-        "ar": "يَا أُسْتَاذُ",
-        "en": "O teacher!",
-        "ur": "اے استاد!",
-        "ar_plain": "يا أستاذ",
-        "translit": "yā ustādhu"
-      },
-      "options": [
-        {
-          "en": "a teacher",
-          "ur": "ایک استاد"
+          "en": "Lord of the worlds",
+          "ur": "جہانوں کا رب"
         },
         {
           "en": "O teacher!",
           "ur": "اے استاد!"
-        },
-        {
-          "en": "the teacher's",
-          "ur": "استاد کا"
-        },
-        {
-          "en": "whose teacher?",
-          "ur": "کس کا استاد؟"
         }
       ],
       "xp_value": 1,
       "correct_index": 1
     },
     {
-      "id": "ch03-l07-ex03",
-      "type": "TRUE_FALSE",
-      "xp_value": 1,
-      "statement": {
-        "ar": "يَا لِلنِّدَاءِ",
-        "en": "يَا is used when directly calling someone.",
-        "ur": "يَا کسی کو براہِ راست پکارنے کے لیے استعمال ہوتا ہے۔"
-      },
-      "correct_answer": true,
-      "explanation_on_wrong": {
-        "en": "Correct: يَا introduces a direct call.",
-        "ur": "درست: يَا براہِ راست پکارنے کے لیے آتا ہے۔"
-      }
-    },
-    {
-      "id": "ch03-l07-ex04",
+      "id": "ch03-l07-ex02",
       "hint": {
-        "en": "O teacher!",
-        "ur": "اے استاد!"
+        "en": "Complete “O teacher!”.",
+        "ur": "”اے استاد!“ کے لیے خالی جگہ پُر کریں۔"
       },
       "mode": "TAP",
       "type": "FILL_BLANK",
       "options": [
         {
-          "ar": "يَا",
-          "en": "O",
-          "ur": "اے",
-          "ar_plain": "يا",
-          "translit": "yā"
+          "ar": "أُسْتَاذٌ",
+          "en": "a teacher",
+          "ur": "ایک استاد",
+          "ar_plain": "أستاذ",
+          "translit": "ustādhun"
         },
         {
-          "ar": "لِمَنْ",
-          "en": "whose",
-          "ur": "کس کا",
-          "ar_plain": "لمن",
-          "translit": "liman"
-        },
-        {
-          "ar": "هٰذَا",
-          "en": "this",
-          "ur": "یہ",
-          "ar_plain": "هذا",
-          "translit": "hādhā"
-        },
-        {
-          "ar": "فِي",
-          "en": "in",
-          "ur": "میں",
-          "ar_plain": "في",
-          "translit": "fī"
-        }
-      ],
-      "xp_value": 1,
-      "sentence_ar": "___ أُسْتَاذُ",
-      "correct_answer": {
-        "ar": "يَا",
-        "en": "O",
-        "ur": "اے",
-        "ar_plain": "يا",
-        "translit": "yā"
-      },
-      "explanation_on_wrong": {
-        "en": "Use يَا to call the teacher.",
-        "ur": "استاد کو پکارنے کے لیے يَا استعمال کریں۔"
-      }
-    },
-    {
-      "id": "ch03-l07-ex05",
-      "type": "MATCHING",
-      "xp_value": 1,
-      "left_column": [
-        {
-          "ar": "يَا رَبِّ",
-          "en": "O my Lord!",
-          "ur": "اے میرے رب!",
-          "ar_plain": "يا رب",
-          "translit": "yā rabbi"
-        },
-        {
-          "ar": "يَا أُسْتَاذُ",
-          "en": "O teacher!",
-          "ur": "اے استاد!",
-          "ar_plain": "يا أستاذ",
-          "translit": "yā ustādhu"
-        },
-        {
-          "ar": "يَا وَلَدُ",
-          "en": "O boy!",
-          "ur": "اے لڑکے!",
-          "ar_plain": "يا ولد",
-          "translit": "yā waladu"
-        }
-      ],
-      "right_column": [
-        {
-          "en": "O boy!",
-          "ur": "اے لڑکے!"
-        },
-        {
-          "en": "O my Lord!",
-          "ur": "اے میرے رب!"
-        },
-        {
-          "en": "O teacher!",
-          "ur": "اے استاد!"
-        }
-      ],
-      "correct_pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          2,
-          0
-        ]
-      ]
-    },
-    {
-      "id": "ch03-l07-ex06",
-      "type": "BUILD_SENTENCE",
-      "tiles": [
-        {
-          "ar": "يَا",
-          "en": "O",
-          "ur": "اے",
-          "ar_plain": "يا",
-          "translit": "yā"
+          "ar": "الْأُسْتَاذُ",
+          "en": "the teacher",
+          "ur": "استاد",
+          "ar_plain": "الأستاذ",
+          "translit": "al-ustādhu"
         },
         {
           "ar": "أُسْتَاذُ",
@@ -260,63 +118,188 @@
           "translit": "ustādhu"
         },
         {
+          "ar": "أُسْتَاذٍ",
+          "en": "a teacher",
+          "ur": "ایک استاد",
+          "ar_plain": "أستاذ",
+          "translit": "ustādhin"
+        }
+      ],
+      "xp_value": 1,
+      "sentence_ar": "يَا ___",
+      "correct_answer": {
+        "ar": "أُسْتَاذُ",
+        "en": "teacher",
+        "ur": "استاد",
+        "ar_plain": "أستاذ",
+        "translit": "ustādhu"
+      }
+    },
+    {
+      "id": "ch03-l07-ex03",
+      "type": "MATCHING",
+      "xp_value": 1,
+      "left_column": [
+        {
+          "ar": "يَا وَلَدُ",
+          "en": "O boy!",
+          "ur": "اے لڑکے!",
+          "ar_plain": "يا ولد",
+          "translit": "yā waladu"
+        },
+        {
+          "ar": "يَا أَبِي",
+          "en": "O my father!",
+          "ur": "اے میرے ابو!",
+          "ar_plain": "يا أبي",
+          "translit": "yā abī"
+        },
+        {
+          "ar": "يَا أُمِّي",
+          "en": "O my mother!",
+          "ur": "اے میری امی!",
+          "ar_plain": "يا أمي",
+          "translit": "yā ummī"
+        }
+      ],
+      "right_column": [
+        {
+          "en": "O my father!",
+          "ur": "اے میرے ابو!"
+        },
+        {
+          "en": "O my mother!",
+          "ur": "اے میری امی!"
+        },
+        {
+          "en": "O boy!",
+          "ur": "اے لڑکے!"
+        }
+      ],
+      "correct_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ch03-l07-ex04",
+      "type": "TRUE_FALSE",
+      "xp_value": 1,
+      "statement": {
+        "en": "In يَا أَبِي, the ي at the end means “my”.",
+        "ur": "يَا أَبِي میں آخر کی ي کا مطلب ”میرا“ ہے۔"
+      },
+      "correct_answer": true
+    },
+    {
+      "id": "ch03-l07-ex05",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "يَا وَلَدُ",
+        "en": "O boy!",
+        "ur": "اے لڑکے!",
+        "ar_plain": "يا ولد",
+        "translit": "yā waladu"
+      },
+      "options": [
+        {
+          "ar": "وَلَدٌ",
+          "en": "وَلَدٌ",
+          "ur": "وَلَدٌ"
+        },
+        {
+          "ar": "الْوَلَدُ",
+          "en": "الْوَلَدُ",
+          "ur": "الْوَلَدُ"
+        },
+        {
+          "ar": "كِتَابُ الْوَلَدِ",
+          "en": "كِتَابُ الْوَلَدِ",
+          "ur": "كِتَابُ الْوَلَدِ"
+        },
+        {
+          "ar": "يَا وَلَدُ",
+          "en": "يَا وَلَدُ",
+          "ur": "يَا وَلَدُ"
+        }
+      ],
+      "xp_value": 1,
+      "direction": "en_to_ar",
+      "correct_index": 3
+    },
+    {
+      "id": "ch03-l07-ex06",
+      "type": "BUILD_SENTENCE",
+      "tiles": [
+        {
+          "ar": "أُمِّي",
+          "en": "my mother",
+          "ur": "میری ماں",
+          "ar_plain": "أمي",
+          "translit": "ummī"
+        },
+        {
           "ar": "لِمَنْ",
-          "en": "whose",
-          "ur": "کس کا",
+          "en": "whose?",
+          "ur": "کس کا؟",
           "ar_plain": "لمن",
-          "translit": "liman"
+          "translit": "li-man"
+        },
+        {
+          "ar": "يَا",
+          "en": "O!",
+          "ur": "اے!",
+          "ar_plain": "يا",
+          "translit": "yā"
+        },
+        {
+          "ar": "أَبِي",
+          "en": "my father",
+          "ur": "میرے ابو",
+          "ar_plain": "أبي",
+          "translit": "abī"
         }
       ],
       "xp_value": 1,
       "correct_order": [
-        0,
-        1
+        2,
+        0
       ],
       "target_translation": {
-        "en": "Build: O teacher!",
-        "ur": "بنائیں: اے استاد!"
-      },
-      "explanation_on_wrong": {
-        "en": "The call begins with يَا: يَا أُسْتَاذُ.",
-        "ur": "ندا يَا سے شروع ہوتی ہے: يَا أُسْتَاذُ۔"
+        "en": "O my mother!",
+        "ur": "اے میری امی!"
       }
     }
   ],
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "ar": "يَا — حرف النداء",
-        "en": "يَا — O! (Vocative)",
-        "ur": "يَا — اے! (ندا)"
-      },
-      "explanation": {
-        "en": "يَا is used to call or address someone directly — like 'O!' or 'Hey!'.\n\nيَا رَبِّ = O my Lord!\nيَا مُحَمَّدُ = O Muhammad!\n\nImportant: When يَا precedes a name, the tanween disappears from that name.",
-        "ur": "يَا کسی کو بلانے یا مخاطب کرنے کے لیے ہوتا ہے — جیسے 'اے!' یا 'یا!'۔\n\nيَا رَبِّ = اے میرے رب!\nيَا مُحَمَّدُ = اے محمد!\n\nاہم: جب يَا کسی نام سے پہلے آتا ہے تو اس نام کی تنوین ختم ہو جاتی ہے۔"
-      }
-    },
-    {
       "text": {
-        "ar": "يَا رَبِّ",
-        "en": "O my Lord!",
-        "ur": "اے میرے رب!",
-        "ar_plain": "يا رب",
-        "translit": "yā rabbi"
+        "ar": "يَا",
+        "en": "O! (used to call someone)",
+        "ur": "اے! (پکارنے کے لیے)",
+        "ar_plain": "يا",
+        "translit": "yā"
       },
       "type": "WORD",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ya-rabbi.mp3",
       "explanation": {
-        "en": "يَا + رَبِّ (my Lord — ي attached = my). One of the most common duas in the Quran and in our speech.",
-        "ur": "يَا + رَبِّ (میرا رب — ي لگا = میرا)۔ قرآن اور ہماری بولچال میں سب سے عام دعاؤں میں سے ایک۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "يا رب"
+        "en": "Put يَا before the person you are calling.",
+        "ur": "جسے پکارنا ہو، اس سے پہلے يَا لگائیں۔"
       }
     },
     {
       "text": {
         "ar": "يَا أُسْتَاذُ",
-        "en": "O Teacher!",
+        "en": "O teacher!",
         "ur": "اے استاد!",
         "ar_plain": "يا أستاذ",
         "translit": "yā ustādhu"
@@ -324,8 +307,8 @@
       "type": "WORD",
       "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ya-ustaadh.mp3",
       "explanation": {
-        "en": "أُسْتَاذٌ (a teacher) → يَا أُسْتَاذُ (O Teacher!). Tanween ٌ disappears after يَا.",
-        "ur": "أُسْتَاذٌ (ایک استاد) → يَا أُسْتَاذُ (اے استاد!)۔ يَا کے بعد تنوین ٌ غائب ہو جاتی ہے۔"
+        "en": "أُسْتَاذٌ loses its tanween after يَا.",
+        "ur": "يَا کے بعد أُسْتَاذٌ کی تنوین ہٹ جاتی ہے۔"
       },
       "introduces_vocab": {
         "ar_plain": "يا أستاذ"
@@ -334,7 +317,7 @@
     {
       "text": {
         "ar": "يَا وَلَدُ",
-        "en": "O boy! / O child!",
+        "en": "O boy!",
         "ur": "اے لڑکے!",
         "ar_plain": "يا ولد",
         "translit": "yā waladu"
@@ -349,78 +332,47 @@
       "text": {
         "ar": "يَا أَبِي",
         "en": "O my father!",
-        "ur": "اے میرے والد!",
+        "ur": "اے میرے ابو!",
         "ar_plain": "يا أبي",
         "translit": "yā abī"
       },
       "type": "WORD",
       "explanation": {
-        "en": "Use يَا before the person you are calling.",
-        "ur": "جس شخص کو پکارنا ہو اس سے پہلے يَا استعمال کریں۔"
+        "en": "The ي at the end means my.",
+        "ur": "آخر کی ي کا مطلب ہے ”میرا“۔"
       }
     },
     {
       "text": {
         "ar": "يَا أُمِّي",
         "en": "O my mother!",
-        "ur": "اے میری والدہ!",
+        "ur": "اے میری امی!",
         "ar_plain": "يا أمي",
         "translit": "yā ummī"
       },
       "type": "WORD",
       "explanation": {
-        "en": "The calling particle stays يَا.",
-        "ur": "پکارنے کا حرف يَا ہی رہتا ہے۔"
+        "en": "The same ending: أُمِّي is my mother.",
+        "ur": "وہی علامت: أُمِّي یعنی میری ماں۔"
       }
     },
     {
-      "type": "CONTRAST",
-      "concept": {
-        "ar": "قَبْلَ يَا وَبَعْدَهَا",
-        "en": "Before and after يَا",
-        "ur": "يَا سے پہلے اور بعد"
+      "text": {
+        "ar": "يَا رَبِّ",
+        "en": "O my Lord!",
+        "ur": "اے میرے رب!",
+        "ar_plain": "يا رب",
+        "translit": "yā rabbi"
       },
-      "examples": [
-        {
-          "ar": "أُسْتَاذٌ",
-          "en": "a teacher",
-          "ur": "ایک استاد",
-          "ar_plain": "أستاذ",
-          "translit": "ustādhun"
-        },
-        {
-          "ar": "يَا أُسْتَاذُ",
-          "en": "O teacher!",
-          "ur": "اے استاد!",
-          "ar_plain": "يا أستاذ",
-          "translit": "yā ustādhu"
-        }
-      ],
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/ya-rabbi.mp3",
       "explanation": {
-        "en": "When directly calling this noun with يَا, its tanween disappears.",
-        "ur": "اس اسم کو يَا کے ساتھ براہِ راست پکارتے وقت اس کی تنوین ختم ہو جاتی ہے۔"
+        "en": "Here the ي is dropped and only its kasra stays. It still means my Lord.",
+        "ur": "یہاں ي ہٹ گئی ہے اور صرف زیر باقی ہے۔ مطلب پھر بھی ”میرے رب“ ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "يا رب"
       }
-    },
-    {
-      "body": {
-        "en": "For these familiar singular examples, place يَا before the person and remove tanween. More vocative patterns come later.",
-        "ur": "ان مانوس واحد مثالوں میں شخص سے پہلے يَا لگائیں اور تنوین ہٹا دیں۔ ندا کے مزید اصول بعد میں آئیں گے۔"
-      },
-      "type": "GRAMMAR_NOTE",
-      "title": {
-        "ar": "قَاعِدَةٌ مُبَسَّطَةٌ",
-        "en": "A beginner rule",
-        "ur": "ابتدائی اصول"
-      },
-      "examples": [
-        {
-          "ar": "يَا أُسْتَاذُ",
-          "en": "O teacher!",
-          "ur": "اے استاد!",
-          "ar_plain": "يا أستاذ",
-          "translit": "yā ustādhu"
-        }
-      ]
     }
   ],
   "schema_version": "1.0"
