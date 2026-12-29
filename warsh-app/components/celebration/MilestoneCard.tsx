@@ -4,9 +4,8 @@ import Svg, { Defs, LinearGradient, RadialGradient, Rect, Stop } from "react-nat
 
 import { ArabicText } from "@components/ArabicText";
 import { Icon, type IconName } from "@components/Icon";
-import { Fonts, Radii, WarshPalette, desktopFontSize, desktopLineHeight } from "../../constants/theme";
+import { Fonts, Radii, SceneColors, WarshPalette, desktopFontSize, desktopLineHeight } from "../../constants/theme";
 import { during } from "../answer/answerMotion";
-import { SceneColors } from "./celebrationArt";
 import { Appear, RevealRtl, ease, useTimeline, type Span } from "./timeline";
 
 // Moments in ms, from the approved Figma timeline (128:4189).
@@ -283,9 +282,9 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     overflow: "hidden",
     borderWidth: 1.5,
-    borderColor: "rgba(255, 255, 255, 0.9)",
+    borderColor: SceneColors.glassEdge,
     borderRadius: CORNER,
-    backgroundColor: "rgba(255, 255, 255, 0.5)",
+    backgroundColor: SceneColors.glass,
     ...frosted,
   },
   light: {
