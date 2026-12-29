@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { lessonWord, wordForDay } from "../lib/notificationPlan";
+import { lessonWord, nextLesson, wordForDay } from "../lib/notificationPlan";
 
 const word = (ar: string) => ({ type: "WORD", text: { ar } });
 
@@ -28,4 +28,24 @@ test("the word of the day prefers words with a Quran example", () => {
   assert.equal(wordForDay(words, 11)?.id, 3);
   assert.equal(wordForDay([words[0]], 5)?.id, 1);
   assert.equal(wordForDay([], 5), null);
+});
+
+test("a lesson added to a finished chapter does not replace the current one", () => {
+  const course = {
+    chapters: [
+      { id: "c1", lessons: [{ id: "a" }, { id: "added" }] },
+      { id: "c2", lessons: [{ id: "b" }, { id: "c" }, { id: "d" }] },
+      { id: "c3", lessons: [{ id: "e" }] },
+    ],
+    chapterStateById: new Map([
+      ["c1", { isLocked: false, isSatisfied: true }],
+      ["c2", { isLocked: false, isSatisfied: false }],
+      ["c3", { isLocked: true, isSatisfied: false }],
+    ]),
+    completedLessonIds: new Set(["a", "b"]),
+    skippedLessonIds: new Set(["c"]),
+  };
+  assert.equal(nextLesson(course)?.id, "d");
+  course.chapterStateById.set("c2", { isLocked: false, isSatisfied: true });
+  assert.equal(nextLesson(course), null);
 });

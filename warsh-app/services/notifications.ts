@@ -284,12 +284,24 @@ function streakReminder(streak: number, goal: number | null | undefined): Remind
 // Below this a count says little, so the reminder does not use it.
 const MIN_WORD_COUNT = 10;
 
-// One alarm per morning, because each day has its own word. Without a plan the
-// alarms already set are kept; only a device that has none gets a general one.
+/** The coming mornings that the plan has a word for; none once it has run out. */
+function wordMornings(words: ReminderPlan["words"]) {
+  const now = new Date();
+  return words.flatMap((_, offset) => {
+    const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 9, 0, 0);
+    // The server changes the word at midnight UTC.
+    const word = words.find(({ dayIndex }) => dayIndex === Math.floor(at.getTime() / 86400000));
+    return word && at > now ? [{ at, word }] : [];
+  });
+}
+
+// One alarm per morning, because each day has its own word. Without a usable
+// plan the alarms already set are kept; a device that has none gets a general one.
 async function scheduleWordReminders(Notifications: NotificationsModule, enabled: boolean, words: ReminderPlan["words"] | undefined) {
   const scheduled = await Notifications.getAllScheduledNotificationsAsync().catch(() => []);
   const named = scheduled.filter((item) => item.identifier.startsWith(IDS.wordOfDayPrefix));
-  if (enabled && !words?.length) {
+  const mornings = wordMornings(words ?? []);
+  if (enabled && mornings.length === 0) {
     if (named.length === 0) {
       await scheduleDailyAt(IDS.legacyWordOfDay, 9, 0, t("notifications.wordTitle"), t("notifications.wordBody"), { screen: "vocabulary" });
     }
@@ -301,14 +313,9 @@ async function scheduleWordReminders(Notifications: NotificationsModule, enabled
       Notifications.cancelScheduledNotificationAsync(id).catch(() => {})
     )
   );
-  if (!enabled || !words) return;
+  if (!enabled) return;
 
-  const now = new Date();
-  for (let offset = 0; offset < words.length; offset++) {
-    const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 9, 0, 0);
-    // The server changes the word at midnight UTC.
-    const word = words.find(({ dayIndex }) => dayIndex === Math.floor(at.getTime() / 86400000));
-    if (at <= now || !word) continue;
+  for (const { at, word } of mornings) {
     const count = word.count ?? 0;
     await Notifications.scheduleNotificationAsync({
       identifier: `${IDS.wordOfDayPrefix}${localDateTag(at)}`,

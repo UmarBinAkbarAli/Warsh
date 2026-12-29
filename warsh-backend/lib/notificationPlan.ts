@@ -15,6 +15,27 @@ export function wordForDay<T extends { quranicExample: unknown }>(words: T[], da
   return pool.length > 0 ? pool[dayIndex % pool.length] : null;
 }
 
+type Course<L extends { id: string }> = {
+  chapters: { id: string; lessons: L[] }[];
+  chapterStateById: Map<string, { isLocked: boolean; isSatisfied: boolean }>;
+  completedLessonIds: Set<string>;
+  skippedLessonIds: Set<string>;
+};
+
+/**
+ * The lesson the Learn tab offers next. A chapter that was already finished
+ * stays behind the learner even when a lesson is added to it later.
+ */
+export function nextLesson<L extends { id: string }>(course: Course<L>): L | null {
+  const chapter = course.chapters.find(({ id }) => {
+    const state = course.chapterStateById.get(id);
+    return state && !state.isLocked && !state.isSatisfied;
+  });
+  return (
+    chapter?.lessons.find(({ id }) => !course.completedLessonIds.has(id) && !course.skippedLessonIds.has(id)) ?? null
+  );
+}
+
 /** Letters only, so a word card can be found in the fully voweled ayah. */
 function letters(text: string) {
   return text
