@@ -30,6 +30,21 @@ export const WarshPalette = PaletteTokens;
 // not a UI token: use it only to draw the logo itself.
 export const WarshBrand = { logoGold: "#B9914B" } as const;
 
+// Colours of the streak and milestone celebration pictures (Figma 125:4177 and
+// 128:4189). They belong to those pictures only; do not use them for UI.
+export const SceneColors = {
+  copper: "#A85A35",
+  copperMid: "#82401F",
+  copperDeep: "#4A2010",
+  copperInk: "#2A1108",
+  goldLeafMid: "#DFC27F",
+  tileBlue: "#1D3F86",
+  contour: "#5F4A1F",
+  shadow: "#3A2A0C",
+  glass: "rgba(255, 255, 255, 0.5)",
+  glassEdge: "rgba(255, 255, 255, 0.9)",
+} as const;
+
 // Quran reader (Pen section 27). Tajweed colours follow the printed Madani
 // tajweed mushaf convention hafiz students already know: green for nasal
 // rules, blue for qalqalah, reds and oranges for madd by length, grey for

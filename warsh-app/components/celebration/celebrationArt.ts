@@ -1,17 +1,5 @@
-// Shapes and colours exported from the approved Figma celebration screens:
+// Shapes exported from the approved Figma celebration screens:
 // "Lesson complete" (109:3481), "Streak" (125:4177) and "Milestone" (128:4189).
-
-/** Scene colours that belong to these pictures only; they are not UI tokens. */
-export const SceneColors = {
-  copper: "#A85A35",
-  copperMid: "#82401F",
-  copperDeep: "#4A2010",
-  copperInk: "#2A1108",
-  goldLeafMid: "#DFC27F",
-  tileBlue: "#1D3F86",
-  contour: "#5F4A1F",
-  shadow: "#3A2A0C",
-} as const;
 
 /** Uneven edge of the ink, in a 1200 square centred on the ring. */
 export const INK_BOX = 1200;

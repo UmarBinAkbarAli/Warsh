@@ -3,9 +3,8 @@ import { Animated, Pressable, StyleSheet, Text, View } from "react-native";
 import Svg, { Circle, Defs, LinearGradient, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 
 import { Icon } from "@components/Icon";
-import { Fonts, Radii, WarshPalette, desktopFontSize, desktopLineHeight } from "../../constants/theme";
+import { Fonts, Radii, SceneColors, WarshPalette, desktopFontSize, desktopLineHeight } from "../../constants/theme";
 import { during } from "../answer/answerMotion";
-import { SceneColors } from "./celebrationArt";
 import { Appear, ease, progress, useTime, type Timeline } from "./timeline";
 
 // Moments in ms, from the approved Figma timeline (125:4177).
