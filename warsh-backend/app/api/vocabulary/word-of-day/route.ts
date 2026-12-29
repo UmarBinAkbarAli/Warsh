@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "../../../../lib/prisma";
 import { getUserIdFromRequest } from "../../../../lib/auth";
+import { wordDayIndex, wordForDay } from "../../../../lib/notificationPlan";
 
 export const dynamic = "force-dynamic";
 
@@ -18,12 +19,8 @@ export async function GET(request: Request) {
     },
   });
 
-  if (words.length === 0) return NextResponse.json({ data: null });
-
-  const dayIndex = Math.floor(Date.now() / (24 * 60 * 60 * 1000));
-  const quranicWords = words.filter((w) => w.quranicExample !== null);
-  const pool = quranicWords.length > 0 ? quranicWords : words;
-  const word = pool[dayIndex % pool.length];
+  const word = wordForDay(words, wordDayIndex(new Date()));
+  if (!word) return NextResponse.json({ data: null });
 
   const userWord = await prisma.userVocabularyWord.findUnique({
     where: { userId_wordId: { userId, wordId: word.id } },

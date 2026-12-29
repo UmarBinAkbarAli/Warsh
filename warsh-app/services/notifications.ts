@@ -1,6 +1,6 @@
 import Constants from "expo-constants";
 import * as Device from "expo-device";
-import { Platform } from "react-native";
+import { AppState, Platform } from "react-native";
 import { WarshPalette } from "../constants/theme";
 import { translate } from "../i18n";
 import { useAuthStore } from "../stores/authStore";
@@ -57,7 +57,9 @@ const IDS = {
   legacyDailyReminder: "warsh-daily-reminder",
   dailyReminderPrefix: "warsh-daily-reminder-",
   riskPrefix: "warsh-streak-risk-",
-  wordOfDay: "warsh-word-of-day",
+  // Before the word was named in the reminder, it was one repeating alarm.
+  legacyWordOfDay: "warsh-word-of-day",
+  wordOfDayPrefix: "warsh-word-of-day-",
 };
 
 // Same id the app has always used, so devices that already have the channel
@@ -120,6 +122,20 @@ export async function getNotificationPermissionStatus(): Promise<"granted" | "de
   return status;
 }
 
+// The Android app draws the picture itself when the notification appears (see
+// NotificationPicture.kt); `action` is the button under it.
+const PICTURE_CATEGORY = "warsh-picture";
+
+type Reminder = {
+  title: string;
+  body: string;
+  data: { screen: string; wordId?: string; action?: string; picture?: Record<string, unknown> };
+};
+
+function toContent({ title, body, data }: Reminder) {
+  return { title, body, data, sound: false as const, ...(data.picture ? { categoryIdentifier: PICTURE_CATEGORY } : null) };
+}
+
 async function scheduleDailyAt(
   identifier: string,
   hour: number,
@@ -175,11 +191,10 @@ async function cancelDailyReminders(Notifications: NotificationsModule) {
 // instead of nagging forever. Every app open and finished lesson renews them.
 async function scheduleDailyReminders(
   Notifications: NotificationsModule,
-  title: string,
-  body: string,
+  reminder: Reminder,
   skipToday: boolean,
   daily: boolean,
-  risk?: { title: string; body: string }
+  risk?: Reminder
 ) {
   await cancelDailyReminders(Notifications);
   const now = new Date();
@@ -192,7 +207,127 @@ async function scheduleDailyReminders(
     if (at <= now || (skipToday && sameDay) || (!daily && !warning)) continue;
     await Notifications.scheduleNotificationAsync({
       identifier: `${IDS.dailyReminderPrefix}${localDateTag(at)}`,
-      content: { title: warning?.title ?? title, body: warning?.body ?? body, data: { screen: "learn" }, sound: false },
+      content: toContent(warning ?? reminder),
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at, channelId: REMINDER_CHANNEL_ID },
+    });
+  }
+}
+
+// From GET /api/notifications/plan.
+export interface ReminderPlan {
+  /** A word from the learner's next lesson, or null when it teaches no single word. */
+  lessonWord: { arabic: string; reference: string | null; inEveryPrayer: boolean } | null;
+  words: { dayIndex: number; id: string; arabic: string; count: number | null }[];
+}
+
+/** One true line about a word that tonight's lesson really teaches. */
+function dailyReminder(userName: string, word: ReminderPlan["lessonWord"] | undefined): Reminder {
+  if (!word) {
+    return {
+      title: t("notifications.dailyTitle", { name: userName.trim() || t("notifications.friend") }),
+      body: t("notifications.dailyBody"),
+      data: { screen: "learn" },
+    };
+  }
+  const title = word.inEveryPrayer
+    ? t("notifications.lessonWordPrayer")
+    : word.reference
+      ? t("notifications.lessonWordAyah", { reference: word.reference })
+      : t("notifications.lessonWordNew");
+  return {
+    title,
+    body: t("notifications.lessonWordBody"),
+    data: {
+      screen: "learn",
+      action: t("notifications.actionLesson"),
+      picture: { kind: "lesson", arabic: word.arabic, reference: word.reference ?? "", means: t("notifications.itMeans") },
+    },
+  };
+}
+
+// The finish line is only news when it is close; other evenings keep the streak.
+const GOAL_IN_SIGHT_DAYS = 3;
+
+function streakReminder(streak: number, goal: number | null | undefined): Reminder {
+  const left = goal ? goal - streak : 0;
+  const action = t("notifications.actionLesson");
+  const tonight = t("notifications.tonight");
+  if (goal && left > 0 && left <= GOAL_IN_SIGHT_DAYS) {
+    const last = left === 1;
+    return {
+      title: last ? t("notifications.goalTitleLast", { goal }) : t("notifications.goalTitle", { left, goal }),
+      body: last ? t("notifications.goalBodyLast") : t("notifications.goalBody", { next: left - 1 }),
+      data: {
+        screen: "learn",
+        action,
+        picture: { kind: "goal", days: streak, goal, unit: t("notifications.ofDays", { goal }), tonight },
+      },
+    };
+  }
+  return {
+    title: t("notifications.streakTitle", { next: streak + 1 }),
+    body: t("notifications.streakBody"),
+    data: {
+      screen: "learn",
+      action,
+      picture: {
+        kind: "streak",
+        days: streak,
+        unit: t("notifications.days"),
+        headline: t("notifications.closeTheCircle"),
+        tonight,
+      },
+    },
+  };
+}
+
+// Below this a count says little, so the reminder does not use it.
+const MIN_WORD_COUNT = 10;
+
+// One alarm per morning, because each day has its own word. Without a plan the
+// alarms already set are kept; only a device that has none gets a general one.
+async function scheduleWordReminders(Notifications: NotificationsModule, enabled: boolean, words: ReminderPlan["words"] | undefined) {
+  const scheduled = await Notifications.getAllScheduledNotificationsAsync().catch(() => []);
+  const named = scheduled.filter((item) => item.identifier.startsWith(IDS.wordOfDayPrefix));
+  if (enabled && !words?.length) {
+    if (named.length === 0) {
+      await scheduleDailyAt(IDS.legacyWordOfDay, 9, 0, t("notifications.wordTitle"), t("notifications.wordBody"), { screen: "vocabulary" });
+    }
+    return;
+  }
+
+  await Promise.all(
+    [IDS.legacyWordOfDay, ...named.map((item) => item.identifier)].map((id) =>
+      Notifications.cancelScheduledNotificationAsync(id).catch(() => {})
+    )
+  );
+  if (!enabled || !words) return;
+
+  const now = new Date();
+  for (let offset = 0; offset < words.length; offset++) {
+    const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset, 9, 0, 0);
+    // The server changes the word at midnight UTC.
+    const word = words.find(({ dayIndex }) => dayIndex === Math.floor(at.getTime() / 86400000));
+    if (at <= now || !word) continue;
+    const count = word.count ?? 0;
+    await Notifications.scheduleNotificationAsync({
+      identifier: `${IDS.wordOfDayPrefix}${localDateTag(at)}`,
+      content: toContent({
+        title: count >= MIN_WORD_COUNT ? t("notifications.wordCountTitle", { count }) : t("notifications.wordQuranTitle"),
+        body: t("notifications.wordMeaningBody"),
+        data: {
+          screen: "vocabulary",
+          wordId: word.id,
+          action: t("notifications.actionMeaning"),
+          picture: {
+            kind: "word",
+            arabic: word.arabic,
+            count: count >= MIN_WORD_COUNT ? count : 0,
+            label: t("notifications.wordOfTheDay"),
+            means: t("notifications.itMeans"),
+          },
+        },
+      }),
       trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: at, channelId: REMINDER_CHANNEL_ID },
     });
   }
@@ -211,7 +346,8 @@ export async function setupNotificationSchedules(
   currentStreak: number,
   streakGoalDays?: number | null,
   // True once today's daily goal is met: no reminder tonight.
-  skipToday = false
+  skipToday = false,
+  plan?: ReminderPlan | null
 ): Promise<void> {
   const Notifications = await getNotifications();
   if (!Notifications) return;
@@ -221,40 +357,16 @@ export async function setupNotificationSchedules(
 
   await ensureReminderChannel(Notifications);
 
-  let risk;
-  if (!skipToday && prefs.streakRiskEnabled && currentStreak >= 3) {
-    const left = streakGoalDays ? streakGoalDays - currentStreak : 0;
-    if (streakGoalDays && left > 0) {
-      const one = left === 1 ? "One" : "";
-      risk = {
-        title: t(`notifications.goalTitle${one}`, { left, goal: streakGoalDays }),
-        body: t(`notifications.goalBody${one}`, { next: left - 1 }),
-      };
-    } else {
-      risk = { title: t("notifications.streakTitle", { next: currentStreak + 1 }), body: t("notifications.streakBody") };
-    }
-  }
+  const risk =
+    !skipToday && prefs.streakRiskEnabled && currentStreak >= 3 ? streakReminder(currentStreak, streakGoalDays) : undefined;
   await scheduleDailyReminders(
     Notifications,
-    t("notifications.dailyTitle", { name: userName.trim() || t("notifications.friend") }),
-    t("notifications.dailyBody"),
+    dailyReminder(userName, plan?.lessonWord),
     skipToday,
     prefs.dailyReminderEnabled,
     risk
   );
-
-  if (prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled) {
-    await scheduleDailyAt(
-      IDS.wordOfDay,
-      9,
-      0,
-      t("notifications.wordTitle"),
-      t("notifications.wordBody"),
-      { screen: "vocabulary" }
-    );
-  } else {
-    await Notifications.cancelScheduledNotificationAsync(IDS.wordOfDay).catch(() => {});
-  }
+  await scheduleWordReminders(Notifications, prefs.wordOfDayEnabled ?? prefs.dailyReminderEnabled, plan?.words);
 }
 
 const SETTINGS_PREFS_KEY = "warsh_settings";
@@ -285,6 +397,7 @@ let lastApplied = 0;
 // Last known progress, so a refresh without a connection rebuilds the same
 // reminders instead of dropping tonight's.
 const REMINDER_PROGRESS_KEY = "warsh_reminder_progress_v1";
+const REMINDER_PLAN_KEY = "warsh_reminder_plan_v1";
 
 interface ReminderProgress {
   day: number;
@@ -325,7 +438,10 @@ export async function enableReminders({ ask, goalMet = false }: { ask: boolean; 
   }
   if (!granted) return;
 
-  const progressRes = await api.get("/api/progress").catch(() => null);
+  const [progressRes, planRes] = await Promise.all([
+    api.get("/api/progress").catch(() => null),
+    api.get("/api/notifications/plan").catch(() => null),
+  ]);
 
   return enqueue(async () => {
     if (startedSession !== session || order < lastApplied) return;
@@ -347,6 +463,18 @@ export async function enableReminders({ ask, goalMet = false }: { ask: boolean; 
       await AsyncStorage.setItem(progressKey, JSON.stringify(progress)).catch(() => {});
     }
 
+    // Offline, the last plan still holds, unless its lesson was just finished.
+    const planKey = `${REMINDER_PLAN_KEY}_${user?.id ?? ""}`;
+    let plan: ReminderPlan | null = planRes?.data.data ?? null;
+    if (plan) {
+      await AsyncStorage.setItem(planKey, JSON.stringify(plan)).catch(() => {});
+    } else if (goalMet) {
+      await AsyncStorage.removeItem(planKey).catch(() => {});
+    } else {
+      const saved = await AsyncStorage.getItem(planKey).catch(() => null);
+      plan = saved ? JSON.parse(saved) : null;
+    }
+
     // Read preferences here, not before the request, so a switch changed while
     // it was in flight is respected.
     const rawPrefs = await AsyncStorage.getItem(SETTINGS_PREFS_KEY);
@@ -361,7 +489,8 @@ export async function enableReminders({ ask, goalMet = false }: { ask: boolean; 
       fresh?.userName ?? user?.name ?? "",
       progress.streak,
       progress.streakGoalDays,
-      progress.dailyGoalMet
+      progress.dailyGoalMet,
+      plan
     );
   });
 }
@@ -384,7 +513,38 @@ export async function initReminders(): Promise<void> {
   }
 }
 
-export async function fireMilestoneNotification(milestoneKey: string, arabicTitle: string): Promise<void> {
+export interface EarnedMilestone {
+  key: string;
+  /** Its Arabic name. */
+  title: string;
+  xpReward: number;
+  /** Drawing of its icon, on a 24 grid. */
+  icon?: readonly string[];
+}
+
+// Milestones earned but not shown yet. The milestone screen tells the learner
+// itself, so a notification is sent only if they leave the app before it.
+let unseenMilestones: EarnedMilestone[] = [];
+let watchingForLeave = false;
+
+export function announceMilestonesOnLeave(milestones: EarnedMilestone[]) {
+  if (Platform.OS === "web") return;
+  unseenMilestones = milestones;
+  if (watchingForLeave) return;
+  watchingForLeave = true;
+  AppState.addEventListener("change", (state) => {
+    if (state !== "background") return;
+    const leaving = unseenMilestones;
+    unseenMilestones = [];
+    for (const milestone of leaving) fireMilestoneNotification(milestone).catch(() => {});
+  });
+}
+
+export function markMilestonesSeen() {
+  unseenMilestones = [];
+}
+
+export async function fireMilestoneNotification({ key, title, xpReward, icon }: EarnedMilestone): Promise<void> {
   const Notifications = await getNotifications();
   if (!Notifications) return;
 
@@ -397,15 +557,18 @@ export async function fireMilestoneNotification(milestoneKey: string, arabicTitl
   if (raw && JSON.parse(raw).milestoneEnabled === false) return;
   // What was achieved in plain words; a milestone this version does not know
   // yet falls back to its Arabic name.
-  const meaningKey = `milestones.meaning.${milestoneKey}`;
+  const meaningKey = `milestones.meaning.${key}`;
   const meaning = t(meaningKey);
   await Notifications.scheduleNotificationAsync({
-    content: {
-      title: meaning === meaningKey ? arabicTitle : meaning,
+    content: toContent({
+      title: meaning === meaningKey ? title : meaning,
       body: t("notifications.milestoneBody"),
-      data: { screen: "milestones" },
-      sound: false,
-    },
+      data: {
+        screen: "milestones",
+        action: t("notifications.actionMilestone"),
+        picture: { kind: "milestone", arabic: title, points: t("milestones.points", { count: xpReward }), icon: icon ?? [] },
+      },
+    }),
     // On Android a bare `null` trigger also lands in "Miscellaneous";
     // a channel-only trigger still fires immediately.
     trigger: Platform.OS === "android" ? { channelId: REMINDER_CHANNEL_ID } : null,
@@ -414,6 +577,7 @@ export async function fireMilestoneNotification(milestoneKey: string, arabicTitl
 
 export function cancelAllNotifications() {
   session++;
+  unseenMilestones = [];
   return enqueue(cancelSchedules);
 }
 
@@ -432,13 +596,13 @@ export async function clearNotificationBadge(): Promise<void> {
 }
 
 export async function addNotificationResponseListener(
-  onScreen: (screen: string | undefined) => void
+  onScreen: (screen: string | undefined, wordId: string | undefined) => void
 ): Promise<{ remove: () => void } | null> {
   const Notifications = await getNotifications();
   if (!Notifications) return null;
 
   return Notifications.addNotificationResponseReceivedListener((response) => {
-    const screen = response.notification.request.content.data?.screen;
-    onScreen(typeof screen === "string" ? screen : undefined);
+    const { screen, wordId } = response.notification.request.content.data ?? {};
+    onScreen(typeof screen === "string" ? screen : undefined, typeof wordId === "string" ? wordId : undefined);
   });
 }

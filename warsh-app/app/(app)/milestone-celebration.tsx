@@ -1,11 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { BrandButton } from "@components/BrandButton";
 import { MilestoneCard } from "@components/celebration/MilestoneCard";
-import type { IconName } from "@components/Icon";
+import { markMilestonesSeen } from "@services/notifications";
 import { useT } from "@i18n/index";
 import { shouldOfferCommitmentPrompt } from "@services/commitmentPrompt";
 import { useAuthStore } from "@stores/authStore";
@@ -17,6 +17,7 @@ import {
   Spacing,
   WarshPalette,
 } from "../../constants/theme";
+import { isKnownMilestone, milestoneIcon } from "../../constants/milestoneIcons";
 
 type Achievement = {
   key: string;
@@ -25,30 +26,6 @@ type Achievement = {
   xpReward: number;
 };
 
-
-const BADGE_MAP: Record<string, IconName> = {
-  first_lesson: "book-outline",
-  first_chapter: "sparkles-outline",
-  streak_3: "flame-outline",
-  streak_7: "flame-outline",
-  streak_30: "trophy-outline",
-  xp_100: "sparkles-outline",
-  xp_500: "star-outline",
-  xp_1000: "moon-outline",
-  lessons_10: "library-outline",
-  first_noor: "leaf-outline",
-  first_shadow_repeat: "mic-outline",
-  first_spoken_lesson: "chatbubble-ellipses-outline",
-  phrases_10: "chatbubble-outline",
-  phrases_50: "chatbubbles-outline",
-  phrases_100: "ribbon-outline",
-  phrases_250: "medal-outline",
-  phrases_500: "trophy-outline",
-};
-
-function getBadge(key: string): IconName {
-  return BADGE_MAP[key] ?? "sparkles-outline";
-}
 
 export default function MilestoneCelebrationScreen() {
   const router = useRouter();
@@ -70,6 +47,7 @@ export default function MilestoneCelebrationScreen() {
   })();
 
   const [index, setIndex] = useState(0);
+  useEffect(markMilestonesSeen, []);
   const current = achievements[index];
   const isLast = index === achievements.length - 1;
 
@@ -109,9 +87,9 @@ export default function MilestoneCelebrationScreen() {
         <MilestoneCard
           key={index}
           eyebrow={t("milestones.celebration.eyebrow")}
-          icon={getBadge(current.key)}
+          icon={milestoneIcon(current.key)}
           arabic={current.titleAr ?? current.title}
-          meaning={current.key in BADGE_MAP ? t(`milestones.meaning.${current.key}`) : null}
+          meaning={isKnownMilestone(current.key) ? t(`milestones.meaning.${current.key}`) : null}
           points={t("milestones.points", { count: current.xpReward })}
           blessing={t("milestones.celebration.blessing")}
         />

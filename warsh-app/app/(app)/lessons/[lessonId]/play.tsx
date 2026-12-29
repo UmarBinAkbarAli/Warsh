@@ -9,6 +9,7 @@ import { AnswerContours, AnswerProgressFill, AnswerRise, AnsweredWord } from "@c
 import { useAnswerMotion } from "@components/answer/answerMotion";
 import { AnswerOptions, type AnswerTone } from "@components/answer/AnswerOptions";
 import { ArabicText } from "@components/ArabicText";
+import { ICON_SHAPES } from "@components/icons/shapes";
 import { LessonCompleteCard } from "@components/celebration/LessonCompleteCard";
 import { StreakStep } from "@components/celebration/StreakStep";
 import { BrandButton } from "@components/BrandButton";
@@ -16,9 +17,10 @@ import { PlayButton } from "@components/PlayButton";
 import { ShadowRepeatExercise } from "@components/ShadowRepeatExercise";
 import { getConversationLab, LabCanDoCard, LabIntroScreen, LabListenAndPhrases, LabSpeakAndMission } from "@components/ConversationLab";
 import { Animation, Colors, Fonts, FontSizes, LineHeights, Radii, Spacing, WarshAlpha, WarshPalette, desktopFontSize, desktopLineHeight } from "../../../../constants/theme";
+import { milestoneIcon } from "../../../../constants/milestoneIcons";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { CHECKPOINT_MAX_BEAT, CHECKPOINT_MIN_BEAT, lessonCheckpointKey } from "@services/lessonCheckpoint";
-import { enableReminders, fireMilestoneNotification } from "@services/notifications";
+import { announceMilestonesOnLeave, enableReminders } from "@services/notifications";
 import { analyticsErrorCode, track as sendAnalyticsEvent, trackLessonStarted, trackLessonCompleted, trackMilestoneUnlocked } from "@services/analytics";
 import { pickLocalized, useLanguage, useTranslationLanguage } from "@services/language";
 import { useT } from "@i18n/index";
@@ -881,8 +883,9 @@ export function LessonPlayer({ preview }: { preview?: LessonPreview }) {
         // afterwards this renews the week of reminders and skips tonight's
         // once the daily goal is met.
         enableReminders({ ask: true, goalMet: dailyGoalMet }).catch(() => {});
-        for (const achievement of achievements as { key: string; title: string; xpReward: number }[]) {
-          fireMilestoneNotification(achievement.key, achievement.title).catch(() => {});
+        const earned = achievements as { key: string; title: string; xpReward: number }[];
+        announceMilestonesOnLeave(earned.map((item) => ({ ...item, icon: ICON_SHAPES[milestoneIcon(item.key)].line })));
+        for (const achievement of earned) {
           trackMilestoneUnlocked(achievement.key ?? "", achievement.title, achievement.xpReward ?? 0);
         }
       } catch (err: any) {
