@@ -1,257 +1,71 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 2, Lesson 1 — Tanween (نَكِرَة). 12 masculine nouns introduced as indefinite. Grammar hook: tanween = 'a'. Authored against warsh-content-schema.ts v1.0.",
-    "chapter_order": 2,
-    "lesson_order": 1,
-    "estimated_minutes": 10,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
       "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
       "en": "And worship Me. This is a straight path.",
       "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
+      "ayah": 61,
+      "label": "Ya-Sin 36:61",
+      "surah": 36,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
     },
+    "autoplay": true,
     "noor_intro": {
       "en": "Look at the end of صِرَاطٌ in this ayah. That mark is tanween. You’ll see it again in كِتَابٌ (kitābun), meaning “a book.”",
       "ur": "اس آیت میں صِرَاطٌ کے آخر کو دیکھیں۔ وہاں تنوین ہے۔ یہی علامت كِتَابٌ (کِتابُن) میں بھی ہے، جس کا مطلب ہے «کوئی کتاب»۔"
-    },
-    "autoplay": true
-  },
-  "discover_cards": [
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "The -un ending",
-        "ar": "التَّنْوِين — عَلَامَة النَّكِرَة",
-        "ur": "آخر میں «اُن» کی آواز"
-      },
-      "explanation": {
-        "en": "The gold mark above the last letter of كِتَابٌ adds the -un ending. Read the word as kitābun. Here it means “a book.”",
-        "ur": "كِتَابٌ کے آخری حرف کے اوپر سنہری علامت سے «اُن» کی آواز آتی ہے۔ اسے کِتابُن پڑھیں۔ یہاں اس کا مطلب «کوئی کتاب» ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l01-card-01-tanween-87c7cd3b3da7.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "كِتَابٌ",
-        "ar_plain": "كتاب",
-        "translit": "kitābun",
-        "en": "a book",
-        "ur": "کوئی کتاب"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-02-kitabun-299e82ea4771.mp3",
-      "introduces_vocab": {
-        "ar_plain": "كتاب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kitab.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "قَلَمٌ",
-        "ar_plain": "قلم",
-        "translit": "qalamun",
-        "en": "a pen",
-        "ur": "کوئی قلم"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-03-qalamun-63c611e11eac.mp3",
-      "introduces_vocab": {
-        "ar_plain": "قلم"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/qalam.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "بَيْتٌ",
-        "ar_plain": "بيت",
-        "translit": "baytun",
-        "en": "a house",
-        "ur": "کوئی گھر"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/59ee1824561aeee8f3fca5811dd3ffa89160abff61d4fead1e54d9e8881205a4.mp3",
-      "introduces_vocab": {
-        "ar_plain": "بيت"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bayt.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "مَسْجِدٌ",
-        "ar_plain": "مسجد",
-        "translit": "masjidun",
-        "en": "a mosque",
-        "ur": "کوئی مسجد"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-05-masjidun-4159968d1b05.mp3",
-      "introduces_vocab": {
-        "ar_plain": "مسجد"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/masjid.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "رَجُلٌ",
-        "ar_plain": "رجل",
-        "translit": "rajulun",
-        "en": "a man",
-        "ur": "کوئی آدمی"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-06-rajulun-74dd2815d3d6.mp3",
-      "explanation": {
-        "en": "رَجُلٌ — a man. Appears hundreds of times in the Quran — often paired with مَرْأَة (a woman). Both are masculine and feminine counterparts.",
-        "ur": "رَجُلٌ — ایک آدمی۔ قرآن میں سینکڑوں بار آتا ہے — اکثر مَرْأَة (ایک عورت) کے ساتھ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "رجل"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rajul.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "وَلَدٌ",
-        "ar_plain": "ولد",
-        "translit": "waladun",
-        "en": "a boy / a child",
-        "ur": "کوئی لڑکا / بچہ"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/7d03230196c2d219ece0104577f1f36c77ed1e9eaeb200fd5f8790f592f09866.mp3",
-      "explanation": {
-        "en": "وَلَدٌ — a child/boy. You will see this word in Al-Ikhlas: لَمْ يَلِدْ — 'He did not beget'. The verb and noun share the same root و-ل-د.",
-        "ur": "وَلَدٌ — بچہ/لڑکا۔ یہ الفظ الاخلاص میں ملے گا: لَمْ يَلِدْ — 'اس نے جنا نہیں'۔ فعل اور اسم ایک ہی جڑ و-ل-د رکھتے ہیں۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "ولد"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/walad.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "طَالِبٌ",
-        "ar_plain": "طالب",
-        "translit": "ṭālibun",
-        "en": "a student",
-        "ur": "کوئی طالب علم"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/29793e4819b8d6da1ae857423f03021f8aaf77d9273b6a64f5e9e92af8ecaa3a.mp3",
-      "introduces_vocab": {
-        "ar_plain": "طالب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/talib.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "أُسْتَاذٌ",
-        "ar_plain": "أستاذ",
-        "translit": "ustādhun",
-        "en": "a teacher",
-        "ur": "کوئی استاد"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/catalog/v1/fc48c8534bef84bfe21374b40e9d7e2490ffbc4414189576ab955468b9eec5cc.mp3",
-      "introduces_vocab": {
-        "ar_plain": "أستاذ"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l01-card-09-teacher-93d50af3ae0c.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "بَابٌ",
-        "ar_plain": "باب",
-        "translit": "bābun",
-        "en": "a door / a chapter",
-        "ur": "کوئی دروازہ / باب"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-10-baabun-f08e0ce78506.mp3",
-      "explanation": {
-        "en": "بَابٌ means both 'a door' and 'a chapter' (in a book). The chapters of this app are also called أبواب — plural of بَاب.",
-        "ur": "بابٌ کا مطلب 'دروازہ' اور 'باب' (کتاب کا) دونوں ہے۔ اس ایپ کے ابواب بھی أبواب — بابٌ کی جمع — کہلاتے ہیں۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "باب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bab.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "كُرْسِيٌّ",
-        "ar_plain": "كرسي",
-        "translit": "kursiyyun",
-        "en": "a chair / a throne",
-        "ur": "کوئی کرسی"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-11-kursiyyun-95eae645021e.mp3",
-      "explanation": {
-        "en": "كُرْسِيٌّ — a chair. You have heard it in آيَة الْكُرْسِيِّ — the Verse of the Throne (Al-Baqarah 2:255). There, الْكُرْسِيُّ refers to Allah's Throne extending over the heavens and earth.",
-        "ur": "كُرْسِيٌّ — کرسی۔ آپ نے آيَة الْكُرْسِيِّ میں سنا ہوگا — البقرة 2:255۔ وہاں الْكُرْسِيُّ اللہ کے اس عرش کی طرف اشارہ ہے جو آسمانوں اور زمین پر محیط ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "كرسي"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kursi.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "سُوقٌ",
-        "ar_plain": "سوق",
-        "translit": "sūqun",
-        "en": "a market / a bazaar",
-        "ur": "کوئی بازار"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-12-suqun-516071d90515.mp3",
-      "introduces_vocab": {
-        "ar_plain": "سوق"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/suq.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "طَرِيقٌ",
-        "ar_plain": "طريق",
-        "translit": "ṭarīqun",
-        "en": "a path / a road / a way",
-        "ur": "کوئی راستہ"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-13-tariqun-71bae16c24f5.mp3",
-      "explanation": {
-        "en": "طَرِيقٌ — a path or road. Related to الصِّرَاطَ الْمُسْتَقِيمَ (the straight path) — the guidance you ask for in every prayer. طَرِيق and صِرَاط both mean 'path' in Arabic.",
-        "ur": "طَرِيقٌ — راستہ۔ الصِّرَاطَ الْمُسْتَقِيمَ (سیدھا راستہ) سے تعلق — وہ ہدایت جو آپ ہر نماز میں مانگتے ہیں۔ طَرِيق اور صِرَاط دونوں عربی میں 'راستہ' ہیں۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "طريق"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/tariq.webp"
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 2, Lesson 1 — Tanween (نَكِرَة). 12 masculine nouns introduced as indefinite. Grammar hook: tanween = 'a'. Authored against warsh-content-schema.ts v1.0.",
+    "xp_reward": 10,
+    "lesson_order": 1,
+    "chapter_order": 2,
+    "estimated_minutes": 10
+  },
+  "close": {
+    "noor_message": {
+      "en": "Twelve words — all with tanween (ٌ), all indefinite, all meaning 'a ___'. رَجُلٌ، وَلَدٌ، طَالِبٌ، أُسْتَاذٌ، بَابٌ، كُرْسِيٌّ، سُوقٌ، طَرِيقٌ — and the four from Chapter 1. Next lesson: ال flips every one of these to definite.",
+      "ur": "بارہ الفاظ — سب تنوین (ٌ) کے ساتھ، سب نکرہ، سب 'ایک ___'۔ رَجُلٌ، وَلَدٌ، طَالِبٌ، أُسْتَاذٌ، بَابٌ، كُرْسِيٌّ، سُوقٌ، طَرِيقٌ — اور باب 1 کے چار۔ اگلا سبق: ال ان سب کو معرفہ بنا دے گا۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "وَجَاءَ مِنْ أَقْصَا الْمَدِينَةِ رَجُلٌ يَسْعَىٰ قَالَ يَا قَوْمِ اتَّبِعُوا الْمُرْسَلِينَ",
+      "en": "And from the farthest part of the city a man came running. He said: O my people, follow the messengers.",
+      "ur": "اور شہر کے دور کنارے سے ایک آدمی دوڑتا ہوا آیا۔ اس نے کہا: اے میری قوم! رسولوں کی پیروی کرو۔",
+      "ayah": 20,
+      "label": "Ya-Sin 36:20",
+      "surah": 36,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036020.mp3"
+    },
+    "concept_name": {
+      "ar": "رَجُلٌ فِي الْقُرْآن",
+      "en": "رَجُلٌ — 'a man' in the Quran",
+      "ur": "قرآن میں رَجُلٌ — 'ایک آدمی'"
+    },
+    "noor_explanation": {
+      "en": "رَجُلٌ with tanween means 'a man' — one person, not yet named or known. This is how the Quran introduces someone for the first time: a man came running from the farthest part of the city. You already know this word from today's lesson. Next lesson, ال will turn 'a man' into 'the man'.",
+      "ur": "رَجُلٌ تنوین کے ساتھ ہو تو مطلب ہے 'ایک آدمی' — ایک شخص جس کا ابھی نام یا پہچان نہیں بتائی گئی۔ قرآن کسی کو پہلی بار متعارف کراتا ہے تو ایسے ہی کہتا ہے: شہر کے دور کنارے سے ایک آدمی دوڑتا ہوا آیا۔ یہ لفظ آپ آج کے سبق میں سیکھ چکے ہیں۔ اگلے سبق میں ال 'ایک آدمی' کو 'وہ آدمی' بنا دے گا۔"
+    },
+    "highlighted_words": [
+      "رَجُلٌ"
+    ],
+    "highlighted_word_indices": [
+      4
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch02-l01-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "كِتَابٌ",
-        "ar_plain": "كتاب",
-        "translit": "kitābun",
         "en": "a book",
-        "ur": "ایک کتاب"
+        "ur": "ایک کتاب",
+        "ar_plain": "كتاب",
+        "translit": "kitābun"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-02-kitabun-299e82ea4771.mp3",
       "options": [
         {
           "en": "the book",
@@ -270,6 +84,8 @@
           "ur": "ایک دروازہ"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/041-bfa3f2501810.mp3",
       "correct_index": 2,
       "explanation_on_wrong": {
         "en": "The ٌ (tanween) marks indefinite — 'a book', not 'the book'. 'The book' is الْكِتَابُ — you'll learn that in Lesson 2.",
@@ -279,15 +95,13 @@
     {
       "id": "ch02-l01-ex02",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "رَجُلٌ",
-        "ar_plain": "رجل",
-        "translit": "rajulun",
         "en": "a man",
-        "ur": "ایک آدمی"
+        "ur": "ایک آدمی",
+        "ar_plain": "رجل",
+        "translit": "rajulun"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-06-rajulun-74dd2815d3d6.mp3",
       "options": [
         {
           "en": "a student",
@@ -306,20 +120,20 @@
           "ur": "ایک آدمی"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/045-71553d057dfb.mp3",
       "correct_index": 3
     },
     {
       "id": "ch02-l01-ex03",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "كُرْسِيٌّ",
-        "ar_plain": "كرسي",
-        "translit": "kursiyyun",
         "en": "a chair",
-        "ur": "ایک کرسی"
+        "ur": "ایک کرسی",
+        "ar_plain": "كرسي",
+        "translit": "kursiyyun"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/lessons/ch02-l01-card-11-kursiyyun-95eae645021e.mp3",
       "options": [
         {
           "en": "a market",
@@ -338,21 +152,24 @@
           "ur": "ایک دروازہ"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/050-61d216eec5c8.mp3",
       "correct_index": 1
     },
     {
       "id": "ch02-l01-ex04",
       "type": "TRUE_FALSE",
       "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/047-5c55457cc065.mp3",
       "statement": {
         "en": "The ٌ at the end of طَالِبٌ means this word is definite — 'the student'.",
         "ur": "طَالِبٌ کے آخر میں ٌ کا مطلب ہے یہ لفظ معرفہ ہے — 'وہ طالب علم'۔",
         "ar_example": {
           "ar": "طَالِبٌ",
-          "ar_plain": "طالب",
-          "translit": "ṭālibun",
           "en": "a student (indefinite)",
-          "ur": "ایک طالب علم (غیر معینہ)"
+          "ur": "ایک طالب علم (غیر معینہ)",
+          "ar_plain": "طالب",
+          "translit": "ṭālibun"
         }
       },
       "correct_answer": false,
@@ -368,31 +185,31 @@
       "left_column": [
         {
           "ar": "كِتَابٌ",
-          "ar_plain": "كتاب",
-          "translit": "kitābun",
           "en": "a book",
-          "ur": "ایک کتاب"
+          "ur": "ایک کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābun"
         },
         {
           "ar": "قَلَمٌ",
-          "ar_plain": "قلم",
-          "translit": "qalamun",
           "en": "a pen",
-          "ur": "ایک قلم"
+          "ur": "ایک قلم",
+          "ar_plain": "قلم",
+          "translit": "qalamun"
         },
         {
           "ar": "بَيْتٌ",
-          "ar_plain": "بيت",
-          "translit": "baytun",
           "en": "a house",
-          "ur": "ایک گھر"
+          "ur": "ایک گھر",
+          "ar_plain": "بيت",
+          "translit": "baytun"
         },
         {
           "ar": "مَسْجِدٌ",
-          "ar_plain": "مسجد",
-          "translit": "masjidun",
           "en": "a mosque",
-          "ur": "ایک مسجد"
+          "ur": "ایک مسجد",
+          "ar_plain": "مسجد",
+          "translit": "masjidun"
         }
       ],
       "right_column": [
@@ -439,31 +256,31 @@
       "left_column": [
         {
           "ar": "رَجُلٌ",
-          "ar_plain": "رجل",
-          "translit": "rajulun",
           "en": "a man",
-          "ur": "ایک آدمی"
+          "ur": "ایک آدمی",
+          "ar_plain": "رجل",
+          "translit": "rajulun"
         },
         {
           "ar": "وَلَدٌ",
-          "ar_plain": "ولد",
-          "translit": "waladun",
           "en": "a boy",
-          "ur": "ایک لڑکا"
+          "ur": "ایک لڑکا",
+          "ar_plain": "ولد",
+          "translit": "waladun"
         },
         {
           "ar": "طَالِبٌ",
-          "ar_plain": "طالب",
-          "translit": "ṭālibun",
           "en": "a student",
-          "ur": "ایک طالب علم"
+          "ur": "ایک طالب علم",
+          "ar_plain": "طالب",
+          "translit": "ṭālibun"
         },
         {
           "ar": "أُسْتَاذٌ",
-          "ar_plain": "أستاذ",
-          "translit": "ustādhun",
           "en": "a teacher",
-          "ur": "ایک استاد"
+          "ur": "ایک استاد",
+          "ar_plain": "أستاذ",
+          "translit": "ustādhun"
         }
       ],
       "right_column": [
@@ -510,31 +327,31 @@
       "left_column": [
         {
           "ar": "بَابٌ",
-          "ar_plain": "باب",
-          "translit": "bābun",
           "en": "a door",
-          "ur": "ایک دروازہ"
+          "ur": "ایک دروازہ",
+          "ar_plain": "باب",
+          "translit": "bābun"
         },
         {
           "ar": "كُرْسِيٌّ",
-          "ar_plain": "كرسي",
-          "translit": "kursiyyun",
           "en": "a chair",
-          "ur": "ایک کرسی"
+          "ur": "ایک کرسی",
+          "ar_plain": "كرسي",
+          "translit": "kursiyyun"
         },
         {
           "ar": "سُوقٌ",
-          "ar_plain": "سوق",
-          "translit": "sūqun",
           "en": "a market",
-          "ur": "ایک مارکیٹ"
+          "ur": "ایک مارکیٹ",
+          "ar_plain": "سوق",
+          "translit": "sūqun"
         },
         {
           "ar": "طَرِيقٌ",
-          "ar_plain": "طريق",
-          "translit": "ṭarīqun",
           "en": "a path",
-          "ur": "ایک راستہ"
+          "ur": "ایک راستہ",
+          "ar_plain": "طريق",
+          "translit": "ṭarīqun"
         }
       ],
       "right_column": [
@@ -577,81 +394,266 @@
     {
       "id": "ch02-l01-ex08",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "That is a mosque.",
-        "ur": "وہ ایک مسجد ہے۔"
-      },
       "tiles": [
         {
           "ar": "مَسْجِدٌ",
-          "ar_plain": "مسجد",
-          "translit": "masjidun",
           "en": "a mosque",
-          "ur": "ایک مسجد"
+          "ur": "ایک مسجد",
+          "ar_plain": "مسجد",
+          "translit": "masjidun"
         },
         {
           "ar": "ذٰلِكَ",
-          "ar_plain": "ذلك",
-          "translit": "dhālika",
           "en": "that (m)",
-          "ur": "وہ (م)"
+          "ur": "وہ (م)",
+          "ar_plain": "ذلك",
+          "translit": "dhālika"
         },
         {
           "ar": "هَذَا",
-          "ar_plain": "هذا",
-          "translit": "hādhā",
           "en": "this (m)",
-          "ur": "یہ (م)"
+          "ur": "یہ (م)",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
         },
         {
           "ar": "طَالِبٌ",
-          "ar_plain": "طالب",
-          "translit": "ṭālibun",
           "en": "a student",
-          "ur": "ایک طالب علم"
+          "ur": "ایک طالب علم",
+          "ar_plain": "طالب",
+          "translit": "ṭālibun"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
         1,
         0
       ],
+      "target_translation": {
+        "en": "That is a mosque.",
+        "ur": "وہ ایک مسجد ہے۔"
+      },
       "explanation_on_wrong": {
         "en": "ذٰلِكَ مَسْجِدٌ — pointing word first, then the indefinite noun. ذٰلِكَ (that, far) not هَذَا (this, near).",
         "ur": "ذٰلِکَ مَسْجِدٌ — پہلے اشارہ، پھر نکرہ اسم۔ ذٰلِکَ (وہ، دور) نہ کہ هَذَا (یہ، قریب)۔"
       }
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "رَجُلٌ — 'a man' in the Quran",
-      "ar": "رَجُلٌ فِي الْقُرْآن",
-      "ur": "قرآن میں رَجُلٌ — 'ایک آدمی'"
+  "discover_cards": [
+    {
+      "type": "CONCEPT",
+      "concept": {
+        "ar": "التَّنْوِين — عَلَامَة النَّكِرَة",
+        "en": "The -un ending",
+        "ur": "آخر میں «اُن» کی آواز"
+      },
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/040-544b5a3d67d9.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l01-card-01-tanween-87c7cd3b3da7.webp",
+      "explanation": {
+        "en": "The gold mark above the last letter of كِتَابٌ adds the -un ending. Read the word as kitābun. Here it means “a book.”",
+        "ur": "كِتَابٌ کے آخری حرف کے اوپر سنہری علامت سے «اُن» کی آواز آتی ہے۔ اسے کِتابُن پڑھیں۔ یہاں اس کا مطلب «کوئی کتاب» ہے۔"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 20,
-      "label": "Ya-Sin 36:20",
-      "ar": "وَجَاءَ مِنْ أَقْصَا الْمَدِينَةِ رَجُلٌ يَسْعَىٰ قَالَ يَا قَوْمِ اتَّبِعُوا الْمُرْسَلِينَ",
-      "en": "And from the farthest part of the city a man came running. He said: O my people, follow the messengers.",
-      "ur": "اور شہر کے دور کنارے سے ایک آدمی دوڑتا ہوا آیا۔ اس نے کہا: اے میری قوم! رسولوں کی پیروی کرو۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036020.mp3"
+    {
+      "text": {
+        "ar": "كِتَابٌ",
+        "en": "a book",
+        "ur": "کوئی کتاب",
+        "ar_plain": "كتاب",
+        "translit": "kitābun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/041-bfa3f2501810.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kitab.webp",
+      "introduces_vocab": {
+        "ar_plain": "كتاب"
+      }
     },
-    "highlighted_word_indices": [
-      4
-    ],
-    "noor_explanation": {
-      "en": "رَجُلٌ with tanween means 'a man' — one person, not yet named or known. This is how the Quran introduces someone for the first time: a man came running from the farthest part of the city. You already know this word from today's lesson. Next lesson, ال will turn 'a man' into 'the man'.",
-      "ur": "رَجُلٌ تنوین کے ساتھ ہو تو مطلب ہے 'ایک آدمی' — ایک شخص جس کا ابھی نام یا پہچان نہیں بتائی گئی۔ قرآن کسی کو پہلی بار متعارف کراتا ہے تو ایسے ہی کہتا ہے: شہر کے دور کنارے سے ایک آدمی دوڑتا ہوا آیا۔ یہ لفظ آپ آج کے سبق میں سیکھ چکے ہیں۔ اگلے سبق میں ال 'ایک آدمی' کو 'وہ آدمی' بنا دے گا۔"
+    {
+      "text": {
+        "ar": "قَلَمٌ",
+        "en": "a pen",
+        "ur": "کوئی قلم",
+        "ar_plain": "قلم",
+        "translit": "qalamun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/042-cfde82c17ece.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/qalam.webp",
+      "introduces_vocab": {
+        "ar_plain": "قلم"
+      }
     },
-    "highlighted_words": [
-      "رَجُلٌ"
-    ]
-  },
-  "close": {
-    "noor_message": {
-      "en": "Twelve words — all with tanween (ٌ), all indefinite, all meaning 'a ___'. رَجُلٌ، وَلَدٌ، طَالِبٌ، أُسْتَاذٌ، بَابٌ، كُرْسِيٌّ، سُوقٌ، طَرِيقٌ — and the four from Chapter 1. Next lesson: ال flips every one of these to definite.",
-      "ur": "بارہ الفاظ — سب تنوین (ٌ) کے ساتھ، سب نکرہ، سب 'ایک ___'۔ رَجُلٌ، وَلَدٌ، طَالِبٌ، أُسْتَاذٌ، بَابٌ، كُرْسِيٌّ، سُوقٌ، طَرِيقٌ — اور باب 1 کے چار۔ اگلا سبق: ال ان سب کو معرفہ بنا دے گا۔"
+    {
+      "text": {
+        "ar": "بَيْتٌ",
+        "en": "a house",
+        "ur": "کوئی گھر",
+        "ar_plain": "بيت",
+        "translit": "baytun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/043-c6df6cc46594.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bayt.webp",
+      "introduces_vocab": {
+        "ar_plain": "بيت"
+      }
+    },
+    {
+      "text": {
+        "ar": "مَسْجِدٌ",
+        "en": "a mosque",
+        "ur": "کوئی مسجد",
+        "ar_plain": "مسجد",
+        "translit": "masjidun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/044-e6e25155c5d1.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/masjid.webp",
+      "introduces_vocab": {
+        "ar_plain": "مسجد"
+      }
+    },
+    {
+      "text": {
+        "ar": "رَجُلٌ",
+        "en": "a man",
+        "ur": "کوئی آدمی",
+        "ar_plain": "رجل",
+        "translit": "rajulun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/045-71553d057dfb.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/rajul.webp",
+      "explanation": {
+        "en": "رَجُلٌ — a man. Appears hundreds of times in the Quran — often paired with مَرْأَة (a woman). Both are masculine and feminine counterparts.",
+        "ur": "رَجُلٌ — ایک آدمی۔ قرآن میں سینکڑوں بار آتا ہے — اکثر مَرْأَة (ایک عورت) کے ساتھ۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "رجل"
+      }
+    },
+    {
+      "text": {
+        "ar": "وَلَدٌ",
+        "en": "a boy / a child",
+        "ur": "کوئی لڑکا / بچہ",
+        "ar_plain": "ولد",
+        "translit": "waladun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/046-214684b93319.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/walad.webp",
+      "explanation": {
+        "en": "وَلَدٌ — a child/boy. You will see this word in Al-Ikhlas: لَمْ يَلِدْ — 'He did not beget'. The verb and noun share the same root و-ل-د.",
+        "ur": "وَلَدٌ — بچہ/لڑکا۔ یہ الفظ الاخلاص میں ملے گا: لَمْ يَلِدْ — 'اس نے جنا نہیں'۔ فعل اور اسم ایک ہی جڑ و-ل-د رکھتے ہیں۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "ولد"
+      }
+    },
+    {
+      "text": {
+        "ar": "طَالِبٌ",
+        "en": "a student",
+        "ur": "کوئی طالب علم",
+        "ar_plain": "طالب",
+        "translit": "ṭālibun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/047-5c55457cc065.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/talib.webp",
+      "introduces_vocab": {
+        "ar_plain": "طالب"
+      }
+    },
+    {
+      "text": {
+        "ar": "أُسْتَاذٌ",
+        "en": "a teacher",
+        "ur": "کوئی استاد",
+        "ar_plain": "أستاذ",
+        "translit": "ustādhun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/048-66a3aeed8f18.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch02-l01-card-09-teacher-93d50af3ae0c.webp",
+      "introduces_vocab": {
+        "ar_plain": "أستاذ"
+      }
+    },
+    {
+      "text": {
+        "ar": "بَابٌ",
+        "en": "a door / a chapter",
+        "ur": "کوئی دروازہ / باب",
+        "ar_plain": "باب",
+        "translit": "bābun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/049-ee783568513f.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bab.webp",
+      "explanation": {
+        "en": "بَابٌ means both 'a door' and 'a chapter' (in a book). The chapters of this app are also called أبواب — plural of بَاب.",
+        "ur": "بابٌ کا مطلب 'دروازہ' اور 'باب' (کتاب کا) دونوں ہے۔ اس ایپ کے ابواب بھی أبواب — بابٌ کی جمع — کہلاتے ہیں۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "باب"
+      }
+    },
+    {
+      "text": {
+        "ar": "كُرْسِيٌّ",
+        "en": "a chair / a throne",
+        "ur": "کوئی کرسی",
+        "ar_plain": "كرسي",
+        "translit": "kursiyyun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/050-61d216eec5c8.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kursi.webp",
+      "explanation": {
+        "en": "كُرْسِيٌّ — a chair. You have heard it in آيَة الْكُرْسِيِّ — the Verse of the Throne (Al-Baqarah 2:255). There, الْكُرْسِيُّ refers to Allah's Throne extending over the heavens and earth.",
+        "ur": "كُرْسِيٌّ — کرسی۔ آپ نے آيَة الْكُرْسِيِّ میں سنا ہوگا — البقرة 2:255۔ وہاں الْكُرْسِيُّ اللہ کے اس عرش کی طرف اشارہ ہے جو آسمانوں اور زمین پر محیط ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "كرسي"
+      }
+    },
+    {
+      "text": {
+        "ar": "سُوقٌ",
+        "en": "a market / a bazaar",
+        "ur": "کوئی بازار",
+        "ar_plain": "سوق",
+        "translit": "sūqun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/051-88fcb64f6146.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/suq.webp",
+      "introduces_vocab": {
+        "ar_plain": "سوق"
+      }
+    },
+    {
+      "text": {
+        "ar": "طَرِيقٌ",
+        "en": "a path / a road / a way",
+        "ur": "کوئی راستہ",
+        "ar_plain": "طريق",
+        "translit": "ṭarīqun"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/052-eaedc2aeecc6.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/tariq.webp",
+      "explanation": {
+        "en": "طَرِيقٌ — a path or road. Related to الصِّرَاطَ الْمُسْتَقِيمَ (the straight path) — the guidance you ask for in every prayer. طَرِيق and صِرَاط both mean 'path' in Arabic.",
+        "ur": "طَرِيقٌ — راستہ۔ الصِّرَاطَ الْمُسْتَقِيمَ (سیدھا راستہ) سے تعلق — وہ ہدایت جو آپ ہر نماز میں مانگتے ہیں۔ طَرِيق اور صِرَاط دونوں عربی میں 'راستہ' ہیں۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "طريق"
+      }
     }
-  }
+  ],
+  "schema_version": "1.0"
 }

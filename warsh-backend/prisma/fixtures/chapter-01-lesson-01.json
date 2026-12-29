@@ -1,177 +1,71 @@
 {
-  "schema_version": "1.0",
-  "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 1, Lesson 1 — First Encounter with هَذَا. One demonstrative and six masculine nouns introduced. Authored against warsh-content-schema.ts v1.0.",
-    "chapter_order": 1,
-    "lesson_order": 1,
-    "estimated_minutes": 10,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
       "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
       "en": "And worship Me. This is a straight path.",
       "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
+      "ayah": 61,
+      "label": "Ya-Sin 36:61",
+      "surah": 36,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
     },
+    "autoplay": true,
     "noor_intro": {
       "en": "Listen to this short Quranic phrase. Today you will learn هَذَا — 'this' — and six masculine nouns. By the end, you will recognise هَذَا صِرَاطٌ: 'This is a path.'",
       "ur": "اس مختصر قرآنی عبارت کو سنیں۔ آج آپ هَذا — 'یہ' — اور چھ مذکر اسم سیکھیں گے۔ سبق کے آخر تک آپ هَذا صِراطٌ کو پہچان لیں گے: 'یہ ایک راستہ ہے'۔"
-    },
-    "autoplay": true
-  },
-  "discover_cards": [
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "هَذَا",
-        "ar_plain": "هذا",
-        "translit": "hādhā",
-        "en": "this (m)",
-        "ur": "یہ (مذکر)"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/hadha-v2.webp",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/hadha.mp3",
-      "explanation": {
-        "en": "هَذَا means 'this' when pointing at something masculine and near. A book, a pen, or a mosque can all be masculine in Arabic.",
-        "ur": "هَذَا کا مطلب 'یہ' ہے جب آپ کسی مذکر اور قریب چیز کی طرف اشارہ کرتے ہیں۔ کتاب، قلم اور مسجد عربی میں مذکر ہیں۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "هذا"
-      }
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "كِتَاب",
-        "ar_plain": "كتاب",
-        "translit": "kitāb",
-        "en": "book",
-        "ur": "کتاب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kitab.webp",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/kitab.mp3",
-      "explanation": {
-        "en": "كِتَاب means 'book'. You will see this word often — the Quran refers to itself as الْكِتَاب (the Book).",
-        "ur": "کِتاب کا مطلب 'کتاب' ہے۔ قرآن خود کو الْکِتاب کہتا ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "كتاب"
-      }
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "قَلَم",
-        "ar_plain": "قلم",
-        "translit": "qalam",
-        "en": "pen",
-        "ur": "قلم"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/qalam.webp",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/qalam.mp3",
-      "explanation": {
-        "en": "قَلَم — pen. Surah 68 is called Al-Qalam — the Pen. Allah swore by it: وَالْقَلَمِ وَمَا يَسْطُرُونَ.",
-        "ur": "قَلَم — قلم۔ سورۃ 68 کا نام القلم ہے۔ اللہ نے اس کی قسم کھائی: وَالْقَلَمِ وَمَا يَسْطُرُونَ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "قلم"
-      }
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "بَيْت",
-        "ar_plain": "بيت",
-        "translit": "bayt",
-        "en": "house",
-        "ur": "گھر"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bayt.webp",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/bayt.mp3",
-      "explanation": {
-        "en": "بَيْت means house. It is masculine in Arabic, so you can say هَذَا بَيْتٌ — 'This is a house.'",
-        "ur": "بَيْت کا مطلب گھر ہے۔ یہ عربی میں مذکر ہے، اس لیے آپ کہہ سکتے ہیں: هَذَا بَيْتٌ — 'یہ ایک گھر ہے'۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "بيت"
-      }
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "مَسْجِد",
-        "ar_plain": "مسجد",
-        "translit": "masjid",
-        "en": "mosque",
-        "ur": "مسجد"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/masjid.webp",
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/masjid.mp3",
-      "explanation": {
-        "en": "مَسْجِد means mosque. It is masculine, so for a nearby mosque you can say هَذَا مَسْجِدٌ.",
-        "ur": "مَسْجِد کا مطلب مسجد ہے۔ یہ مذکر ہے، اس لیے قریب کی مسجد کے لیے آپ کہہ سکتے ہیں: هَذَا مَسْجِدٌ۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "مسجد"
-      }
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "بَاب",
-        "ar_plain": "باب",
-        "translit": "bāb",
-        "en": "door / gate",
-        "ur": "دروازہ"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/bab.mp3",
-      "explanation": {
-        "en": "بَاب means door or gate. It is masculine, so you can say هَذَا بَابٌ — 'This is a door.'",
-        "ur": "بَاب کا مطلب دروازہ یا گیٹ ہے۔ یہ مذکر ہے، اس لیے آپ کہہ سکتے ہیں: هَذَا بَابٌ — 'یہ ایک دروازہ ہے'۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "باب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bab.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "صِرَاط",
-        "ar_plain": "صراط",
-        "translit": "ṣirāṭ",
-        "en": "path / road",
-        "ur": "راستہ"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/sirat.mp3",
-      "explanation": {
-        "en": "صِرَاط means path. In today's Quran phrase, هَذَا صِرَاطٌ means 'This is a path.'",
-        "ur": "صِرَاط کا مطلب راستہ ہے۔ آج کی قرآنی عبارت میں هَذَا صِرَاطٌ کا مطلب ہے: 'یہ ایک راستہ ہے'۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "صراط"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/sirat.webp"
     }
-  ],
+  },
+  "_meta": {
+    "_note": "Chapter 1, Lesson 1 — First Encounter with هَذَا. One demonstrative and six masculine nouns introduced. Authored against warsh-content-schema.ts v1.0.",
+    "xp_reward": 10,
+    "lesson_order": 1,
+    "chapter_order": 1,
+    "estimated_minutes": 10
+  },
+  "close": {
+    "noor_message": {
+      "en": "You learned هَذَا and six Arabic nouns. You can now read هَذَا صِرَاطٌ — 'This is a path.' That is a strong first step.",
+      "ur": "آپ نے هَذَا اور چھ عربی اسم سیکھے۔ اب آپ هَذَا صِرَاطٌ — 'یہ ایک راستہ ہے' — پڑھ سکتے ہیں۔ یہ ایک مضبوط پہلا قدم ہے۔"
+    }
+  },
+  "reveal": {
+    "ayah": {
+      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
+      "en": "And worship Me. This is a straight path.",
+      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
+      "ayah": 61,
+      "label": "Ya-Sin 36:61",
+      "surah": 36,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    },
+    "concept_name": {
+      "ar": "هَذَا فِي الْقُرْآن",
+      "en": "هَذَا in the Quran",
+      "ur": "قرآن میں هَذَا"
+    },
+    "noor_explanation": {
+      "en": "You learned هَذَا — 'this'. Here it appears in the Quran with صِرَاط, 'path': هَذَا صِرَاطٌ — 'This is a path.'",
+      "ur": "آپ نے هَذَا — 'یہ' — سیکھا۔ یہاں یہ قرآن میں صِرَاط، یعنی 'راستہ'، کے ساتھ آتا ہے: هَذَا صِرَاطٌ — 'یہ ایک راستہ ہے'۔"
+    },
+    "highlighted_words": [
+      "هَـٰذَا"
+    ],
+    "highlighted_word_indices": [
+      3
+    ]
+  },
+  "template": "STANDARD",
   "exercises": [
     {
       "id": "ch01-l01-ex01",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "هَذَا",
-        "ar_plain": "هذا",
-        "translit": "hādhā",
         "en": "this (masculine)",
-        "ur": "یہ (مذکر)"
+        "ur": "یہ (مذکر)",
+        "ar_plain": "هذا",
+        "translit": "hādhā"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/hadha.mp3",
       "options": [
         {
           "en": "that",
@@ -190,6 +84,8 @@
           "ur": "کہاں"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/001-e427e2caa9d0.mp3",
       "correct_index": 1,
       "explanation_on_wrong": {
         "en": "هَذَا points at something near. The word for 'that' (far) is ذَلِكَ — you'll meet it next lesson.",
@@ -199,15 +95,13 @@
     {
       "id": "ch01-l01-ex03",
       "type": "TAP_TRANSLATION",
-      "xp_value": 1,
       "prompt": {
         "ar": "صِرَاط",
-        "ar_plain": "صراط",
-        "translit": "ṣirāṭ",
         "en": "path",
-        "ur": "راستہ"
+        "ur": "راستہ",
+        "ar_plain": "صراط",
+        "translit": "ṣirāṭ"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/sirat.mp3",
       "options": [
         {
           "en": "door",
@@ -226,6 +120,8 @@
           "ur": "کتاب"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/007-cee6e9bdb832.mp3",
       "correct_index": 2
     },
     {
@@ -235,31 +131,31 @@
       "left_column": [
         {
           "ar": "كِتَاب",
-          "ar_plain": "كتاب",
-          "translit": "kitāb",
           "en": "book",
-          "ur": "کتاب"
+          "ur": "کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitāb"
         },
         {
           "ar": "قَلَم",
-          "ar_plain": "قلم",
-          "translit": "qalam",
           "en": "pen",
-          "ur": "قلم"
+          "ur": "قلم",
+          "ar_plain": "قلم",
+          "translit": "qalam"
         },
         {
           "ar": "بَيْت",
-          "ar_plain": "بيت",
-          "translit": "bayt",
           "en": "house",
-          "ur": "گھر"
+          "ur": "گھر",
+          "ar_plain": "بيت",
+          "translit": "bayt"
         },
         {
           "ar": "مَسْجِد",
-          "ar_plain": "مسجد",
-          "translit": "masjid",
           "en": "mosque",
-          "ur": "مسجد"
+          "ur": "مسجد",
+          "ar_plain": "مسجد",
+          "translit": "masjid"
         }
       ],
       "right_column": [
@@ -306,17 +202,17 @@
       "left_column": [
         {
           "ar": "بَاب",
-          "ar_plain": "باب",
-          "translit": "bāb",
           "en": "door",
-          "ur": "دروازہ"
+          "ur": "دروازہ",
+          "ar_plain": "باب",
+          "translit": "bāb"
         },
         {
           "ar": "صِرَاط",
-          "ar_plain": "صراط",
-          "translit": "ṣirāṭ",
           "en": "path",
-          "ur": "راستہ"
+          "ur": "راستہ",
+          "ar_plain": "صراط",
+          "translit": "ṣirāṭ"
         }
       ],
       "right_column": [
@@ -343,45 +239,45 @@
     {
       "id": "ch01-l01-ex07",
       "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "This is a book.",
-        "ur": "یہ ایک کتاب ہے۔"
-      },
       "tiles": [
         {
           "ar": "كِتَابٌ",
-          "ar_plain": "كتاب",
-          "translit": "kitābun",
           "en": "book",
-          "ur": "کتاب"
+          "ur": "کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābun"
         },
         {
           "ar": "هَذَا",
-          "ar_plain": "هذا",
-          "translit": "hādhā",
           "en": "this",
-          "ur": "یہ"
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
         },
         {
           "ar": "قَلَمٌ",
-          "ar_plain": "قلم",
-          "translit": "qalamun",
           "en": "pen",
-          "ur": "قلم"
+          "ur": "قلم",
+          "ar_plain": "قلم",
+          "translit": "qalamun"
         },
         {
           "ar": "بَيْتٌ",
-          "ar_plain": "بيت",
-          "translit": "baytun",
           "en": "house",
-          "ur": "گھر"
+          "ur": "گھر",
+          "ar_plain": "بيت",
+          "translit": "baytun"
         }
       ],
+      "xp_value": 1,
       "correct_order": [
         1,
         0
       ],
+      "target_translation": {
+        "en": "This is a book.",
+        "ur": "یہ ایک کتاب ہے۔"
+      },
       "explanation_on_wrong": {
         "en": "Put هَذَا first, then the noun: هَذَا كِتَابٌ. Focus on that order; you will learn the -un ending in Chapter 2.",
         "ur": "پہلے هَذَا، پھر اسم: هَذَا كِتَابٌ۔ ابھی اسی ترتیب پر توجہ دیں؛ -un کی آواز آپ باب 2 میں سیکھیں گے۔"
@@ -389,65 +285,67 @@
     },
     {
       "id": "ch01-l01-ex08",
-      "type": "FILL_BLANK",
-      "xp_value": 1,
-      "mode": "TAP",
-      "sentence_ar": "___ بَيْتٌ",
       "hint": {
         "en": "This is a house.",
         "ur": "یہ ایک گھر ہے۔"
       },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
       "options": [
         {
           "ar": "كِتَابٌ",
-          "ar_plain": "كتاب",
-          "translit": "kitābun",
           "en": "book",
-          "ur": "کتاب"
+          "ur": "کتاب",
+          "ar_plain": "كتاب",
+          "translit": "kitābun"
         },
         {
           "ar": "هَذَا",
-          "ar_plain": "هذا",
-          "translit": "hādhā",
           "en": "this",
-          "ur": "یہ"
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
         },
         {
           "ar": "قَلَمٌ",
-          "ar_plain": "قلم",
-          "translit": "qalamun",
           "en": "pen",
-          "ur": "قلم"
+          "ur": "قلم",
+          "ar_plain": "قلم",
+          "translit": "qalamun"
         },
         {
           "ar": "مَسْجِدٌ",
-          "ar_plain": "مسجد",
-          "translit": "masjidun",
           "en": "mosque",
-          "ur": "مسجد"
+          "ur": "مسجد",
+          "ar_plain": "مسجد",
+          "translit": "masjidun"
         }
       ],
+      "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/008-7102004fac92.mp3",
+      "sentence_ar": "___ بَيْتٌ",
       "correct_answer": {
         "ar": "هَذَا",
-        "ar_plain": "هذا",
-        "translit": "hādhā",
         "en": "this",
-        "ur": "یہ"
+        "ur": "یہ",
+        "ar_plain": "هذا",
+        "translit": "hādhā"
       }
     },
     {
       "id": "ch01-l01-ex09",
       "type": "TRUE_FALSE",
       "xp_value": 1,
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/005-ce5e676eab23.mp3",
       "statement": {
         "en": "The word مَسْجِد means 'pen'.",
         "ur": "لفظ مسجد کا مطلب 'قلم' ہے۔",
         "ar_example": {
           "ar": "مَسْجِد",
-          "ar_plain": "مسجد",
-          "translit": "masjid",
           "en": "mosque",
-          "ur": "مسجد"
+          "ur": "مسجد",
+          "ar_plain": "مسجد",
+          "translit": "masjid"
         }
       },
       "correct_answer": false,
@@ -457,36 +355,140 @@
       }
     }
   ],
-  "reveal": {
-    "concept_name": {
-      "en": "هَذَا in the Quran",
-      "ar": "هَذَا فِي الْقُرْآن",
-      "ur": "قرآن میں هَذَا"
+  "discover_cards": [
+    {
+      "text": {
+        "ar": "هَذَا",
+        "en": "this (m)",
+        "ur": "یہ (مذکر)",
+        "ar_plain": "هذا",
+        "translit": "hādhā"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/001-e427e2caa9d0.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/hadha-v2.webp",
+      "explanation": {
+        "en": "هَذَا means 'this' when pointing at something masculine and near. A book, a pen, or a mosque can all be masculine in Arabic.",
+        "ur": "هَذَا کا مطلب 'یہ' ہے جب آپ کسی مذکر اور قریب چیز کی طرف اشارہ کرتے ہیں۔ کتاب، قلم اور مسجد عربی میں مذکر ہیں۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "هذا"
+      }
     },
-    "ayah": {
-      "surah": 36,
-      "ayah": 61,
-      "label": "Ya-Sin 36:61",
-      "ar": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌۭ",
-      "en": "And worship Me. This is a straight path.",
-      "ur": "اور میری عبادت کرو۔ یہی سیدھا راستہ ہے۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/036061.mp3"
+    {
+      "text": {
+        "ar": "كِتَاب",
+        "en": "book",
+        "ur": "کتاب",
+        "ar_plain": "كتاب",
+        "translit": "kitāb"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/002-84785d2588fc.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kitab.webp",
+      "explanation": {
+        "en": "كِتَاب means 'book'. You will see this word often — the Quran refers to itself as الْكِتَاب (the Book).",
+        "ur": "کِتاب کا مطلب 'کتاب' ہے۔ قرآن خود کو الْکِتاب کہتا ہے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "كتاب"
+      }
     },
-    "highlighted_word_indices": [
-      3
-    ],
-    "highlighted_words": [
-      "هَـٰذَا"
-    ],
-    "noor_explanation": {
-      "en": "You learned هَذَا — 'this'. Here it appears in the Quran with صِرَاط, 'path': هَذَا صِرَاطٌ — 'This is a path.'",
-      "ur": "آپ نے هَذَا — 'یہ' — سیکھا۔ یہاں یہ قرآن میں صِرَاط، یعنی 'راستہ'، کے ساتھ آتا ہے: هَذَا صِرَاطٌ — 'یہ ایک راستہ ہے'۔"
+    {
+      "text": {
+        "ar": "قَلَم",
+        "en": "pen",
+        "ur": "قلم",
+        "ar_plain": "قلم",
+        "translit": "qalam"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/003-951e760149f2.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/qalam.webp",
+      "explanation": {
+        "en": "قَلَم — pen. Surah 68 is called Al-Qalam — the Pen. Allah swore by it: وَالْقَلَمِ وَمَا يَسْطُرُونَ.",
+        "ur": "قَلَم — قلم۔ سورۃ 68 کا نام القلم ہے۔ اللہ نے اس کی قسم کھائی: وَالْقَلَمِ وَمَا يَسْطُرُونَ۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "قلم"
+      }
+    },
+    {
+      "text": {
+        "ar": "بَيْت",
+        "en": "house",
+        "ur": "گھر",
+        "ar_plain": "بيت",
+        "translit": "bayt"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/004-91578dd4538e.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bayt.webp",
+      "explanation": {
+        "en": "بَيْت means house. It is masculine in Arabic, so you can say هَذَا بَيْتٌ — 'This is a house.'",
+        "ur": "بَيْت کا مطلب گھر ہے۔ یہ عربی میں مذکر ہے، اس لیے آپ کہہ سکتے ہیں: هَذَا بَيْتٌ — 'یہ ایک گھر ہے'۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "بيت"
+      }
+    },
+    {
+      "text": {
+        "ar": "مَسْجِد",
+        "en": "mosque",
+        "ur": "مسجد",
+        "ar_plain": "مسجد",
+        "translit": "masjid"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/005-ce5e676eab23.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/masjid.webp",
+      "explanation": {
+        "en": "مَسْجِد means mosque. It is masculine, so for a nearby mosque you can say هَذَا مَسْجِدٌ.",
+        "ur": "مَسْجِد کا مطلب مسجد ہے۔ یہ مذکر ہے، اس لیے قریب کی مسجد کے لیے آپ کہہ سکتے ہیں: هَذَا مَسْجِدٌ۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "مسجد"
+      }
+    },
+    {
+      "text": {
+        "ar": "بَاب",
+        "en": "door / gate",
+        "ur": "دروازہ",
+        "ar_plain": "باب",
+        "translit": "bāb"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/006-57923a4ad58c.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/bab.webp",
+      "explanation": {
+        "en": "بَاب means door or gate. It is masculine, so you can say هَذَا بَابٌ — 'This is a door.'",
+        "ur": "بَاب کا مطلب دروازہ یا گیٹ ہے۔ یہ مذکر ہے، اس لیے آپ کہہ سکتے ہیں: هَذَا بَابٌ — 'یہ ایک دروازہ ہے'۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "باب"
+      }
+    },
+    {
+      "text": {
+        "ar": "صِرَاط",
+        "en": "path / road",
+        "ur": "راستہ",
+        "ar_plain": "صراط",
+        "translit": "ṣirāṭ"
+      },
+      "type": "WORD",
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/recorded/v1/007-cee6e9bdb832.mp3",
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/sirat.webp",
+      "explanation": {
+        "en": "صِرَاط means path. In today's Quran phrase, هَذَا صِرَاطٌ means 'This is a path.'",
+        "ur": "صِرَاط کا مطلب راستہ ہے۔ آج کی قرآنی عبارت میں هَذَا صِرَاطٌ کا مطلب ہے: 'یہ ایک راستہ ہے'۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "صراط"
+      }
     }
-  },
-  "close": {
-    "noor_message": {
-      "en": "You learned هَذَا and six Arabic nouns. You can now read هَذَا صِرَاطٌ — 'This is a path.' That is a strong first step.",
-      "ur": "آپ نے هَذَا اور چھ عربی اسم سیکھے۔ اب آپ هَذَا صِرَاطٌ — 'یہ ایک راستہ ہے' — پڑھ سکتے ہیں۔ یہ ایک مضبوط پہلا قدم ہے۔"
-    }
-  }
+  ],
+  "schema_version": "1.0"
 }
