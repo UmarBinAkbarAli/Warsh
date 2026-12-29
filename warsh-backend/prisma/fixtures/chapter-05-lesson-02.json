@@ -1,505 +1,294 @@
 {
+  "_meta": {
+    "_note": "Chapter 5, display lesson 2 (ch05-l02).",
+    "xp_reward": 10,
+    "lesson_order": 2,
+    "chapter_order": 5,
+    "estimated_minutes": 8,
+    "titleUr": "تِلْكَ — قرآن میں"
+  },
   "schema_version": "1.0",
   "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 5, display lesson 2 (ch05-l02) — تِلْكَ in far-feminine descriptions and the Quranic phrase تِلْكَ آيَاتُ اللَّهِ (3:108).",
-    "titleUr": "تِلْكَ — مفید قرآنی ترکیبوں میں",
-    "chapter_order": 5,
-    "lesson_order": 2,
-    "estimated_minutes": 9,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 3,
+      "ar": "تِلْكَ آيَاتُ اللَّهِ نَتْلُوهَا عَلَيْكَ بِالْحَقِّ",
+      "en": "Those are the verses of Allah. We recite them to you in truth.",
+      "ur": "وہ اللہ کی آیات ہیں جو ہم آپ کو حق کے ساتھ پڑھ کر سناتے ہیں۔",
       "ayah": 108,
       "label": "Ali 'Imran 3:108",
-      "ar": "تِلْكَ آيَاتُ اللَّهِ نَتْلُوهَا عَلَيْكَ بِالْحَقِّ",
-      "en": "These are the verses of Allah which We recite to you in truth.",
-      "ur": "یہ اللہ کی آیات ہیں جنہیں ہم آپ پر حق کے ساتھ پڑھتے ہیں۔",
+      "surah": 3,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/003108.mp3"
     },
+    "autoplay": true,
     "noor_intro": {
-      "en": "You already know تِلْكَ. Today you apply it in far-feminine descriptions and in a high-frequency Quranic phrase: تِلْكَ آيَاتُ اللَّهِ — 'Those are the verses/signs of Allah.'",
-      "ur": "آپ تِلْكَ پہلے سے جانتے ہیں۔ آج آپ اسے دور کی مؤنث توصیفوں اور ایک کثیر الاستعمال قرآنی ترکیب میں استعمال کریں گے: تِلْكَ آيَاتُ اللَّهِ — 'وہ اللہ کی آیات / نشانیاں ہیں۔'"
-    },
-    "autoplay": true
+      "en": "تِلْكَ means “that”, for something feminine and far. The Quran also uses it for many things at once.",
+      "ur": "تِلْكَ دور کی مؤنث چیز کے لیے ”وہ“ ہے۔ قرآن اسے ایک ساتھ کئی چیزوں کے لیے بھی استعمال کرتا ہے۔"
+    }
   },
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Recall the pointer",
-        "ar": "تِلْكَ",
-        "ur": "اشارہ یاد کریں"
-      },
-      "explanation": {
-        "en": "تِلْكَ = that, for a distant feminine noun.",
-        "ur": "تِلْكَ دور موجود مؤنث اسم کے لیے “وہ” ہے۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/tilka.mp3"
-    },
-    {
-      "type": "CONTRAST",
-      "concept": {
-        "en": "Distance matters",
-        "ar": "هَٰذِهِ شَجَرَةٌ / تِلْكَ شَجَرَةٌ",
-        "ur": "فاصلہ اہم ہے"
-      },
-      "examples": [
-        {
-          "ar": "هَٰذِهِ شَجَرَةٌ",
-          "ar_plain": "هذه شجرة",
-          "translit": "hādhihi shajaratun",
-          "en": "This is a tree.",
-          "ur": "یہ ایک درخت ہے۔"
-        },
-        {
-          "ar": "تِلْكَ شَجَرَةٌ",
-          "ar_plain": "تلك شجرة",
-          "translit": "tilka shajaratun",
-          "en": "That is a tree.",
-          "ur": "وہ ایک درخت ہے۔"
-        }
-      ],
-      "explanation": {
-        "en": "هَٰذِهِ شَجَرَةٌ — this is a tree.\nتِلْكَ شَجَرَةٌ — that is a tree.",
-        "ur": "هَٰذِهِ شَجَرَةٌ — یہ ایک درخت ہے۔\nتِلْكَ شَجَرَةٌ — وہ ایک درخت ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/shajara.webp"
-    },
-    {
       "type": "WORD",
       "text": {
-        "ar": "تِلْكَ شَجَرَةٌ كَبِيرَةٌ",
-        "ar_plain": "تلك شجرة كبيرة",
-        "translit": "tilka shajaratun kabīratun",
-        "en": "That is a big tree.",
-        "ur": "وہ ایک بڑا درخت ہے۔"
+        "ar": "تِلْكَ مَدِينَةٌ جَمِيلَةٌ",
+        "en": "That is a beautiful city.",
+        "ur": "وہ ایک خوبصورت شہر ہے۔",
+        "ar_plain": "تلك مدينة جميلة",
+        "translit": "tilka madīnatun jamīlatun"
       },
       "explanation": {
-        "en": "Use a description: تِلْكَ شَجَرَةٌ كَبِيرَةٌ — That is a big tree.",
-        "ur": "توصیف استعمال کریں: تِلْكَ شَجَرَةٌ كَبِيرَةٌ — وہ ایک بڑا درخت ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/shajara.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "تِلْكَ مَدْرَسَةٌ جَدِيدَةٌ",
-        "ar_plain": "تلك مدرسة جديدة",
-        "translit": "tilka madrasatun jadīdatun",
-        "en": "That is a new school.",
-        "ur": "وہ ایک نیا مدرسہ ہے۔"
-      },
-      "explanation": {
-        "en": "Use a known place word: تِلْكَ مَدْرَسَةٌ جَدِيدَةٌ — That is a new school.",
-        "ur": "جانا پہچانا جگہ کا لفظ استعمال کریں: تِلْكَ مَدْرَسَةٌ جَدِيدَةٌ — وہ ایک نیا مدرسہ ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madrasa.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "تِلْكَ آيَاتُ اللَّهِ",
-        "ar_plain": "تلك آيات الله",
-        "translit": "tilka āyātu llāh",
-        "en": "Those are the signs/verses of Allah.",
-        "ur": "وہ اللہ کی نشانیاں / آیات ہیں۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/tilka-ayatullah.mp3",
-      "explanation": {
-        "en": "Quranic phrase: تِلْكَ آيَاتُ اللَّهِ — Those are the signs/verses of Allah.",
-        "ur": "قرآنی ترکیب: تِلْكَ آيَاتُ اللَّهِ — وہ اللہ کی نشانیاں / آیات ہیں۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "آيات"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-tilka-ayat-allah.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "آيَاتُ اللَّهِ",
-        "ar_plain": "آيات الله",
-        "translit": "āyātu llāh",
-        "en": "the signs/verses of Allah",
-        "ur": "اللہ کی نشانیاں / آیات"
-      },
-      "explanation": {
-        "en": "Read the Idafa: آيَاتُ اللَّهِ = the signs/verses of Allah.",
-        "ur": "اضافت پڑھیں: آيَاتُ اللَّهِ = اللہ کی نشانیاں / آیات۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-tilka-ayat-allah.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Read the whole structure",
-        "ar": "تِلْكَ آيَاتُ اللَّهِ",
-        "ur": "پوری ساخت پڑھیں"
-      },
-      "explanation": {
-        "en": "تِلْكَ | آيَاتُ | اللَّهِ\nthose | signs/verses | of Allah",
-        "ur": "تِلْكَ | آيَاتُ | اللَّهِ\nوہ | نشانیاں / آیات | اللہ کی"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/tilka-ayatullah.mp3",
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-tilka-ayat-allah.webp"
-    },
-    {
-      "type": "GRAMMAR_NOTE",
-      "title": {
-        "en": "Important limited preview",
-        "ar": "آيَاتُ اللَّهِ",
-        "ur": "اہم محدود جھلک"
-      },
-      "body": {
-        "en": "Non-human plurals can be treated grammatically like feminine singular nouns. Do not memorize the full rule yet; recognize this Quranic pattern.",
-        "ur": "غیر عاقل جمع کے ساتھ قواعد میں واحد مؤنث جیسا معاملہ ہو سکتا ہے۔ ابھی پورا قاعدہ یاد نہ کریں؛ اس قرآنی نمونے کو پہچانیں۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-tilka-ayat-allah.webp"
-    },
-    {
-      "type": "CONTRAST",
-      "concept": {
-        "en": "Near versus far check",
-        "ar": "هَٰذِهِ / تِلْكَ",
-        "ur": "قریب اور دور کی جانچ"
-      },
-      "examples": [
-        {
-          "ar": "هَٰذِهِ مَدْرَسَةٌ",
-          "ar_plain": "هذه مدرسة",
-          "translit": "hādhihi madrasatun",
-          "en": "This is a school.",
-          "ur": "یہ ایک مدرسہ ہے۔"
-        },
-        {
-          "ar": "تِلْكَ مَدْرَسَةٌ",
-          "ar_plain": "تلك مدرسة",
-          "translit": "tilka madrasatun",
-          "en": "That is a school.",
-          "ur": "وہ ایک مدرسہ ہے۔"
-        }
-      ],
-      "explanation": {
-        "en": "Nearby feminine → هَٰذِهِ\nDistant feminine → تِلْكَ",
-        "ur": "قریب مؤنث → هَٰذِهِ\nدور مؤنث → تِلْكَ"
+        "en": "You know مَدِينَةٌ جَمِيلَةٌ from Chapter 4.",
+        "ur": "مَدِينَةٌ جَمِيلَةٌ آپ باب 4 سے جانتے ہیں۔"
       }
     },
     {
-      "type": "CONCEPT",
+      "type": "WORD",
+      "text": {
+        "ar": "تِلْكَ شَجَرَةٌ صَغِيرَةٌ",
+        "en": "That is a small tree.",
+        "ur": "وہ ایک چھوٹا درخت ہے۔",
+        "ar_plain": "تلك شجرة صغيرة",
+        "translit": "tilka shajaratun ṣaghīratun"
+      }
+    },
+    {
+      "type": "CONTRAST",
+      "text": {
+        "ar": "هَٰذِهِ غُرْفَةٌ صَغِيرَةٌ / تِلْكَ غُرْفَةٌ كَبِيرَةٌ",
+        "en": "This is a small room. / That is a big room.",
+        "ur": "یہ ایک چھوٹا کمرہ ہے۔ / وہ ایک بڑا کمرہ ہے۔",
+        "ar_plain": "هذه غرفة صغيرة / تلك غرفة كبيرة",
+        "translit": "hādhihi ghurfatun ṣaghīratun / tilka ghurfatun kabīratun"
+      },
       "concept": {
-        "en": "Checkpoint",
-        "ar": "تِلْكَ",
-        "ur": "جانچ"
+        "ar": "هَٰذِهِ غُرْفَةٌ صَغِيرَةٌ / تِلْكَ غُرْفَةٌ كَبِيرَةٌ",
+        "en": "This is a small room. / That is a big room.",
+        "ur": "یہ ایک چھوٹا کمرہ ہے۔ / وہ ایک بڑا کمرہ ہے۔"
+      },
+      "examples": [
+        {
+          "ar": "هَٰذِهِ غُرْفَةٌ صَغِيرَةٌ",
+          "en": "This is a small room.",
+          "ur": "یہ ایک چھوٹا کمرہ ہے۔",
+          "ar_plain": "هذه غرفة صغيرة",
+          "translit": "hādhihi ghurfatun ṣaghīratun"
+        },
+        {
+          "ar": "تِلْكَ غُرْفَةٌ كَبِيرَةٌ",
+          "en": "That is a big room.",
+          "ur": "وہ ایک بڑا کمرہ ہے۔",
+          "ar_plain": "تلك غرفة كبيرة",
+          "translit": "tilka ghurfatun kabīratun"
+        }
+      ],
+      "explanation": {
+        "en": "هَٰذِهِ is near. تِلْكَ is far.",
+        "ur": "هَٰذِهِ قریب کے لیے ہے۔ تِلْكَ دور کے لیے۔"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "تِلْكَ مَدْرَسَةُ الطَّالِبِ",
+        "en": "That is the student’s school.",
+        "ur": "وہ طالب علم کا اسکول ہے۔",
+        "ar_plain": "تلك مدرسة الطالب",
+        "translit": "tilka madrasatu ṭ-ṭālibi"
       },
       "explanation": {
-        "en": "Select تِلْكَ from meaning, distance, and noun pattern — not by guessing.",
-        "ur": "تِلْكَ کا انتخاب معنی، فاصلے اور اسم کے نمونے سے کریں — اندازے سے نہیں۔"
+        "en": "تِلْكَ with an owner. The Quranic phrases that come next work the same way.",
+        "ur": "تِلْكَ کے ساتھ مالک۔ آگے آنے والی قرآنی ترکیبیں بھی اسی طرح ہیں۔"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "آيَاتٌ",
+        "en": "signs; verses",
+        "ur": "نشانیاں؛ آیات",
+        "ar_plain": "آيات",
+        "translit": "āyātun"
+      },
+      "explanation": {
+        "en": "One is آيَةٌ. Many are آيَاتٌ.",
+        "ur": "ایک ہو تو آيَةٌ۔ زیادہ ہوں تو آيَاتٌ۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "آيات"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "تِلْكَ آيَاتُ الْكِتَابِ",
+        "en": "Those are the verses of the Book.",
+        "ur": "وہ کتاب کی آیات ہیں۔",
+        "ar_plain": "تلك آيات الكتاب",
+        "translit": "tilka āyātu l-kitābi"
+      },
+      "explanation": {
+        "en": "Yusuf 12:1. For many things that are not people, Arabic uses تِلْكَ, the same word as for one feminine thing.",
+        "ur": "یوسف 12:1۔ جو چیزیں انسان نہیں، ان کی جمع کے لیے عربی میں تِلْكَ آتا ہے، وہی لفظ جو ایک مؤنث چیز کے لیے ہے۔"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "تِلْكَ حُدُودُ اللَّهِ",
+        "en": "Those are the limits set by Allah.",
+        "ur": "وہ اللہ کی مقرر کی ہوئی حدیں ہیں۔",
+        "ar_plain": "تلك حدود الله",
+        "translit": "tilka ḥudūdu llāhi"
+      },
+      "explanation": {
+        "en": "Al-Baqarah 2:187. حُدُود is a new word: limits.",
+        "ur": "البقرہ 2:187۔ حُدُود نیا لفظ ہے: حدیں۔"
       }
     }
   ],
   "exercises": [
     {
       "id": "ch05-l02-ex01",
-      "type": "TAP_TRANSLATION",
       "xp_value": 1,
+      "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "تِلْكَ مَدْرَسَةٌ",
-        "ar_plain": "تلك مدرسة",
-        "translit": "tilka madrasatun",
-        "en": "That is a school.",
-        "ur": "وہ ایک مدرسہ ہے۔"
+        "ar": "تِلْكَ مَدِينَةٌ جَمِيلَةٌ",
+        "en": "That is a beautiful city.",
+        "ur": "وہ ایک خوبصورت شہر ہے۔",
+        "ar_plain": "تلك مدينة جميلة",
+        "translit": "tilka madīnatun jamīlatun"
       },
       "options": [
         {
-          "en": "That is a school.",
-          "ur": "وہ ایک مدرسہ ہے۔"
+          "en": "This is a beautiful city.",
+          "ur": "یہ ایک خوبصورت شہر ہے۔"
         },
         {
-          "en": "This is a school.",
-          "ur": "یہ ایک مدرسہ ہے۔"
+          "en": "That is a big city.",
+          "ur": "وہ ایک بڑا شہر ہے۔"
         },
         {
-          "en": "That is a tree.",
-          "ur": "وہ ایک درخت ہے۔"
+          "en": "That is a beautiful city.",
+          "ur": "وہ ایک خوبصورت شہر ہے۔"
         },
         {
-          "en": "Those are the signs of Allah.",
-          "ur": "وہ اللہ کی نشانیاں ہیں۔"
+          "en": "That is a beautiful room.",
+          "ur": "وہ ایک خوبصورت کمرہ ہے۔"
         }
       ],
-      "correct_index": 0,
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/tilka-madrasah.mp3"
+      "correct_index": 2
     },
     {
       "id": "ch05-l02-ex02",
-      "type": "FILL_BLANK",
       "xp_value": 1,
+      "type": "FILL_BLANK",
       "mode": "TAP",
-      "sentence_ar": "___ شَجَرَةٌ كَبِيرَةٌ",
       "hint": {
-        "en": "That is a big tree — the tree is far away.",
-        "ur": "وہ ایک بڑا درخت ہے — درخت دور ہے۔"
+        "en": "Complete “That is a big room”.",
+        "ur": "”وہ ایک بڑا کمرہ ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "sentence_ar": "___ غُرْفَةٌ كَبِيرَةٌ",
       "options": [
         {
           "ar": "تِلْكَ",
+          "en": "that (feminine)",
+          "ur": "وہ (مؤنث)",
           "ar_plain": "تلك",
-          "translit": "—",
-          "en": "تِلْكَ",
-          "ur": "تِلْكَ"
+          "translit": "tilka"
         },
         {
           "ar": "هَٰذِهِ",
+          "en": "this (feminine)",
+          "ur": "یہ (مؤنث)",
           "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
+          "translit": "hādhihi"
         },
         {
           "ar": "ذَٰلِكَ",
+          "en": "that (masculine)",
+          "ur": "وہ (مذکر)",
           "ar_plain": "ذلك",
-          "translit": "—",
-          "en": "ذَٰلِكَ",
-          "ur": "ذَٰلِكَ"
+          "translit": "dhālika"
         },
         {
           "ar": "هَٰذَا",
+          "en": "this (masculine)",
+          "ur": "یہ (مذکر)",
           "ar_plain": "هذا",
-          "translit": "—",
-          "en": "هَٰذَا",
-          "ur": "هَٰذَا"
+          "translit": "hādhā"
         }
       ],
       "correct_answer": {
         "ar": "تِلْكَ",
+        "en": "that (feminine)",
+        "ur": "وہ (مؤنث)",
         "ar_plain": "تلك",
-        "translit": "—",
-        "en": "تِلْكَ",
-        "ur": "تِلْكَ"
-      },
-      "explanation_on_wrong": {
-        "en": "The tree is far and شَجَرَةٌ is feminine, so the pointer is تِلْكَ.",
-        "ur": "درخت دور ہے اور شَجَرَةٌ مؤنث ہے، اس لیے اشارہ تِلْكَ ہے۔"
+        "translit": "tilka"
       }
     },
     {
       "id": "ch05-l02-ex03",
+      "xp_value": 1,
       "type": "MATCHING",
-      "xp_value": 1,
       "left_column": [
-        {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "hādhihi",
-          "en": "this — near feminine",
-          "ur": "یہ — قریب مؤنث"
-        },
-        {
-          "ar": "تِلْكَ",
-          "ar_plain": "تلك",
-          "translit": "tilka",
-          "en": "that — far feminine",
-          "ur": "وہ — دور مؤنث"
-        }
-      ],
-      "right_column": [
-        {
-          "en": "that — far feminine",
-          "ur": "وہ — دور مؤنث"
-        },
-        {
-          "en": "this — near feminine",
-          "ur": "یہ — قریب مؤنث"
-        }
-      ],
-      "correct_pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          1,
-          0
-        ]
-      ]
-    },
-    {
-      "id": "ch05-l02-ex04",
-      "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Build: 'That is a new school.'",
-        "ur": "جملہ بنائیں: 'وہ ایک نیا مدرسہ ہے۔'"
-      },
-      "tiles": [
-        {
-          "ar": "تِلْكَ",
-          "ar_plain": "تلك",
-          "translit": "—",
-          "en": "تِلْكَ",
-          "ur": "تِلْكَ"
-        },
-        {
-          "ar": "مَدْرَسَةٌ",
-          "ar_plain": "مدرسة",
-          "translit": "—",
-          "en": "مَدْرَسَةٌ",
-          "ur": "مَدْرَسَةٌ"
-        },
-        {
-          "ar": "جَدِيدَةٌ",
-          "ar_plain": "جديدة",
-          "translit": "—",
-          "en": "جَدِيدَةٌ",
-          "ur": "جَدِيدَةٌ"
-        },
-        {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
-        },
-        {
-          "ar": "جَدِيدٌ",
-          "ar_plain": "جديد",
-          "translit": "—",
-          "en": "جَدِيدٌ",
-          "ur": "جَدِيدٌ"
-        }
-      ],
-      "correct_order": [
-        0,
-        1,
-        2
-      ],
-      "explanation_on_wrong": {
-        "en": "Order: تِلْكَ (that, far feminine) + مَدْرَسَةٌ (a school) + جَدِيدَةٌ (new, feminine).",
-        "ur": "تِلْكَ (وہ، دور مؤنث) + مَدْرَسَةٌ (ایک مدرسہ) + جَدِيدَةٌ (نیا، مؤنث)۔"
-      }
-    },
-    {
-      "id": "ch05-l02-ex05",
-      "type": "BUILD_SENTENCE",
-      "xp_value": 1,
-      "target_translation": {
-        "en": "Build the Quranic phrase: 'Those are the signs/verses of Allah.'",
-        "ur": "قرآنی ترکیب بنائیں: 'وہ اللہ کی نشانیاں / آیات ہیں۔'"
-      },
-      "tiles": [
-        {
-          "ar": "تِلْكَ",
-          "ar_plain": "تلك",
-          "translit": "—",
-          "en": "تِلْكَ",
-          "ur": "تِلْكَ"
-        },
-        {
-          "ar": "آيَاتُ",
-          "ar_plain": "آيات",
-          "translit": "—",
-          "en": "آيَاتُ",
-          "ur": "آيَاتُ"
-        },
-        {
-          "ar": "اللَّهِ",
-          "ar_plain": "الله",
-          "translit": "—",
-          "en": "اللَّهِ",
-          "ur": "اللَّهِ"
-        },
-        {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
-        },
         {
           "ar": "آيَةٌ",
+          "en": "a sign; a verse",
+          "ur": "ایک نشانی؛ ایک آیت",
           "ar_plain": "آية",
-          "translit": "—",
-          "en": "آيَةٌ",
-          "ur": "آيَةٌ"
-        }
-      ],
-      "correct_order": [
-        0,
-        1,
-        2
-      ],
-      "explanation_on_wrong": {
-        "en": "The phrase تِلْكَ آيَاتُ اللَّهِ — تِلْكَ points, آيَاتُ اللَّهِ is the Idafa: the signs/verses of Allah.",
-        "ur": "تِلْكَ آيَاتُ اللَّهِ — تِلْكَ اشارہ کرتا ہے، آيَاتُ اللَّهِ اضافت ہے: اللہ کی نشانیاں / آیات۔"
-      }
-    },
-    {
-      "id": "ch05-l02-ex06",
-      "type": "MATCHING",
-      "xp_value": 1,
-      "left_column": [
-        {
-          "ar": "تِلْكَ",
-          "ar_plain": "تلك",
-          "translit": "tilka",
-          "en": "that / those — far feminine",
-          "ur": "وہ — دور مؤنث"
-        },
-        {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "hādhihi",
-          "en": "this — near feminine",
-          "ur": "یہ — قریب مؤنث"
+          "translit": "āyatun"
         },
         {
           "ar": "آيَاتٌ",
+          "en": "signs; verses",
+          "ur": "نشانیاں؛ آیات",
           "ar_plain": "آيات",
-          "translit": "āyātun",
-          "en": "signs / verses",
-          "ur": "نشانیاں / آیات"
+          "translit": "āyātun"
         },
         {
-          "ar": "جَدِيدَةٌ",
-          "ar_plain": "جديدة",
-          "translit": "jadīdatun",
-          "en": "new — feminine",
-          "ur": "نئی — مؤنث"
+          "ar": "آيَاتُ اللَّهِ",
+          "en": "the verses of Allah",
+          "ur": "اللہ کی آیات",
+          "ar_plain": "آيات الله",
+          "translit": "āyātu llāhi"
+        },
+        {
+          "ar": "حُدُودُ اللَّهِ",
+          "en": "the limits set by Allah",
+          "ur": "اللہ کی مقرر کی ہوئی حدیں",
+          "ar_plain": "حدود الله",
+          "translit": "ḥudūdu llāhi"
         }
       ],
       "right_column": [
         {
-          "en": "signs / verses",
-          "ur": "نشانیاں / آیات"
+          "en": "signs; verses",
+          "ur": "نشانیاں؛ آیات"
         },
         {
-          "en": "that / those — far feminine",
-          "ur": "وہ — دور مؤنث"
+          "en": "the verses of Allah",
+          "ur": "اللہ کی آیات"
         },
         {
-          "en": "new — feminine",
-          "ur": "نئی — مؤنث"
+          "en": "the limits set by Allah",
+          "ur": "اللہ کی مقرر کی ہوئی حدیں"
         },
         {
-          "en": "this — near feminine",
-          "ur": "یہ — قریب مؤنث"
+          "en": "a sign; a verse",
+          "ur": "ایک نشانی؛ ایک آیت"
         }
       ],
       "correct_pairs": [
         [
           0,
-          1
-        ],
-        [
-          1,
           3
         ],
         [
-          2,
+          1,
           0
+        ],
+        [
+          2,
+          1
         ],
         [
           3,
@@ -508,61 +297,137 @@
       ]
     },
     {
-      "id": "ch05-l02-ex07",
-      "type": "TRUE_FALSE",
+      "id": "ch05-l02-ex04",
       "xp_value": 1,
+      "type": "TRUE_FALSE",
       "statement": {
-        "en": "In تِلْكَ آيَاتُ اللَّهِ, the part آيَاتُ اللَّهِ is an Idafa phrase.",
-        "ur": "تِلْكَ آيَاتُ اللَّهِ میں آيَاتُ اللَّهِ اضافت کی ترکیب ہے۔",
-        "ar_example": {
-          "ar": "تِلْكَ آيَاتُ اللَّهِ",
-          "ar_plain": "تلك آيات الله",
-          "translit": "tilka āyātu llāh",
-          "en": "Those are the signs/verses of Allah.",
-          "ur": "وہ اللہ کی نشانیاں / آیات ہیں۔"
-        }
+        "en": "تِلْكَ is only for one thing, never for many.",
+        "ur": "تِلْكَ صرف ایک چیز کے لیے آتا ہے، زیادہ کے لیے کبھی نہیں۔"
       },
-      "correct_answer": true,
-      "explanation_on_wrong": {
-        "en": "True — آيَاتُ اللَّهِ is an Idafa: the signs/verses of Allah. تِلْكَ points to it.",
-        "ur": "درست — آيَاتُ اللَّهِ اضافت ہے: اللہ کی نشانیاں / آیات۔ تِلْكَ اس کی طرف اشارہ کرتا ہے۔"
-      }
+      "correct_answer": false
+    },
+    {
+      "id": "ch05-l02-ex05",
+      "xp_value": 1,
+      "type": "TAP_TRANSLATION",
+      "direction": "en_to_ar",
+      "prompt": {
+        "ar": "تِلْكَ آيَاتُ الْكِتَابِ",
+        "en": "Those are the verses of the Book.",
+        "ur": "وہ کتاب کی آیات ہیں۔",
+        "ar_plain": "تلك آيات الكتاب",
+        "translit": "tilka āyātu l-kitābi"
+      },
+      "options": [
+        {
+          "ar": "تِلْكَ آيَةُ الْكِتَابِ",
+          "en": "تِلْكَ آيَةُ الْكِتَابِ",
+          "ur": "تِلْكَ آيَةُ الْكِتَابِ"
+        },
+        {
+          "ar": "هَٰذِهِ آيَاتُ الْكِتَابِ",
+          "en": "هَٰذِهِ آيَاتُ الْكِتَابِ",
+          "ur": "هَٰذِهِ آيَاتُ الْكِتَابِ"
+        },
+        {
+          "ar": "تِلْكَ حُدُودُ الْكِتَابِ",
+          "en": "تِلْكَ حُدُودُ الْكِتَابِ",
+          "ur": "تِلْكَ حُدُودُ الْكِتَابِ"
+        },
+        {
+          "ar": "تِلْكَ آيَاتُ الْكِتَابِ",
+          "en": "تِلْكَ آيَاتُ الْكِتَابِ",
+          "ur": "تِلْكَ آيَاتُ الْكِتَابِ"
+        }
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ch05-l02-ex06",
+      "xp_value": 1,
+      "type": "BUILD_SENTENCE",
+      "target_translation": {
+        "en": "That is a new school.",
+        "ur": "وہ ایک نیا اسکول ہے۔"
+      },
+      "tiles": [
+        {
+          "ar": "مَدْرَسَةٌ",
+          "en": "a school",
+          "ur": "ایک اسکول",
+          "ar_plain": "مدرسة",
+          "translit": "madrasatun"
+        },
+        {
+          "ar": "هَٰذِهِ",
+          "en": "this (feminine)",
+          "ur": "یہ (مؤنث)",
+          "ar_plain": "هذه",
+          "translit": "hādhihi"
+        },
+        {
+          "ar": "جَدِيدَةٌ",
+          "en": "new (feminine)",
+          "ur": "نئی",
+          "ar_plain": "جديدة",
+          "translit": "jadīdatun"
+        },
+        {
+          "ar": "تِلْكَ",
+          "en": "that (feminine)",
+          "ur": "وہ (مؤنث)",
+          "ar_plain": "تلك",
+          "translit": "tilka"
+        },
+        {
+          "ar": "جَدِيدٌ",
+          "en": "new (masculine)",
+          "ur": "نیا",
+          "ar_plain": "جديد",
+          "translit": "jadīdun"
+        }
+      ],
+      "correct_order": [
+        3,
+        0,
+        2
+      ]
     }
   ],
   "reveal": {
-    "concept_name": {
-      "en": "الإشارة in the Quran",
-      "ar": "أسماء الإشارة فِي الْقُرْآن",
-      "ur": "قرآن میں اسمائے اشارہ"
-    },
     "ayah": {
-      "surah": 3,
+      "ar": "تِلْكَ آيَاتُ اللَّهِ نَتْلُوهَا عَلَيْكَ بِالْحَقِّ",
+      "en": "Those are the verses of Allah. We recite them to you in truth.",
+      "ur": "وہ اللہ کی آیات ہیں جو ہم آپ کو حق کے ساتھ پڑھ کر سناتے ہیں۔",
       "ayah": 108,
       "label": "Ali 'Imran 3:108",
-      "ar": "تِلْكَ آيَاتُ اللَّهِ نَتْلُوهَا عَلَيْكَ بِالْحَقِّ",
-      "en": "These are the verses of Allah which We recite to you in truth.",
-      "ur": "یہ اللہ کی آیات ہیں جنہیں ہم آپ پر حق کے ساتھ پڑھتے ہیں۔",
+      "surah": 3,
       "audio_url": "https://everyayah.com/data/Alafasy_128kbps/003108.mp3"
     },
-    "highlighted_word_indices": [
-      0,
-      1,
-      2
-    ],
+    "concept_name": {
+      "ar": "أسماء الإشارة فِي الْقُرْآن",
+      "en": "الإشارة in the Quran",
+      "ur": "قرآن میں اسمائے اشارہ"
+    },
+    "noor_explanation": {
+      "en": "تِلْكَ points to the verses, and اللَّهِ tells you whose they are. English translations often say “these” here.",
+      "ur": "تِلْكَ آیات کی طرف اشارہ کرتا ہے اور اللَّهِ بتاتا ہے کہ وہ کس کی ہیں۔ اردو ترجموں میں یہاں اکثر ”یہ“ آتا ہے۔"
+    },
     "highlighted_words": [
       "تِلْكَ",
       "آيَاتُ",
       "اللَّهِ"
     ],
-    "noor_explanation": {
-      "en": "تِلْكَ آيَاتُ اللَّهِ — those are the signs/verses of Allah. تِلْكَ points, آيَاتُ is what is pointed to, and اللَّهِ completes the Idafa. You will meet this phrase again and again in the Quran; now you read it as one meaningful unit.",
-      "ur": "تِلْكَ آيَاتُ اللَّهِ — وہ اللہ کی نشانیاں / آیات ہیں۔ تِلْكَ اشارہ کرتا ہے، آيَاتُ وہ چیز ہے جس کی طرف اشارہ ہے، اور اللَّهِ اضافت کو مکمل کرتا ہے۔ یہ ترکیب آپ کو قرآن میں بار بار ملے گی؛ اب آپ اسے ایک بامعنی اکائی کے طور پر پڑھتے ہیں۔"
-    }
+    "highlighted_word_indices": [
+      0,
+      1,
+      2
+    ]
   },
   "close": {
     "noor_message": {
-      "en": "You can now apply تِلْكَ in ordinary descriptions and recognize تِلْكَ آيَاتُ اللَّهِ as one meaningful Quranic unit.",
-      "ur": "اب آپ تِلْكَ کو عام توصیفوں میں استعمال کر سکتے ہیں اور تِلْكَ آيَاتُ اللَّهِ کو ایک بامعنی قرآنی اکائی کے طور پر پہچان سکتے ہیں۔"
+      "en": "You can now read تِلْكَ آيَاتُ اللَّهِ and know what each word is doing.",
+      "ur": "اب آپ تِلْكَ آيَاتُ اللَّهِ پڑھ کر ہر لفظ کا کام پہچان سکتے ہیں۔"
     }
   }
 }

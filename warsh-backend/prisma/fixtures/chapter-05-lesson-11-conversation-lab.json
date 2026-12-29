@@ -1,0 +1,750 @@
+{
+  "hook": {
+    "ayah": {
+      "ar": "لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ",
+      "en": "To Him belongs whatever is in the heavens and whatever is in the earth.",
+      "ur": "اسی کا ہے جو کچھ آسمانوں میں ہے اور جو کچھ زمین میں ہے۔",
+      "ayah": 255,
+      "label": "Ayat al-Kursi — Al-Baqarah 2:255",
+      "surah": 2,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3"
+    },
+    "autoplay": false,
+    "noor_intro": {
+      "en": "Allah owns whatever is فِي the heavens and فِي the earth. Today you use فِي, عَلَى and تَحْتَ to find things around you.",
+      "ur": "آسمانوں اور زمین میں جو کچھ ہے وہ اللہ کا ہے۔ آج آپ فِي، عَلَى اور تَحْتَ سے اپنے آس پاس کی چیزیں ڈھونڈیں گے۔"
+    }
+  },
+  "_meta": {
+    "_note": "Chapter 5, display lesson 11 (ch05-cl07, new) — CL2 Where Is It? from Docs/proposals/conversation-labs-curriculum-proposal.md (2026-09-23). Uses Chapter 2's أَيْنَ، فِي، عَلَى، تَحْتَ with nouns already taught: كِتَاب، قَلَم، بَيْت (Ch 1–2), كُرْسِيّ (Ch 2), غُرْفَة (Ch 4), مِفْتَاح (Ch 5). Deviation: الْمَكْتَب (Chapter 6) is replaced with الْكُرْسِيّ; هَلْ / هُوَ lines dropped (not taught). No ذَهَبَ production. The Mission moves the objects to new places so it does not repeat Answer it.",
+    "titleUr": "یہ کہاں ہے؟ — گفتگو لیب",
+    "xp_reward": 15,
+    "lesson_order": 11,
+    "chapter_order": 5,
+    "estimated_minutes": 9
+  },
+  "close": {
+    "noor_message": {
+      "en": "You asked where things are and answered with فِي, عَلَى and تَحْتَ — all in Fus'ha.",
+      "ur": "آپ نے پوچھا کہ چیزیں کہاں ہیں اور فِي، عَلَى اور تَحْتَ سے جواب دیا — سب فصحیٰ میں۔"
+    }
+  },
+  "template": "SPOKEN_PHRASES",
+  "exercises": [
+    {
+      "id": "ch05-cl-e01",
+      "type": "CONVERSATION_BUILDER",
+      "options": [
+        {
+          "ar": "أَيْنَ الْقَلَمُ؟",
+          "en": "Where is the pen?",
+          "ur": "قلم کہاں ہے؟",
+          "ar_plain": "اين القلم",
+          "translit": "ayna l-qalamu?"
+        },
+        {
+          "ar": "الْقَلَمُ تَحْتَ الْكِتَابِ",
+          "en": "The pen is under the book.",
+          "ur": "قلم کتاب کے نیچے ہے۔",
+          "ar_plain": "القلم تحت الكتاب",
+          "translit": "al-qalamu taḥta l-kitābi"
+        },
+        {
+          "ar": "الْكِتَابُ عَلَى الْكُرْسِيِّ",
+          "en": "The book is on the chair.",
+          "ur": "کتاب کرسی پر ہے۔",
+          "ar_plain": "الكتاب على الكرسي",
+          "translit": "al-kitābu ʿalā l-kursiyyi"
+        },
+        {
+          "ar": "هَذَا كِتَابٌ",
+          "en": "This is a book.",
+          "ur": "یہ ایک کتاب ہے۔",
+          "ar_plain": "هذا كتاب",
+          "translit": "hādhā kitābun"
+        }
+      ],
+      "prompt_line": {
+        "ar": "أَيْنَ الْكِتَابُ؟",
+        "en": "Where is the book?",
+        "ur": "کتاب کہاں ہے؟",
+        "ar_plain": "اين الكتاب",
+        "translit": "ayna l-kitābu?"
+      },
+      "response_mode": "PICK",
+      "correct_option_index": 2,
+      "explanation_on_wrong": {
+        "en": "They asked where the book is, so say where the book is.",
+        "ur": "انہوں نے پوچھا کہ کتاب کہاں ہے، تو بتائیں کہ کتاب کہاں ہے۔"
+      }
+    },
+    {
+      "id": "ch05-cl-e02",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "الْقَلَمُ تَحْتَ الْكِتَابِ",
+        "en": "The pen is under the book.",
+        "ur": "قلم کتاب کے نیچے ہے۔",
+        "ar_plain": "القلم تحت الكتاب",
+        "translit": "al-qalamu taḥta l-kitābi"
+      },
+      "options": [
+        {
+          "en": "The pen is on the book.",
+          "ur": "قلم کتاب پر ہے۔"
+        },
+        {
+          "en": "The pen is under the book.",
+          "ur": "قلم کتاب کے نیچے ہے۔"
+        },
+        {
+          "en": "The book is under the pen.",
+          "ur": "کتاب قلم کے نیچے ہے۔"
+        },
+        {
+          "en": "Where is the pen?",
+          "ur": "قلم کہاں ہے؟"
+        }
+      ],
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p04.mp3",
+      "correct_index": 1,
+      "explanation_on_wrong": {
+        "en": "تَحْتَ is “under”, and the pen (الْقَلَمُ) comes first.",
+        "ur": "تَحْتَ کا مطلب “نیچے” ہے، اور قلم (الْقَلَمُ) پہلے آتا ہے۔"
+      }
+    },
+    {
+      "id": "ch05-cl-e03",
+      "hint": {
+        "en": "Complete: “The key is in the house.”",
+        "ur": "مکمل کریں: “چابی گھر میں ہے۔”"
+      },
+      "mode": "TAP",
+      "type": "FILL_BLANK",
+      "options": [
+        {
+          "ar": "أَيْنَ",
+          "en": "where",
+          "ur": "کہاں",
+          "ar_plain": "اين",
+          "translit": "ayna"
+        },
+        {
+          "ar": "هَذَا",
+          "en": "this",
+          "ur": "یہ",
+          "ar_plain": "هذا",
+          "translit": "hādhā"
+        },
+        {
+          "ar": "مِنْ",
+          "en": "from",
+          "ur": "سے",
+          "ar_plain": "من",
+          "translit": "min"
+        },
+        {
+          "ar": "فِي",
+          "en": "in",
+          "ur": "میں",
+          "ar_plain": "في",
+          "translit": "fī"
+        }
+      ],
+      "sentence_ar": "الْمِفْتَاحُ ___ الْبَيْتِ",
+      "correct_answer": {
+        "ar": "فِي",
+        "en": "in",
+        "ur": "میں",
+        "ar_plain": "في",
+        "translit": "fī"
+      },
+      "explanation_on_wrong": {
+        "en": "فِي means “in”: الْمِفْتَاحُ فِي الْبَيْتِ.",
+        "ur": "فِي کا مطلب “میں”: الْمِفْتَاحُ فِي الْبَيْتِ۔"
+      }
+    },
+    {
+      "id": "ch05-cl-e04",
+      "type": "CONVERSATION_BUILDER",
+      "tiles": [
+        {
+          "ar": "الْقَلَمُ",
+          "en": "the pen",
+          "ur": "قلم",
+          "ar_plain": "القلم",
+          "translit": "al-qalamu"
+        },
+        {
+          "ar": "تَحْتَ",
+          "en": "under",
+          "ur": "نیچے",
+          "ar_plain": "تحت",
+          "translit": "taḥta"
+        },
+        {
+          "ar": "الْكِتَابِ",
+          "en": "the book",
+          "ur": "کتاب",
+          "ar_plain": "الكتاب",
+          "translit": "al-kitābi"
+        },
+        {
+          "ar": "أَيْنَ",
+          "en": "where",
+          "ur": "کہاں",
+          "ar_plain": "اين",
+          "translit": "ayna"
+        }
+      ],
+      "prompt_line": {
+        "ar": "وَأَيْنَ الْقَلَمُ؟",
+        "en": "And where is the pen?",
+        "ur": "اور قلم کہاں ہے؟",
+        "ar_plain": "واين القلم",
+        "translit": "wa ayna l-qalamu?"
+      },
+      "correct_order": [
+        0,
+        1,
+        2
+      ],
+      "response_mode": "BUILD",
+      "explanation_on_wrong": {
+        "en": "The pen first, then تَحْتَ, then the book: الْقَلَمُ تَحْتَ الْكِتَابِ.",
+        "ur": "پہلے قلم، پھر تَحْتَ، پھر کتاب: الْقَلَمُ تَحْتَ الْكِتَابِ۔"
+      }
+    },
+    {
+      "id": "ch05-cl-e05",
+      "type": "TAP_TRANSLATION",
+      "prompt": {
+        "ar": "الْكِتَابُ فِي الْغُرْفَةِ",
+        "en": "The book is in the room.",
+        "ur": "کتاب کمرے میں ہے۔",
+        "ar_plain": "الكتاب في الغرفة",
+        "translit": "al-kitābu fī l-ghurfati"
+      },
+      "options": [
+        {
+          "en": "The book is on the chair.",
+          "ur": "کتاب کرسی پر ہے۔"
+        },
+        {
+          "en": "The key is in the room.",
+          "ur": "چابی کمرے میں ہے۔"
+        },
+        {
+          "en": "The book is in the room.",
+          "ur": "کتاب کمرے میں ہے۔"
+        },
+        {
+          "en": "Where is the room?",
+          "ur": "کمرہ کہاں ہے؟"
+        }
+      ],
+      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p07.mp3",
+      "correct_index": 2,
+      "explanation_on_wrong": {
+        "en": "الْكِتَابُ is the book and الْغُرْفَةِ is the room.",
+        "ur": "الْكِتَابُ کتاب ہے اور الْغُرْفَةِ کمرہ۔"
+      }
+    },
+    {
+      "id": "ch05-cl-e06",
+      "type": "CONVERSATION_BUILDER",
+      "options": [
+        {
+          "ar": "الْكِتَابُ عَلَى الْكُرْسِيِّ",
+          "en": "The book is on the chair.",
+          "ur": "کتاب کرسی پر ہے۔",
+          "ar_plain": "الكتاب على الكرسي",
+          "translit": "al-kitābu ʿalā l-kursiyyi"
+        },
+        {
+          "ar": "الْمِفْتَاحُ فِي الْبَيْتِ",
+          "en": "The key is in the house.",
+          "ur": "چابی گھر میں ہے۔",
+          "ar_plain": "المفتاح في البيت",
+          "translit": "al-miftāḥu fī l-bayti"
+        },
+        {
+          "ar": "أَيْنَ الْقَلَمُ؟",
+          "en": "Where is the pen?",
+          "ur": "قلم کہاں ہے؟",
+          "ar_plain": "اين القلم",
+          "translit": "ayna l-qalamu?"
+        }
+      ],
+      "prompt_line": {
+        "ar": "أَيْنَ الْمِفْتَاحُ؟",
+        "en": "Where is the key?",
+        "ur": "چابی کہاں ہے؟",
+        "ar_plain": "اين المفتاح",
+        "translit": "ayna l-miftāḥu?"
+      },
+      "response_mode": "PICK",
+      "correct_option_index": 1,
+      "explanation_on_wrong": {
+        "en": "They asked about the key (الْمِفْتَاحُ).",
+        "ur": "انہوں نے چابی (الْمِفْتَاحُ) کے بارے میں پوچھا۔"
+      }
+    }
+  ],
+  "schema_version": "1.0",
+  "spoken_phrases": {
+    "lab": {
+      "goals": [
+        {
+          "en": "Find the key",
+          "ur": "چابی ڈھونڈیں"
+        },
+        {
+          "en": "Find the pen",
+          "ur": "قلم ڈھونڈیں"
+        },
+        {
+          "en": "Find the book",
+          "ur": "کتاب ڈھونڈیں"
+        }
+      ],
+      "title": {
+        "en": "Where Is It?",
+        "ur": "یہ کہاں ہے؟"
+      },
+      "can_do": [
+        {
+          "ar": "أَيْنَ الْكِتَابُ؟",
+          "kind": "SAY",
+          "label": {
+            "en": "Ask where something is",
+            "ur": "پوچھنا کہ کوئی چیز کہاں ہے"
+          }
+        },
+        {
+          "ar": "الْكِتَابُ عَلَى الْكُرْسِيِّ",
+          "kind": "SAY",
+          "label": {
+            "en": "Say where it is",
+            "ur": "بتانا کہ وہ کہاں ہے"
+          }
+        },
+        {
+          "ar": "الْقَلَمُ تَحْتَ الْكِتَابِ",
+          "kind": "SAY",
+          "label": {
+            "en": "Use in, on and under",
+            "ur": "میں، پر اور نیچے استعمال کرنا"
+          }
+        }
+      ],
+      "mission": {
+        "en": "Things have moved: say where the key, the pen and the book are now.",
+        "ur": "چیزیں اپنی جگہ سے ہٹ گئی ہیں: بتائیں کہ اب چابی، قلم اور کتاب کہاں ہیں۔"
+      },
+      "pattern": {
+        "note": {
+          "en": "After فِي، عَلَى، تَحْتَ the next word ends in ـِ: الْكِتَابُ becomes الْكِتَابِ.",
+          "ur": "فِي، عَلَى، تَحْتَ کے بعد اگلا لفظ ـِ پر ختم ہوتا ہے: الْكِتَابُ بن جاتا ہے الْكِتَابِ۔"
+        },
+        "items": [
+          {
+            "ar": "الْكِتَابُ",
+            "source": {
+              "en": "ال from Chapter 2",
+              "ur": "ال باب 2 سے"
+            },
+            "meaning": {
+              "en": "the book (the thing you talk about)",
+              "ur": "کتاب (جس چیز کی بات ہو رہی ہے)"
+            }
+          },
+          {
+            "ar": "تَحْتَ الْكِتَابِ",
+            "source": {
+              "en": "تَحْتَ from Chapter 2",
+              "ur": "تَحْتَ باب 2 سے"
+            },
+            "meaning": {
+              "en": "under the book (after a place word)",
+              "ur": "کتاب کے نیچے (جگہ کے لفظ کے بعد)"
+            }
+          }
+        ],
+        "after_phrase_id": "ch05-cl-p04"
+      },
+      "toolkit": [
+        "أَيْنَ",
+        "فِي",
+        "عَلَى",
+        "تَحْتَ",
+        "الْكُرْسِيِّ",
+        "الْغُرْفَةِ"
+      ],
+      "answer_it": {
+        "turns": [
+          {
+            "cue": {
+              "en": "The book is on the chair.",
+              "ur": "کتاب کرسی پر ہے۔"
+            },
+            "tip": {
+              "en": "The thing first, then عَلَى and the place: الْكِتَابُ عَلَى الْكُرْسِيِّ.",
+              "ur": "پہلے چیز، پھر عَلَى اور جگہ: الْكِتَابُ عَلَى الْكُرْسِيِّ۔"
+            },
+            "slots": [
+              {
+                "ar": "الْكِتَابُ",
+                "kind": "WORD"
+              },
+              {
+                "ar": "عَلَى",
+                "kind": "WORD"
+              },
+              {
+                "ar": "الْكُرْسِيِّ",
+                "kind": "WORD"
+              }
+            ],
+            "model_phrase_id": "ch05-cl-p02",
+            "prompt_phrase_id": "ch05-cl-p01"
+          },
+          {
+            "cue": {
+              "en": "The pen is under the book.",
+              "ur": "قلم کتاب کے نیچے ہے۔"
+            },
+            "tip": {
+              "en": "تَحْتَ is “under”: الْقَلَمُ تَحْتَ الْكِتَابِ.",
+              "ur": "تَحْتَ کا مطلب “نیچے”: الْقَلَمُ تَحْتَ الْكِتَابِ۔"
+            },
+            "slots": [
+              {
+                "ar": "الْقَلَمُ",
+                "kind": "WORD"
+              },
+              {
+                "ar": "تَحْتَ",
+                "kind": "WORD"
+              },
+              {
+                "ar": "الْكِتَابِ",
+                "kind": "WORD"
+              }
+            ],
+            "model_phrase_id": "ch05-cl-p04",
+            "prompt_phrase_id": "ch05-cl-p03"
+          },
+          {
+            "cue": {
+              "en": "The key is in the house.",
+              "ur": "چابی گھر میں ہے۔"
+            },
+            "tip": {
+              "en": "فِي is “in”: الْمِفْتَاحُ فِي الْبَيْتِ.",
+              "ur": "فِي کا مطلب “میں”: الْمِفْتَاحُ فِي الْبَيْتِ۔"
+            },
+            "slots": [
+              {
+                "ar": "الْمِفْتَاحُ",
+                "kind": "WORD"
+              },
+              {
+                "ar": "فِي",
+                "kind": "WORD"
+              },
+              {
+                "ar": "الْبَيْتِ",
+                "kind": "WORD"
+              }
+            ],
+            "model_phrase_id": "ch05-cl-p06",
+            "prompt_phrase_id": "ch05-cl-p05"
+          }
+        ]
+      },
+      "mission_turns": [
+        {
+          "cue": {
+            "en": "The key is on the book.",
+            "ur": "چابی کتاب پر ہے۔"
+          },
+          "tiles": [
+            {
+              "ar": "الْمِفْتَاحُ",
+              "en": "the key",
+              "ur": "چابی",
+              "ar_plain": "المفتاح",
+              "translit": "al-miftāḥu"
+            },
+            {
+              "ar": "عَلَى",
+              "en": "on",
+              "ur": "پر",
+              "ar_plain": "على",
+              "translit": "ʿalā"
+            },
+            {
+              "ar": "الْكِتَابِ",
+              "en": "the book",
+              "ur": "کتاب",
+              "ar_plain": "الكتاب",
+              "translit": "al-kitābi"
+            },
+            {
+              "ar": "تَحْتَ",
+              "en": "under",
+              "ur": "نیچے",
+              "ar_plain": "تحت",
+              "translit": "taḥta"
+            },
+            {
+              "ar": "الْقَلَمُ",
+              "en": "the pen",
+              "ur": "قلم",
+              "ar_plain": "القلم",
+              "translit": "al-qalamu"
+            }
+          ],
+          "goal_index": 0,
+          "correct_order": [
+            0,
+            1,
+            2
+          ],
+          "response_mode": "BUILD",
+          "prompt_phrase_id": "ch05-cl-p05"
+        },
+        {
+          "cue": {
+            "en": "The pen is in the room.",
+            "ur": "قلم کمرے میں ہے۔"
+          },
+          "options": [
+            {
+              "ar": "الْقَلَمُ تَحْتَ الْكِتَابِ",
+              "en": "The pen is under the book.",
+              "ur": "قلم کتاب کے نیچے ہے۔",
+              "ar_plain": "القلم تحت الكتاب",
+              "translit": "al-qalamu taḥta l-kitābi"
+            },
+            {
+              "ar": "الْكِتَابُ فِي الْغُرْفَةِ",
+              "en": "The book is in the room.",
+              "ur": "کتاب کمرے میں ہے۔",
+              "ar_plain": "الكتاب في الغرفة",
+              "translit": "al-kitābu fī l-ghurfati"
+            },
+            {
+              "ar": "الْقَلَمُ فِي الْغُرْفَةِ",
+              "en": "The pen is in the room.",
+              "ur": "قلم کمرے میں ہے۔",
+              "ar_plain": "القلم في الغرفة",
+              "translit": "al-qalamu fī l-ghurfati"
+            }
+          ],
+          "goal_index": 1,
+          "response_mode": "PICK",
+          "prompt_phrase_id": "ch05-cl-p08",
+          "correct_option_index": 2
+        },
+        {
+          "cue": {
+            "en": "The book is under the chair.",
+            "ur": "کتاب کرسی کے نیچے ہے۔"
+          },
+          "tiles": [
+            {
+              "ar": "الْكِتَابُ",
+              "en": "the book",
+              "ur": "کتاب",
+              "ar_plain": "الكتاب",
+              "translit": "al-kitābu"
+            },
+            {
+              "ar": "تَحْتَ",
+              "en": "under",
+              "ur": "نیچے",
+              "ar_plain": "تحت",
+              "translit": "taḥta"
+            },
+            {
+              "ar": "الْكُرْسِيِّ",
+              "en": "the chair",
+              "ur": "کرسی",
+              "ar_plain": "الكرسي",
+              "translit": "al-kursiyyi"
+            },
+            {
+              "ar": "عَلَى",
+              "en": "on",
+              "ur": "پر",
+              "ar_plain": "على",
+              "translit": "ʿalā"
+            },
+            {
+              "ar": "الْقَلَمُ",
+              "en": "the pen",
+              "ur": "قلم",
+              "ar_plain": "القلم",
+              "translit": "al-qalamu"
+            }
+          ],
+          "goal_index": 2,
+          "correct_order": [
+            0,
+            1,
+            2
+          ],
+          "response_mode": "BUILD",
+          "prompt_phrase_id": "ch05-cl-p01"
+        }
+      ],
+      "shadow_phrase_ids": [
+        "ch05-cl-p02",
+        "ch05-cl-p04",
+        "ch05-cl-p06"
+      ]
+    },
+    "scene": {
+      "en": "Two learners look for a book, a pen and a key before class.",
+      "ur": "کلاس سے پہلے دو طالب علم کتاب، قلم اور چابی ڈھونڈ رہے ہیں۔"
+    },
+    "phrases": [
+      {
+        "id": "ch05-cl-p01",
+        "phrase": {
+          "ar": "أَيْنَ الْكِتَابُ؟",
+          "en": "Where is the book?",
+          "ur": "کتاب کہاں ہے؟",
+          "ar_plain": "اين الكتاب",
+          "translit": "ayna l-kitābu?"
+        },
+        "context": {
+          "en": "Your friend cannot find their book.",
+          "ur": "آپ کے دوست کو اپنی کتاب نہیں مل رہی۔"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ayna-al-kitab.mp3"
+      },
+      {
+        "id": "ch05-cl-p02",
+        "phrase": {
+          "ar": "الْكِتَابُ عَلَى الْكُرْسِيِّ",
+          "en": "The book is on the chair.",
+          "ur": "کتاب کرسی پر ہے۔",
+          "ar_plain": "الكتاب على الكرسي",
+          "translit": "al-kitābu ʿalā l-kursiyyi"
+        },
+        "context": {
+          "en": "The thing first, then where it is: عَلَى + the place.",
+          "ur": "پہلے چیز، پھر وہ کہاں ہے: عَلَى + جگہ۔"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p02.mp3"
+      },
+      {
+        "id": "ch05-cl-p03",
+        "phrase": {
+          "ar": "وَأَيْنَ الْقَلَمُ؟",
+          "en": "And where is the pen?",
+          "ur": "اور قلم کہاں ہے؟",
+          "ar_plain": "واين القلم",
+          "translit": "wa ayna l-qalamu?"
+        },
+        "context": {
+          "en": "وَ (and) joins the next question.",
+          "ur": "وَ (اور) اگلا سوال جوڑتا ہے۔"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p03.mp3"
+      },
+      {
+        "id": "ch05-cl-p04",
+        "phrase": {
+          "ar": "الْقَلَمُ تَحْتَ الْكِتَابِ",
+          "en": "The pen is under the book.",
+          "ur": "قلم کتاب کے نیچے ہے۔",
+          "ar_plain": "القلم تحت الكتاب",
+          "translit": "al-qalamu taḥta l-kitābi"
+        },
+        "context": {
+          "en": "تَحْتَ means “under”.",
+          "ur": "تَحْتَ کا مطلب “نیچے” ہے۔"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p04.mp3"
+      },
+      {
+        "id": "ch05-cl-p05",
+        "phrase": {
+          "ar": "أَيْنَ الْمِفْتَاحُ؟",
+          "en": "Where is the key?",
+          "ur": "چابی کہاں ہے؟",
+          "ar_plain": "اين المفتاح",
+          "translit": "ayna l-miftāḥu?"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p05.mp3"
+      },
+      {
+        "id": "ch05-cl-p06",
+        "phrase": {
+          "ar": "الْمِفْتَاحُ فِي الْبَيْتِ",
+          "en": "The key is in the house.",
+          "ur": "چابی گھر میں ہے۔",
+          "ar_plain": "المفتاح في البيت",
+          "translit": "al-miftāḥu fī l-bayti"
+        },
+        "context": {
+          "en": "فِي means “in”.",
+          "ur": "فِي کا مطلب “میں” ہے۔"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p06.mp3"
+      },
+      {
+        "id": "ch05-cl-p07",
+        "phrase": {
+          "ar": "الْكِتَابُ فِي الْغُرْفَةِ",
+          "en": "The book is in the room.",
+          "ur": "کتاب کمرے میں ہے۔",
+          "ar_plain": "الكتاب في الغرفة",
+          "translit": "al-kitābu fī l-ghurfati"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p07.mp3"
+      },
+      {
+        "id": "ch05-cl-p08",
+        "phrase": {
+          "ar": "أَيْنَ الْقَلَمُ؟",
+          "en": "Where is the pen?",
+          "ur": "قلم کہاں ہے؟",
+          "ar_plain": "اين القلم",
+          "translit": "ayna l-qalamu?"
+        },
+        "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/phrases/ch05-cl-p08.mp3"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "phrase_id": "ch05-cl-p01"
+      },
+      {
+        "speaker": "B",
+        "phrase_id": "ch05-cl-p02"
+      },
+      {
+        "speaker": "A",
+        "phrase_id": "ch05-cl-p03"
+      },
+      {
+        "speaker": "B",
+        "phrase_id": "ch05-cl-p04"
+      },
+      {
+        "speaker": "A",
+        "phrase_id": "ch05-cl-p05"
+      },
+      {
+        "speaker": "B",
+        "phrase_id": "ch05-cl-p06"
+      }
+    ]
+  }
+}

@@ -1,526 +1,339 @@
 {
+  "_meta": {
+    "_note": "Chapter 5, display lesson 5 (ch05-l09).",
+    "xp_reward": 10,
+    "lesson_order": 5,
+    "chapter_order": 5,
+    "estimated_minutes": 8,
+    "titleUr": "لَكِ — تمہارا (عورت سے)"
+  },
   "schema_version": "1.0",
   "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 5, display lesson 5 (ch05-l04) — first past-tense verb ذَهَبَ; verb versus noun; فِعْل and فَاعِل recognition. Quran hook: إِذْ ذَهَبَ مُغَاضِبًا (21:87).",
-    "titleUr": "ذَهَبَ — پہلا ماضی فعل",
-    "chapter_order": 5,
-    "lesson_order": 5,
-    "estimated_minutes": 10,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 21,
-      "ayah": 87,
-      "label": "Al-Anbiya 21:87",
-      "ar": "وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
-      "en": "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"",
-      "ur": "اور ذوالنون (کو یاد کرو) جب وہ (اپنی قوم سے ناراض ہو کر) غصے کی حالت میں چل دیئے اور خیال کیا کہ ہم ان پر قابو نہیں پاسکیں گے۔ آخر اندھیرے میں (خدا کو) پکارنے لگے کہ تیرے سوا کوئی معبود نہیں۔ تو پاک ہے (اور) بےشک میں قصوروار ہوں",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/021087.mp3"
+      "ar": "قَالَ يَا مَرْيَمُ أَنَّىٰ لَكِ هَٰذَا",
+      "en": "He said, “O Maryam, where did you get this?”",
+      "ur": "انہوں نے کہا: اے مریم! یہ تمہیں کہاں سے ملا؟",
+      "ayah": 37,
+      "label": "Ali 'Imran 3:37",
+      "surah": 3,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/003037.mp3"
     },
+    "autoplay": true,
     "noor_intro": {
-      "en": "So far, most of your Arabic has named things. Today movement enters the language: ذَهَبَ means 'he went' — your first past-tense verb. In this ayah: إِذْ ذَهَبَ مُغَاضِبًا — 'when he went away in anger.'",
-      "ur": "اب تک آپ کی زیادہ تر عربی چیزوں کے نام بتاتی تھی۔ آج زبان میں حرکت داخل ہوتی ہے: ذَهَبَ کا معنی ہے 'وہ گیا' — آپ کا پہلا ماضی فعل۔ اس آیت میں: إِذْ ذَهَبَ مُغَاضِبًا — 'جب وہ غصے میں چل دیا۔'"
-    },
-    "autoplay": true
+      "en": "You say لَكَ to a man. To a woman, one small vowel changes: لَكِ.",
+      "ur": "مرد سے آپ لَكَ کہتے ہیں۔ عورت سے صرف ایک حرکت بدلتی ہے: لَكِ۔"
+    }
   },
   "discover_cards": [
     {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Arabic now moves",
-        "ar": "فِعْلٌ",
-        "ur": "اب عربی حرکت کرتی ہے"
-      },
-      "explanation": {
-        "en": "A verb expresses an action. Arabic calls it فِعْلٌ.",
-        "ur": "فعل عمل ظاہر کرتا ہے۔ عربی اسے فِعْلٌ کہتی ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/dhahaba.webp"
-    },
-    {
       "type": "WORD",
       "text": {
-        "ar": "ذَهَبَ",
-        "ar_plain": "ذهب",
-        "translit": "dhahaba",
-        "en": "he went",
-        "ur": "وہ گیا"
+        "ar": "لَكِ",
+        "en": "yours; you have (to a woman)",
+        "ur": "تمہارا؛ تمہاری ملکیت (عورت سے)",
+        "ar_plain": "لك",
+        "translit": "laki"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba.mp3",
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/dhahaba.webp",
       "explanation": {
-        "en": "First verb: ذَهَبَ = he went.",
-        "ur": "پہلا فعل: ذَهَبَ = وہ گیا۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "ذهب"
+        "en": "كِ means you, when you speak to one woman. It ends in kasra (ـِ).",
+        "ur": "كِ یعنی تم، جب ایک عورت سے بات ہو۔ اس کے آخر میں زیر (ـِ) ہے۔"
       }
     },
     {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Completed action",
-        "ar": "ذَهَبَ",
-        "ur": "مکمل شدہ عمل"
-      },
-      "explanation": {
-        "en": "ذَهَبَ describes an action completed in the past.",
-        "ur": "ذَهَبَ ماضی میں مکمل ہو چکے عمل کو بیان کرتا ہے۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba.mp3",
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/dhahaba.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Do not add an unnecessary pronoun",
-        "ur": "غیر ضروری ضمیر نہ لگائیں"
-      },
-      "explanation": {
-        "en": "The form already carries 'he'; ذَهَبَ can mean 'he went.'",
-        "ur": "اس صورت میں 'وہ' پہلے سے موجود ہے؛ ذَهَبَ کا معنی 'وہ گیا' ہو سکتا ہے۔"
-      },
-      "examples": [
-        {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "dhahaba",
-          "en": "he went",
-          "ur": "وہ گیا"
-        }
-      ],
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/dhahaba.webp"
+      "type": "WORD",
+      "text": {
+        "ar": "لَكِ كِتَابٌ",
+        "en": "You have a book. (to a woman)",
+        "ur": "تمہاری ایک کتاب ہے۔ (عورت سے)",
+        "ar_plain": "لك كتاب",
+        "translit": "laki kitābun"
+      }
     },
     {
       "type": "WORD",
       "text": {
-        "ar": "ذَهَبَ الطَّالِبُ",
-        "ar_plain": "ذهب الطالب",
-        "translit": "dhahaba ṭ-ṭālibu",
-        "en": "The student went.",
-        "ur": "طالب علم گیا۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba-attalib.mp3",
-      "explanation": {
-        "en": "Use a named doer: ذَهَبَ الطَّالِبُ — The student went.",
-        "ur": "نامزد فاعل استعمال کریں: ذَهَبَ الطَّالِبُ — طالب علم گیا۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "طالب"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-dhahaba-movement.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Verb comes first in this pattern",
-        "ar": "ذَهَبَ الطَّالِبُ",
-        "ur": "اس نمونے میں فعل پہلے آتا ہے"
-      },
-      "explanation": {
-        "en": "ذَهَبَ | الطَّالِبُ = went | the student.",
-        "ur": "ذَهَبَ | الطَّالِبُ = گیا | طالب علم۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba-attalib.mp3",
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-dhahaba-movement.webp"
+        "ar": "لَكِ قَلَمٌ جَدِيدٌ",
+        "en": "You have a new pen. (to a woman)",
+        "ur": "تمہارا ایک نیا قلم ہے۔ (عورت سے)",
+        "ar_plain": "لك قلم جديد",
+        "translit": "laki qalamun jadīdun"
+      }
     },
     {
       "type": "WORD",
       "text": {
-        "ar": "ذَهَبَ الْوَلَدُ",
-        "ar_plain": "ذهب الولد",
-        "translit": "dhahaba l-waladu",
-        "en": "The boy went.",
-        "ur": "لڑکا گیا۔"
+        "ar": "لَكِ غُرْفَةٌ جَمِيلَةٌ",
+        "en": "You have a beautiful room. (to a woman)",
+        "ur": "تمہارا ایک خوبصورت کمرہ ہے۔ (عورت سے)",
+        "ar_plain": "لك غرفة جميلة",
+        "translit": "laki ghurfatun jamīlatun"
       },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba-alwalad.mp3",
       "explanation": {
-        "en": "Another known doer: ذَهَبَ الْوَلَدُ — The boy went.",
-        "ur": "ایک اور جانا پہچانا فاعل: ذَهَبَ الْوَلَدُ — لڑکا گیا۔"
+        "en": "You know both words from Chapter 4.",
+        "ur": "دونوں لفظ آپ باب 4 سے جانتے ہیں۔"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "لَكِ شَجَرَةٌ كَبِيرَةٌ",
+        "en": "You have a big tree. (to a woman)",
+        "ur": "تمہارا ایک بڑا درخت ہے۔ (عورت سے)",
+        "ar_plain": "لك شجرة كبيرة",
+        "translit": "laki shajaratun kabīratun"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "لَكِ كِتَابٌ وَلِي كِتَابٌ",
+        "en": "You have a book, and I have a book. (to a woman)",
+        "ur": "تمہاری ایک کتاب ہے اور میری ایک کتاب ہے۔ (عورت سے)",
+        "ar_plain": "لك كتاب ولي كتاب",
+        "translit": "laki kitābun wa-lī kitābun"
       },
-      "introduces_vocab": {
-        "ar_plain": "ولد"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-dhahaba-movement.webp"
+      "explanation": {
+        "en": "لَكِ is her. لِي is me.",
+        "ur": "لَكِ یعنی تمہاری۔ لِي یعنی میری۔"
+      }
     },
     {
       "type": "CONTRAST",
+      "text": {
+        "ar": "لَكَ قَلَمٌ / لَكِ قَلَمٌ",
+        "en": "You have a pen. (to a man) / You have a pen. (to a woman)",
+        "ur": "تمہارا ایک قلم ہے۔ (مرد سے) / تمہارا ایک قلم ہے۔ (عورت سے)",
+        "ar_plain": "لك قلم / لك قلم",
+        "translit": "laka qalamun / laki qalamun"
+      },
       "concept": {
-        "en": "Verb versus noun",
-        "ar": "ذَهَبَ / الطَّالِبُ",
-        "ur": "فعل بمقابلہ اسم"
+        "ar": "لَكَ قَلَمٌ / لَكِ قَلَمٌ",
+        "en": "You have a pen. (to a man) / You have a pen. (to a woman)",
+        "ur": "تمہارا ایک قلم ہے۔ (مرد سے) / تمہارا ایک قلم ہے۔ (عورت سے)"
       },
       "examples": [
         {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "dhahaba",
-          "en": "went",
-          "ur": "گیا"
+          "ar": "لَكَ قَلَمٌ",
+          "en": "You have a pen. (to a man)",
+          "ur": "تمہارا ایک قلم ہے۔ (مرد سے)",
+          "ar_plain": "لك قلم",
+          "translit": "laka qalamun"
         },
         {
-          "ar": "الطَّالِبُ",
-          "ar_plain": "الطالب",
-          "translit": "aṭ-ṭālibu",
-          "en": "the student",
-          "ur": "طالب علم"
+          "ar": "لَكِ قَلَمٌ",
+          "en": "You have a pen. (to a woman)",
+          "ur": "تمہارا ایک قلم ہے۔ (عورت سے)",
+          "ar_plain": "لك قلم",
+          "translit": "laki qalamun"
         }
       ],
       "explanation": {
-        "en": "ذَهَبَ is an action; الطَّالِبُ is a person.",
-        "ur": "ذَهَبَ ایک عمل ہے؛ الطَّالِبُ ایک شخص ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-dhahaba-movement.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Quran recognition",
-        "ur": "قرآن میں پہچان"
-      },
-      "explanation": {
-        "en": "Find ذَهَبَ inside إِذْ ذَهَبَ مُغَاضِبًا — 'when he went away in anger.' مُغَاضِبًا (in anger) is for recognition only.",
-        "ur": "إِذْ ذَهَبَ مُغَاضِبًا — 'جب وہ غصے میں چل دیا' — میں ذَهَبَ تلاش کریں۔ مُغَاضِبًا (غصے میں) صرف پہچان کے لیے ہے۔"
+        "en": "The letters are the same. Listen to the last vowel.",
+        "ur": "حروف ایک ہی ہیں۔ آخری حرکت غور سے سنیں۔"
       }
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Checkpoint",
-        "ur": "جانچ"
-      },
-      "explanation": {
-        "en": "When you see ذَهَبَ, first recognize 'he went'; do not attempt the later conjugation table yet.",
-        "ur": "جب آپ ذَهَبَ دیکھیں تو پہلے 'وہ گیا' پہچانیں؛ ابھی بعد والے گردان کے جدول کی کوشش نہ کریں۔"
-      },
-      "examples": [
-        {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "dhahaba",
-          "en": "he went",
-          "ur": "وہ گیا"
-        }
-      ],
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/dhahaba.webp"
     }
   ],
   "exercises": [
     {
-      "id": "ch05-l04-ex01",
-      "type": "TAP_TRANSLATION",
+      "id": "ch05-l09-ex01",
       "xp_value": 1,
+      "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "ذَهَبَ",
-        "ar_plain": "ذهب",
-        "translit": "dhahaba",
-        "en": "he went",
-        "ur": "وہ گیا"
+        "ar": "لَكِ كِتَابٌ",
+        "en": "You have a book. (to a woman)",
+        "ur": "تمہاری ایک کتاب ہے۔ (عورت سے)",
+        "ar_plain": "لك كتاب",
+        "translit": "laki kitābun"
       },
       "options": [
         {
-          "en": "he went",
-          "ur": "وہ گیا"
+          "en": "I have a book.",
+          "ur": "میری ایک کتاب ہے۔"
         },
         {
-          "en": "he came",
-          "ur": "وہ آیا"
+          "en": "You have a book. (to a man)",
+          "ur": "تمہاری ایک کتاب ہے۔ (مرد سے)"
         },
         {
-          "en": "the student",
-          "ur": "طالب علم"
+          "en": "You have a pen. (to a woman)",
+          "ur": "تمہارا ایک قلم ہے۔ (عورت سے)"
         },
         {
-          "en": "the boy",
-          "ur": "لڑکا"
+          "en": "You have a book. (to a woman)",
+          "ur": "تمہاری ایک کتاب ہے۔ (عورت سے)"
         }
       ],
-      "correct_index": 0,
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba.mp3"
+      "correct_index": 3
     },
     {
-      "id": "ch05-l04-ex02",
-      "type": "GRAMMAR_PARSE",
+      "id": "ch05-l09-ex02",
       "xp_value": 1,
-      "sentence_ar": "ذَهَبَ",
-      "words": [
-        {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "dhahaba",
-          "en": "went",
-          "ur": "گیا"
-        }
-      ],
-      "available_roles": [
-        "VERB",
-        "NOUN"
-      ],
-      "correct_roles": [
-        "VERB"
-      ],
-      "explanation_on_wrong": {
-        "en": "The word ذَهَبَ is a verb — an action word: he went.",
-        "ur": "ذَهَبَ فعل ہے — عمل کا لفظ: وہ گیا۔"
-      }
-    },
-    {
-      "id": "ch05-l04-ex03",
-      "type": "TAP_TRANSLATION",
-      "xp_value": 1,
-      "prompt": {
-        "ar": "ذَهَبَ الطَّالِبُ",
-        "ar_plain": "ذهب الطالب",
-        "translit": "dhahaba ṭ-ṭālibu",
-        "en": "The student went.",
-        "ur": "طالب علم گیا۔"
-      },
-      "options": [
-        {
-          "en": "The student went.",
-          "ur": "طالب علم گیا۔"
-        },
-        {
-          "en": "The boy went.",
-          "ur": "لڑکا گیا۔"
-        },
-        {
-          "en": "the student's book",
-          "ur": "طالب علم کی کتاب"
-        },
-        {
-          "en": "This is a student.",
-          "ur": "یہ ایک طالب علم ہے۔"
-        }
-      ],
-      "correct_index": 0,
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/dhahaba-attalib.mp3"
-    },
-    {
-      "id": "ch05-l04-ex04",
       "type": "FILL_BLANK",
-      "xp_value": 1,
       "mode": "TAP",
-      "sentence_ar": "___ الطَّالِبُ",
       "hint": {
-        "en": "Choose the verb: 'The student went.'",
-        "ur": "فعل چنیں: 'طالب علم گیا۔'"
+        "en": "Complete “You have a beautiful room (to a woman)”.",
+        "ur": "”تمہارا ایک خوبصورت کمرہ ہے (عورت سے)“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "sentence_ar": "___ غُرْفَةٌ جَمِيلَةٌ",
       "options": [
         {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "—",
-          "en": "ذَهَبَ",
-          "ur": "ذَهَبَ"
+          "ar": "لَكَ",
+          "en": "yours (to a man)",
+          "ur": "تمہارا (مرد سے)",
+          "ar_plain": "لك",
+          "translit": "laka"
         },
         {
-          "ar": "الطَّالِبُ",
-          "ar_plain": "الطالب",
-          "translit": "—",
-          "en": "الطَّالِبُ",
-          "ur": "الطَّالِبُ"
+          "ar": "لِي",
+          "en": "mine; I have",
+          "ur": "میرا",
+          "ar_plain": "لي",
+          "translit": "lī"
         },
         {
-          "ar": "كِتَابٌ",
-          "ar_plain": "كتاب",
-          "translit": "—",
-          "en": "كِتَابٌ",
-          "ur": "كِتَابٌ"
+          "ar": "لَكِ",
+          "en": "yours (to a woman)",
+          "ur": "تمہارا (عورت سے)",
+          "ar_plain": "لك",
+          "translit": "laki"
         },
         {
-          "ar": "مَدْرَسَةٌ",
-          "ar_plain": "مدرسة",
-          "translit": "—",
-          "en": "مَدْرَسَةٌ",
-          "ur": "مَدْرَسَةٌ"
+          "ar": "هَٰذِهِ",
+          "en": "this (feminine)",
+          "ur": "یہ (مؤنث)",
+          "ar_plain": "هذه",
+          "translit": "hādhihi"
         }
       ],
       "correct_answer": {
-        "ar": "ذَهَبَ",
-        "ar_plain": "ذهب",
-        "translit": "—",
-        "en": "ذَهَبَ",
-        "ur": "ذَهَبَ"
-      },
-      "explanation_on_wrong": {
-        "en": "Only ذَهَبَ is a verb (an action). الطَّالِبُ, كِتَابٌ and مَدْرَسَةٌ are nouns.",
-        "ur": "صرف ذَهَبَ فعل (عمل) ہے۔ الطَّالِبُ، كِتَابٌ اور مَدْرَسَةٌ اسم ہیں۔"
+        "ar": "لَكِ",
+        "en": "yours (to a woman)",
+        "ur": "تمہارا (عورت سے)",
+        "ar_plain": "لك",
+        "translit": "laki"
       }
     },
     {
-      "id": "ch05-l04-ex05",
-      "type": "GRAMMAR_PARSE",
+      "id": "ch05-l09-ex03",
       "xp_value": 1,
-      "sentence_ar": "ذَهَبَ الطَّالِبُ",
-      "words": [
+      "type": "TRUE_FALSE",
+      "statement": {
+        "en": "You say لَكِ to a man.",
+        "ur": "لَكِ مرد سے کہا جاتا ہے۔"
+      },
+      "correct_answer": false
+    },
+    {
+      "id": "ch05-l09-ex04",
+      "xp_value": 1,
+      "type": "TAP_TRANSLATION",
+      "direction": "en_to_ar",
+      "prompt": {
+        "ar": "لَكِ بَيْتٌ",
+        "en": "You have a house. (to a woman)",
+        "ur": "تمہارا ایک گھر ہے۔ (عورت سے)",
+        "ar_plain": "لك بيت",
+        "translit": "laki baytun"
+      },
+      "options": [
         {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "dhahaba",
-          "en": "went",
-          "ur": "گیا"
+          "ar": "لَكَ بَيْتٌ",
+          "en": "لَكَ بَيْتٌ",
+          "ur": "لَكَ بَيْتٌ"
         },
         {
-          "ar": "الطَّالِبُ",
-          "ar_plain": "الطالب",
-          "translit": "aṭ-ṭālibu",
-          "en": "the student",
-          "ur": "طالب علم"
+          "ar": "لَكِ بَيْتٌ",
+          "en": "لَكِ بَيْتٌ",
+          "ur": "لَكِ بَيْتٌ"
+        },
+        {
+          "ar": "لِي بَيْتٌ",
+          "en": "لِي بَيْتٌ",
+          "ur": "لِي بَيْتٌ"
+        },
+        {
+          "ar": "لَكِ قَلَمٌ",
+          "en": "لَكِ قَلَمٌ",
+          "ur": "لَكِ قَلَمٌ"
         }
       ],
-      "available_roles": [
-        "VERB",
-        "SUBJECT"
-      ],
-      "correct_roles": [
-        "VERB",
-        "SUBJECT"
-      ],
-      "explanation_on_wrong": {
-        "en": "Roles: ذَهَبَ = VERB (the action); الطَّالِبُ = SUBJECT (the doer).",
-        "ur": "ذَهَبَ = فعل (عمل)؛ الطَّالِبُ = فاعل (کرنے والا)۔"
-      }
+      "correct_index": 1
     },
     {
-      "id": "ch05-l04-ex06",
-      "type": "BUILD_SENTENCE",
+      "id": "ch05-l09-ex05",
       "xp_value": 1,
+      "type": "BUILD_SENTENCE",
       "target_translation": {
-        "en": "Build: 'The boy went.'",
-        "ur": "جملہ بنائیں: 'لڑکا گیا۔'"
+        "en": "You have a pen. (to a woman)",
+        "ur": "تمہارا ایک قلم ہے۔ (عورت سے)"
       },
       "tiles": [
         {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "—",
-          "en": "ذَهَبَ",
-          "ur": "ذَهَبَ"
+          "ar": "لَكِ",
+          "en": "yours (to a woman)",
+          "ur": "تمہارا (عورت سے)",
+          "ar_plain": "لك",
+          "translit": "laki"
         },
         {
-          "ar": "الْوَلَدُ",
-          "ar_plain": "الولد",
-          "translit": "—",
-          "en": "الْوَلَدُ",
-          "ur": "الْوَلَدُ"
-        },
-        {
-          "ar": "الطَّالِبُ",
-          "ar_plain": "الطالب",
-          "translit": "—",
-          "en": "الطَّالِبُ",
-          "ur": "الطَّالِبُ"
-        },
-        {
-          "ar": "هَٰذَا",
-          "ar_plain": "هذا",
-          "translit": "—",
-          "en": "هَٰذَا",
-          "ur": "هَٰذَا"
+          "ar": "لَكَ",
+          "en": "yours (to a man)",
+          "ur": "تمہارا (مرد سے)",
+          "ar_plain": "لك",
+          "translit": "laka"
         },
         {
           "ar": "كِتَابٌ",
+          "en": "a book",
+          "ur": "ایک کتاب",
           "ar_plain": "كتاب",
-          "translit": "—",
-          "en": "كِتَابٌ",
-          "ur": "كِتَابٌ"
+          "translit": "kitābun"
+        },
+        {
+          "ar": "قَلَمٌ",
+          "en": "a pen",
+          "ur": "ایک قلم",
+          "ar_plain": "قلم",
+          "translit": "qalamun"
         }
       ],
       "correct_order": [
         0,
-        1
-      ],
-      "explanation_on_wrong": {
-        "en": "Verb first, doer after: ذَهَبَ الْوَلَدُ — the boy went.",
-        "ur": "پہلے فعل، بعد میں فاعل: ذَهَبَ الْوَلَدُ — لڑکا گیا۔"
-      }
-    },
-    {
-      "id": "ch05-l04-ex07",
-      "type": "FILL_BLANK",
-      "xp_value": 1,
-      "mode": "TAP",
-      "sentence_ar": "إِذْ ___ مُغَاضِبًا",
-      "hint": {
-        "en": "Al-Anbiya 21:87 — 'when he went away in anger.' Select ذَهَبَ.",
-        "ur": "الانبیاء 21:87 — 'جب وہ غصے میں چل دیا۔' ذَهَبَ چنیں۔"
-      },
-      "options": [
-        {
-          "ar": "ذَهَبَ",
-          "ar_plain": "ذهب",
-          "translit": "—",
-          "en": "ذَهَبَ",
-          "ur": "ذَهَبَ"
-        },
-        {
-          "ar": "الطَّالِبُ",
-          "ar_plain": "الطالب",
-          "translit": "—",
-          "en": "الطَّالِبُ",
-          "ur": "الطَّالِبُ"
-        },
-        {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
-        },
-        {
-          "ar": "لَهُ",
-          "ar_plain": "له",
-          "translit": "—",
-          "en": "لَهُ",
-          "ur": "لَهُ"
-        }
-      ],
-      "correct_answer": {
-        "ar": "ذَهَبَ",
-        "ar_plain": "ذهب",
-        "translit": "—",
-        "en": "ذَهَبَ",
-        "ur": "ذَهَبَ"
-      },
-      "explanation_on_wrong": {
-        "en": "The phrase إِذْ ذَهَبَ مُغَاضِبًا — ذَهَبَ is the completed action 'he went'.",
-        "ur": "إِذْ ذَهَبَ مُغَاضِبًا — ذَهَبَ مکمل شدہ عمل 'وہ گیا' ہے۔"
-      }
+        3
+      ]
     }
   ],
   "reveal": {
-    "concept_name": {
-      "en": "الفِعْل in the Quran",
-      "ar": "الْفِعْلُ فِي الْقُرْآن",
-      "ur": "قرآن میں فعل"
-    },
     "ayah": {
-      "surah": 21,
-      "ayah": 87,
-      "label": "Al-Anbiya 21:87",
-      "ar": "وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
-      "en": "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"",
-      "ur": "اور ذوالنون (کو یاد کرو) جب وہ (اپنی قوم سے ناراض ہو کر) غصے کی حالت میں چل دیئے اور خیال کیا کہ ہم ان پر قابو نہیں پاسکیں گے۔ آخر اندھیرے میں (خدا کو) پکارنے لگے کہ تیرے سوا کوئی معبود نہیں۔ تو پاک ہے (اور) بےشک میں قصوروار ہوں",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/021087.mp3"
+      "ar": "قَالَ يَا مَرْيَمُ أَنَّىٰ لَكِ هَٰذَا",
+      "en": "He said, “O Maryam, where did you get this?”",
+      "ur": "انہوں نے کہا: اے مریم! یہ تمہیں کہاں سے ملا؟",
+      "ayah": 37,
+      "label": "Ali 'Imran 3:37",
+      "surah": 3,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/003037.mp3"
     },
-    "highlighted_word_indices": [
-      3
-    ],
-    "highlighted_words": [
-      "ذَّهَبَ"
-    ],
+    "concept_name": {
+      "ar": "لَامُ الْمِلْكِيَّة فِي الْقُرْآن",
+      "en": "لَامُ الْمِلْكِيَّة in the Quran",
+      "ur": "قرآن میں ملکیت کا لام"
+    },
     "noor_explanation": {
-      "en": "ذَهَبَ is your first doorway into Arabic verbs, and the Quran uses exactly this form here: إِذْ ذَهَبَ مُغَاضِبًا — when he went away in anger. Recognize the completed action; the person who went is understood from the story.",
-      "ur": "ذَهَبَ عربی افعال کا آپ کا پہلا دروازہ ہے، اور قرآن یہاں بالکل یہی صورت استعمال کرتا ہے: إِذْ ذَهَبَ مُغَاضِبًا — جب وہ غصے میں چل دیا۔ مکمل شدہ عمل پہچانیں؛ جانے والا واقعے سے سمجھ میں آتا ہے۔"
-    }
+      "en": "Prophet Zakariyya, peace be upon him, is speaking to Maryam, so the word is لَكِ. You also know يَا and هَٰذَا.",
+      "ur": "حضرت زکریا علیہ السلام حضرت مریم سے بات کر رہے ہیں، اس لیے لَكِ آیا۔ يَا اور هَٰذَا بھی آپ جانتے ہیں۔"
+    },
+    "highlighted_words": [
+      "لَكِ"
+    ],
+    "highlighted_word_indices": [
+      4
+    ]
   },
   "close": {
     "noor_message": {
-      "en": "You have opened the door to Arabic actions: ذَهَبَ is a completed action, and the person after it can tell you who went.",
-      "ur": "آپ نے عربی افعال کا دروازہ کھول دیا: ذَهَبَ ایک مکمل شدہ عمل ہے، اور اس کے بعد آنے والا شخص بتاتا ہے کہ کون گیا۔"
+      "en": "You can now hear the difference: لَكَ to a man, لَكِ to a woman.",
+      "ur": "اب آپ فرق پہچان سکتے ہیں: مرد سے لَكَ، عورت سے لَكِ۔"
     }
   }
 }
