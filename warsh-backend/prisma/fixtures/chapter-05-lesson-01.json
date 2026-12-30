@@ -1,120 +1,45 @@
 {
+  "_meta": {
+    "_note": "Chapter 5, display lesson 1 (ch05-l01).",
+    "xp_reward": 10,
+    "lesson_order": 1,
+    "chapter_order": 5,
+    "estimated_minutes": 8,
+    "titleUr": "هَٰذِهِ — صفت یا مالک کے ساتھ"
+  },
   "schema_version": "1.0",
   "template": "STANDARD",
-  "_meta": {
-    "_note": "Chapter 5, display lesson 1 (ch05-l01) — هَٰذِهِ applied to feminine nouns, adjectives, and Idafa. Quran hook: هَٰذِهِ نَاقَةُ اللَّهِ (7:73).",
-    "titleUr": "هَٰذِهِ — صفت اور اضافت کے ساتھ",
-    "chapter_order": 5,
-    "lesson_order": 1,
-    "estimated_minutes": 9,
-    "xp_reward": 10
-  },
   "hook": {
     "ayah": {
-      "surah": 7,
-      "ayah": 73,
-      "label": "Al-A'raf 7:73",
       "ar": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
-      "en": "This is the she-camel of Allah, as a sign for you.",
-      "ur": "یہ اللہ کی اونٹنی ہے، تمہارے لیے نشانی۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/007073.mp3"
+      "en": "This is Allah’s she-camel, a sign for you.",
+      "ur": "یہ اللہ کی اونٹنی ہے، تمہارے لیے ایک نشانی۔",
+      "ayah": 64,
+      "label": "Hud 11:64",
+      "surah": 11,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/011064.mp3"
     },
+    "autoplay": true,
     "noor_intro": {
-      "en": "You already know هَٰذِهِ. Today you will use it — with a feminine noun, a feminine adjective, and an Idafa phrase. Allah says هَٰذِهِ نَاقَةُ اللَّهِ: 'This is Allah's she-camel.'",
-      "ur": "آپ هَٰذِهِ پہلے سے جانتے ہیں۔ آج آپ اسے استعمال کریں گے — مؤنث اسم، مؤنث صفت اور اضافت کی ترکیب کے ساتھ۔ اللہ فرماتا ہے: هَٰذِهِ نَاقَةُ اللَّهِ — 'یہ اللہ کی اونٹنی ہے۔'"
-    },
-    "autoplay": true
+      "en": "You know هَٰذِهِ from Chapter 1. Now add a second word: a description, or an owner.",
+      "ur": "هَٰذِهِ آپ باب 1 سے جانتے ہیں۔ اب ایک اور لفظ جوڑیں: صفت، یا مالک۔"
+    }
   },
   "discover_cards": [
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Recall the pointer",
-        "ar": "هَٰذِهِ",
-        "ur": "اشارہ یاد کریں"
-      },
-      "explanation": {
-        "en": "هَٰذِهِ = this, for a nearby feminine noun.",
-        "ur": "هَٰذِهِ قریب موجود مؤنث اسم کے لیے “یہ” ہے۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/hadhihi.mp3",
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-near-feminine-scene.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "هَٰذِهِ مَدْرَسَةٌ",
-        "ar_plain": "هذه مدرسة",
-        "translit": "hādhihi madrasatun",
-        "en": "This is a school.",
-        "ur": "یہ ایک مدرسہ ہے۔"
-      },
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/hadhihi-madrasah.mp3",
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madrasa.webp",
-      "explanation": {
-        "en": "Use it before a feminine noun. هَٰذِهِ مَدْرَسَةٌ — This is a school.",
-        "ur": "اسے مؤنث اسم سے پہلے لائیں۔ هَٰذِهِ مَدْرَسَةٌ — یہ ایک مدرسہ ہے۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "مدرسة"
-      }
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "A feminine noun may show ة",
-        "ur": "مؤنث اسم پر ة ہو سکتی ہے"
-      },
-      "explanation": {
-        "en": "مَدْرَسَةٌ، شَجَرَةٌ، كَلِمَةٌ، نَاقَةٌ\n\nReminder: ة is a common feminine sign, not a rule without exceptions.",
-        "ur": "مَدْرَسَةٌ، شَجَرَةٌ، كَلِمَةٌ، نَاقَةٌ\n\nیاد رہے: ة مؤنث کی ایک عام علامت ہے، بے استثنا قاعدہ نہیں۔"
-      },
-      "examples": [
-        {
-          "ar": "مَدْرَسَةٌ",
-          "ar_plain": "مدرسة",
-          "translit": "madrasatun",
-          "en": "school",
-          "ur": "مدرسہ"
-        },
-        {
-          "ar": "شَجَرَةٌ",
-          "ar_plain": "شجرة",
-          "translit": "shajaratun",
-          "en": "tree",
-          "ur": "درخت"
-        },
-        {
-          "ar": "كَلِمَةٌ",
-          "ar_plain": "كلمة",
-          "translit": "kalimatun",
-          "en": "word",
-          "ur": "لفظ / بات"
-        },
-        {
-          "ar": "نَاقَةٌ",
-          "ar_plain": "ناقة",
-          "translit": "nāqatun",
-          "en": "she-camel",
-          "ur": "اونٹنی"
-        }
-      ],
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch01-three-feminine-nouns-90c32222.webp"
-    },
     {
       "type": "WORD",
       "text": {
         "ar": "هَٰذِهِ شَجَرَةٌ كَبِيرَةٌ",
-        "ar_plain": "هذه شجرة كبيرة",
-        "translit": "hādhihi shajaratun kabīratun",
         "en": "This is a big tree.",
-        "ur": "یہ ایک بڑا درخت ہے۔"
+        "ur": "یہ ایک بڑا درخت ہے۔",
+        "ar_plain": "هذه شجرة كبيرة",
+        "translit": "hādhihi shajaratun kabīratun"
+      },
+      "explanation": {
+        "en": "You know هَٰذِهِ شَجَرَةٌ, this is a tree. The description comes after the noun.",
+        "ur": "آپ هَٰذِهِ شَجَرَةٌ (یہ ایک درخت ہے) جانتے ہیں۔ صفت اسم کے بعد آتی ہے۔"
       },
       "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/shajara.webp",
-      "explanation": {
-        "en": "Add a feminine adjective. The adjective follows the noun and matches its feminine form.",
-        "ur": "مؤنث صفت لگائیں۔ صفت اسم کے بعد آتی ہے اور اس کی مؤنث صورت سے مطابقت رکھتی ہے۔"
-      },
       "introduces_vocab": {
         "ar_plain": "شجرة"
       }
@@ -123,328 +48,264 @@
       "type": "WORD",
       "text": {
         "ar": "هَٰذِهِ كَلِمَةٌ طَيِّبَةٌ",
-        "ar_plain": "هذه كلمة طيبة",
-        "translit": "hādhihi kalimatun ṭayyibatun",
         "en": "This is a good word.",
-        "ur": "یہ ایک اچھی بات / اچھا لفظ ہے۔"
+        "ur": "یہ ایک پاکیزہ بات ہے۔",
+        "ar_plain": "هذه كلمة طيبة",
+        "translit": "hādhihi kalimatun ṭayyibatun"
       },
       "explanation": {
-        "en": "Another description: هَٰذِهِ كَلِمَةٌ طَيِّبَةٌ — This is a good word.",
-        "ur": "ایک اور توصیف: هَٰذِهِ كَلِمَةٌ طَيِّبَةٌ — یہ ایک اچھی بات / اچھا لفظ ہے۔"
+        "en": "All three words are feminine.",
+        "ur": "تینوں لفظ مؤنث ہیں۔"
       },
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kalima.webp",
       "introduces_vocab": {
         "ar_plain": "كلمة"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "هَٰذِهِ نِعْمَةٌ عَظِيمَةٌ",
+        "en": "This is a great blessing.",
+        "ur": "یہ ایک عظیم نعمت ہے۔",
+        "ar_plain": "هذه نعمة عظيمة",
+        "translit": "hādhihi niʿmatun ʿaẓīmatun"
       },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/kalima.webp"
+      "explanation": {
+        "en": "You know نِعْمَةٌ عَظِيمَةٌ from Chapter 4.",
+        "ur": "نِعْمَةٌ عَظِيمَةٌ آپ باب 4 سے جانتے ہیں۔"
+      }
+    },
+    {
+      "type": "CONTRAST",
+      "text": {
+        "ar": "هَٰذِهِ مَدْرَسَةٌ / هَٰذِهِ الْمَدْرَسَةُ",
+        "en": "This is a school. / this school",
+        "ur": "یہ ایک اسکول ہے۔ / یہ اسکول",
+        "ar_plain": "هذه مدرسة / هذه المدرسة",
+        "translit": "hādhihi madrasatun / hādhihi l-madrasatu"
+      },
+      "concept": {
+        "ar": "هَٰذِهِ مَدْرَسَةٌ / هَٰذِهِ الْمَدْرَسَةُ",
+        "en": "This is a school. / this school",
+        "ur": "یہ ایک اسکول ہے۔ / یہ اسکول"
+      },
+      "examples": [
+        {
+          "ar": "هَٰذِهِ مَدْرَسَةٌ",
+          "en": "This is a school.",
+          "ur": "یہ ایک اسکول ہے۔",
+          "ar_plain": "هذه مدرسة",
+          "translit": "hādhihi madrasatun"
+        },
+        {
+          "ar": "هَٰذِهِ الْمَدْرَسَةُ",
+          "en": "this school",
+          "ur": "یہ اسکول",
+          "ar_plain": "هذه المدرسة",
+          "translit": "hādhihi l-madrasatu"
+        }
+      ],
+      "explanation": {
+        "en": "With ال, هَٰذِهِ and the noun join into one phrase: this school.",
+        "ur": "ال کے ساتھ هَٰذِهِ اور اسم مل کر ایک ترکیب بنتے ہیں: یہ اسکول۔"
+      },
+      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madrasa.webp",
+      "introduces_vocab": {
+        "ar_plain": "مدرسة"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "هَٰذِهِ مَدْرَسَةُ الْوَلَدِ",
+        "en": "This is the boy’s school.",
+        "ur": "یہ لڑکے کا اسکول ہے۔",
+        "ar_plain": "هذه مدرسة الولد",
+        "translit": "hādhihi madrasatu l-waladi"
+      },
+      "explanation": {
+        "en": "Now an owner instead of a description: مَدْرَسَةُ الْوَلَدِ, the boy’s school.",
+        "ur": "اب صفت کی جگہ مالک ہے: مَدْرَسَةُ الْوَلَدِ، لڑکے کا اسکول۔"
+      }
+    },
+    {
+      "type": "WORD",
+      "text": {
+        "ar": "نَاقَةٌ",
+        "en": "a she-camel",
+        "ur": "ایک اونٹنی",
+        "ar_plain": "ناقة",
+        "translit": "nāqatun"
+      },
+      "explanation": {
+        "en": "A new word. You will meet it in the ayah.",
+        "ur": "نیا لفظ ہے۔ آپ اسے آیت میں دیکھیں گے۔"
+      },
+      "introduces_vocab": {
+        "ar_plain": "ناقة"
+      }
     },
     {
       "type": "WORD",
       "text": {
         "ar": "نَاقَةُ اللَّهِ",
+        "en": "Allah’s she-camel",
+        "ur": "اللہ کی اونٹنی",
         "ar_plain": "ناقة الله",
-        "translit": "nāqatu llāh",
-        "en": "Allah's she-camel / the she-camel of Allah",
-        "ur": "اللہ کی اونٹنی"
+        "translit": "nāqatu llāhi"
       },
       "explanation": {
-        "en": "Recall Idafa: نَاقَةُ اللَّهِ — Allah's she-camel / the she-camel of Allah.",
-        "ur": "اضافت یاد کریں: نَاقَةُ اللَّهِ — اللہ کی اونٹنی۔"
-      },
-      "introduces_vocab": {
-        "ar_plain": "ناقة"
+        "en": "The owner comes second, so نَاقَةُ loses its tanween. This is the idafa from Chapter 3.",
+        "ur": "مالک بعد میں آتا ہے، اس لیے نَاقَةُ سے تنوین ہٹ جاتی ہے۔ یہ باب 3 والی اضافت ہے۔"
       },
       "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-naqat-allah.webp"
-    },
-    {
-      "type": "WORD",
-      "text": {
-        "ar": "هَٰذِهِ نَاقَةُ اللَّهِ",
-        "ar_plain": "هذه ناقة الله",
-        "translit": "hādhihi nāqatu llāh",
-        "en": "This is Allah's she-camel.",
-        "ur": "یہ اللہ کی اونٹنی ہے۔"
-      },
-      "explanation": {
-        "en": "Point to a whole Idafa phrase. هَٰذِهِ points to نَاقَةُ, while اللَّهِ tells whose she-camel it is.",
-        "ur": "پوری اضافت کی ترکیب کی طرف اشارہ کریں۔ هَٰذِهِ نَاقَةُ کی طرف اشارہ کرتا ہے، جبکہ اللَّهِ بتاتا ہے کہ اونٹنی کس کی ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-naqat-allah.webp"
-    },
-    {
-      "type": "CONTRAST",
-      "concept": {
-        "en": "Do not add الـ automatically",
-        "ar": "هَٰذِهِ مَدْرَسَةٌ / هَٰذِهِ الْمَدْرَسَةُ",
-        "ur": "الـ خود بخود نہ لگائیں"
-      },
-      "examples": [
-        {
-          "ar": "هَٰذِهِ مَدْرَسَةٌ",
-          "ar_plain": "هذه مدرسة",
-          "translit": "hādhihi madrasatun",
-          "en": "This is a school.",
-          "ur": "یہ ایک مدرسہ ہے۔"
-        },
-        {
-          "ar": "هَٰذِهِ الْمَدْرَسَةُ",
-          "ar_plain": "هذه المدرسة",
-          "translit": "hādhihi l-madrasatu",
-          "en": "this (particular) school",
-          "ur": "یہ (خاص) مدرسہ"
-        }
-      ],
-      "explanation": {
-        "en": "هَٰذِهِ مَدْرَسَةٌ introduces an indefinite school.\nهَٰذِهِ الْمَدْرَسَةُ points to a particular known school.",
-        "ur": "هَٰذِهِ مَدْرَسَةٌ ایک غیر معین (نکرہ) مدرسہ متعارف کراتا ہے۔\nهَٰذِهِ الْمَدْرَسَةُ ایک خاص جانے پہچانے مدرسے کی طرف اشارہ کرتا ہے۔"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/madrasa.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Read the Quranic phrase in parts",
-        "ar": "هَٰذِهِ نَاقَةُ اللَّهِ",
-        "ur": "قرآنی ترکیب کو حصوں میں پڑھیں"
-      },
-      "explanation": {
-        "en": "هَٰذِهِ | نَاقَةُ | اللَّهِ\nthis | she-camel | of Allah",
-        "ur": "هَٰذِهِ | نَاقَةُ | اللَّهِ\nیہ | اونٹنی | اللہ کی"
-      },
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/ch05-naqat-allah.webp"
-    },
-    {
-      "type": "CONCEPT",
-      "concept": {
-        "en": "Checkpoint",
-        "ur": "جانچ"
-      },
-      "explanation": {
-        "en": "Use هَٰذِهِ with a feminine noun; then add either an adjective or an Idafa owner.",
-        "ur": "هَٰذِهِ کو مؤنث اسم کے ساتھ استعمال کریں؛ پھر یا تو صفت لگائیں یا اضافت کا مالک۔"
-      },
-      "examples": [
-        {
-          "ar": "هَٰذِهِ شَجَرَةٌ كَبِيرَةٌ",
-          "ar_plain": "هذه شجرة كبيرة",
-          "translit": "hādhihi shajaratun kabīratun",
-          "en": "This is a big tree.",
-          "ur": "یہ ایک بڑا درخت ہے۔"
-        },
-        {
-          "ar": "هَٰذِهِ نَاقَةُ اللَّهِ",
-          "ar_plain": "هذه ناقة الله",
-          "translit": "hādhihi nāqatu llāh",
-          "en": "This is Allah's she-camel.",
-          "ur": "یہ اللہ کی اونٹنی ہے۔"
-        }
-      ],
-      "image_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/images/discover/shajara.webp"
     }
   ],
   "exercises": [
     {
       "id": "ch05-l01-ex01",
-      "type": "TAP_TRANSLATION",
       "xp_value": 1,
+      "type": "TAP_TRANSLATION",
       "prompt": {
-        "ar": "هَٰذِهِ مَدْرَسَةٌ",
-        "ar_plain": "هذه مدرسة",
-        "translit": "hādhihi madrasatun",
-        "en": "This is a school.",
-        "ur": "یہ ایک مدرسہ ہے۔"
+        "ar": "هَٰذِهِ شَجَرَةٌ كَبِيرَةٌ",
+        "en": "This is a big tree.",
+        "ur": "یہ ایک بڑا درخت ہے۔",
+        "ar_plain": "هذه شجرة كبيرة",
+        "translit": "hādhihi shajaratun kabīratun"
       },
       "options": [
         {
-          "en": "This is a school.",
-          "ur": "یہ ایک مدرسہ ہے۔"
+          "en": "That is a big tree.",
+          "ur": "وہ ایک بڑا درخت ہے۔"
         },
         {
-          "en": "That is a school.",
-          "ur": "وہ ایک مدرسہ ہے۔"
+          "en": "This is a big tree.",
+          "ur": "یہ ایک بڑا درخت ہے۔"
         },
         {
-          "en": "This is a tree.",
-          "ur": "یہ ایک درخت ہے۔"
+          "en": "This is a big school.",
+          "ur": "یہ ایک بڑا اسکول ہے۔"
         },
         {
-          "en": "This is a word.",
-          "ur": "یہ ایک لفظ ہے۔"
+          "en": "This is a small tree.",
+          "ur": "یہ ایک چھوٹا درخت ہے۔"
         }
       ],
-      "correct_index": 0,
-      "audio_url": "https://pub-66b79e087e50463e9774c73769b4b8db.r2.dev/audio/vocab/hadhihi-madrasah.mp3"
+      "correct_index": 1
     },
     {
       "id": "ch05-l01-ex02",
-      "type": "FILL_BLANK",
       "xp_value": 1,
+      "type": "FILL_BLANK",
       "mode": "TAP",
-      "sentence_ar": "___ شَجَرَةٌ كَبِيرَةٌ",
       "hint": {
-        "en": "This is a big tree.",
-        "ur": "یہ ایک بڑا درخت ہے۔"
+        "en": "Complete “This is a good word”.",
+        "ur": "”یہ ایک پاکیزہ بات ہے“ کے لیے خالی جگہ پُر کریں۔"
       },
+      "sentence_ar": "هَٰذِهِ كَلِمَةٌ ___",
       "options": [
         {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
+          "ar": "طَيِّبٌ",
+          "en": "good (masculine)",
+          "ur": "اچھا (مذکر)",
+          "ar_plain": "طيب",
+          "translit": "ṭayyibun"
         },
         {
-          "ar": "هَٰذَا",
-          "ar_plain": "هذا",
-          "translit": "—",
-          "en": "هَٰذَا",
-          "ur": "هَٰذَا"
+          "ar": "كَبِيرَةٌ",
+          "en": "big (feminine)",
+          "ur": "بڑی",
+          "ar_plain": "كبيرة",
+          "translit": "kabīratun"
         },
         {
-          "ar": "تِلْكَ",
-          "ar_plain": "تلك",
-          "translit": "—",
-          "en": "تِلْكَ",
-          "ur": "تِلْكَ"
+          "ar": "الطَّيِّبَةُ",
+          "en": "the good (feminine)",
+          "ur": "(وہ) پاکیزہ",
+          "ar_plain": "الطيبة",
+          "translit": "aṭ-ṭayyibatu"
         },
         {
-          "ar": "ذَٰلِكَ",
-          "ar_plain": "ذلك",
-          "translit": "—",
-          "en": "ذَٰلِكَ",
-          "ur": "ذَٰلِكَ"
+          "ar": "طَيِّبَةٌ",
+          "en": "good (feminine)",
+          "ur": "پاکیزہ (مؤنث)",
+          "ar_plain": "طيبة",
+          "translit": "ṭayyibatun"
         }
       ],
       "correct_answer": {
-        "ar": "هَٰذِهِ",
-        "ar_plain": "هذه",
-        "translit": "—",
-        "en": "هَٰذِهِ",
-        "ur": "هَٰذِهِ"
-      },
-      "explanation_on_wrong": {
-        "en": "The noun شَجَرَةٌ is a nearby feminine noun, so the pointer is هَٰذِهِ.",
-        "ur": "شَجَرَةٌ قریب کا مؤنث اسم ہے، اس لیے اشارہ هَٰذِهِ ہے۔"
+        "ar": "طَيِّبَةٌ",
+        "en": "good (feminine)",
+        "ur": "پاکیزہ (مؤنث)",
+        "ar_plain": "طيبة",
+        "translit": "ṭayyibatun"
       }
     },
     {
       "id": "ch05-l01-ex03",
-      "type": "BUILD_SENTENCE",
       "xp_value": 1,
-      "target_translation": {
-        "en": "Build: 'This is a good word.'",
-        "ur": "جملہ بنائیں: 'یہ ایک اچھی بات ہے۔'"
-      },
-      "tiles": [
-        {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
-        },
-        {
-          "ar": "كَلِمَةٌ",
-          "ar_plain": "كلمة",
-          "translit": "—",
-          "en": "كَلِمَةٌ",
-          "ur": "كَلِمَةٌ"
-        },
-        {
-          "ar": "طَيِّبَةٌ",
-          "ar_plain": "طيبة",
-          "translit": "—",
-          "en": "طَيِّبَةٌ",
-          "ur": "طَيِّبَةٌ"
-        },
-        {
-          "ar": "طَيِّبٌ",
-          "ar_plain": "طيب",
-          "translit": "—",
-          "en": "طَيِّبٌ",
-          "ur": "طَيِّبٌ"
-        },
-        {
-          "ar": "هَٰذَا",
-          "ar_plain": "هذا",
-          "translit": "—",
-          "en": "هَٰذَا",
-          "ur": "هَٰذَا"
-        }
-      ],
-      "correct_order": [
-        0,
-        1,
-        2
-      ],
-      "explanation_on_wrong": {
-        "en": "Order: هَٰذِهِ (this, feminine) + كَلِمَةٌ (a word) + طَيِّبَةٌ (good, feminine). The adjective matches the feminine noun.",
-        "ur": "هَٰذِهِ (یہ، مؤنث) + كَلِمَةٌ (ایک لفظ) + طَيِّبَةٌ (اچھی، مؤنث)۔ صفت مؤنث اسم سے مطابقت رکھتی ہے۔"
-      }
-    },
-    {
-      "id": "ch05-l01-ex04",
       "type": "MATCHING",
-      "xp_value": 1,
       "left_column": [
         {
-          "ar": "مَدْرَسَةٌ",
-          "ar_plain": "مدرسة",
-          "translit": "madrasatun",
-          "en": "school",
-          "ur": "مدرسہ"
-        },
-        {
-          "ar": "شَجَرَةٌ",
-          "ar_plain": "شجرة",
-          "translit": "shajaratun",
-          "en": "tree",
-          "ur": "درخت"
-        },
-        {
-          "ar": "كَلِمَةٌ",
-          "ar_plain": "كلمة",
-          "translit": "kalimatun",
-          "en": "word",
-          "ur": "لفظ / بات"
-        },
-        {
           "ar": "نَاقَةٌ",
+          "en": "a she-camel",
+          "ur": "ایک اونٹنی",
           "ar_plain": "ناقة",
-          "translit": "nāqatun",
-          "en": "she-camel",
-          "ur": "اونٹنی"
+          "translit": "nāqatun"
+        },
+        {
+          "ar": "نَاقَةُ اللَّهِ",
+          "en": "Allah’s she-camel",
+          "ur": "اللہ کی اونٹنی",
+          "ar_plain": "ناقة الله",
+          "translit": "nāqatu llāhi"
+        },
+        {
+          "ar": "هَٰذِهِ مَدْرَسَةٌ",
+          "en": "This is a school.",
+          "ur": "یہ ایک اسکول ہے۔",
+          "ar_plain": "هذه مدرسة",
+          "translit": "hādhihi madrasatun"
+        },
+        {
+          "ar": "هَٰذِهِ الْمَدْرَسَةُ",
+          "en": "this school",
+          "ur": "یہ اسکول",
+          "ar_plain": "هذه المدرسة",
+          "translit": "hādhihi l-madrasatu"
         }
       ],
       "right_column": [
         {
-          "en": "word",
-          "ur": "لفظ / بات"
+          "en": "Allah’s she-camel",
+          "ur": "اللہ کی اونٹنی"
         },
         {
-          "en": "school",
-          "ur": "مدرسہ"
+          "en": "This is a school.",
+          "ur": "یہ ایک اسکول ہے۔"
         },
         {
-          "en": "she-camel",
-          "ur": "اونٹنی"
+          "en": "this school",
+          "ur": "یہ اسکول"
         },
         {
-          "en": "tree",
-          "ur": "درخت"
+          "en": "a she-camel",
+          "ur": "ایک اونٹنی"
         }
       ],
       "correct_pairs": [
         [
           0,
-          1
-        ],
-        [
-          1,
           3
         ],
         [
-          2,
+          1,
           0
+        ],
+        [
+          2,
+          1
         ],
         [
           3,
@@ -453,168 +314,137 @@
       ]
     },
     {
-      "id": "ch05-l01-ex05",
-      "type": "FILL_BLANK",
+      "id": "ch05-l01-ex04",
       "xp_value": 1,
-      "mode": "TAP",
-      "sentence_ar": "هَٰذِهِ شَجَرَةٌ ___",
-      "hint": {
-        "en": "This is a big tree. Choose the matching adjective.",
-        "ur": "یہ ایک بڑا درخت ہے۔ مطابق صفت چنیں۔"
+      "type": "TAP_TRANSLATION",
+      "direction": "en_to_ar",
+      "prompt": {
+        "ar": "هَٰذِهِ الْمَدْرَسَةُ",
+        "en": "this school",
+        "ur": "یہ اسکول",
+        "ar_plain": "هذه المدرسة",
+        "translit": "hādhihi l-madrasatu"
       },
       "options": [
         {
-          "ar": "كَبِيرَةٌ",
-          "ar_plain": "كبيرة",
-          "translit": "—",
-          "en": "كَبِيرَةٌ",
-          "ur": "كَبِيرَةٌ"
+          "ar": "هَٰذِهِ مَدْرَسَةٌ",
+          "en": "هَٰذِهِ مَدْرَسَةٌ",
+          "ur": "هَٰذِهِ مَدْرَسَةٌ"
         },
         {
-          "ar": "كَبِيرٌ",
-          "ar_plain": "كبير",
-          "translit": "—",
-          "en": "كَبِيرٌ",
-          "ur": "كَبِيرٌ"
+          "ar": "هَٰذَا الْمَدْرَسَةُ",
+          "en": "هَٰذَا الْمَدْرَسَةُ",
+          "ur": "هَٰذَا الْمَدْرَسَةُ"
         },
         {
-          "ar": "جَدِيدَةٌ",
-          "ar_plain": "جديدة",
-          "translit": "—",
-          "en": "جَدِيدَةٌ",
-          "ur": "جَدِيدَةٌ"
+          "ar": "هَٰذِهِ الْمَدْرَسَةُ",
+          "en": "هَٰذِهِ الْمَدْرَسَةُ",
+          "ur": "هَٰذِهِ الْمَدْرَسَةُ"
         },
         {
-          "ar": "جَدِيدٌ",
-          "ar_plain": "جديد",
-          "translit": "—",
-          "en": "جَدِيدٌ",
-          "ur": "جَدِيدٌ"
+          "ar": "تِلْكَ الْمَدْرَسَةُ",
+          "en": "تِلْكَ الْمَدْرَسَةُ",
+          "ur": "تِلْكَ الْمَدْرَسَةُ"
         }
       ],
-      "correct_answer": {
-        "ar": "كَبِيرَةٌ",
-        "ar_plain": "كبيرة",
-        "translit": "—",
-        "en": "كَبِيرَةٌ",
-        "ur": "كَبِيرَةٌ"
-      },
-      "explanation_on_wrong": {
-        "en": "The noun شَجَرَةٌ is feminine, so the adjective must be كَبِيرَةٌ, not كَبِيرٌ.",
-        "ur": "شَجَرَةٌ مؤنث ہے، اس لیے صفت كَبِيرَةٌ ہو گی، كَبِيرٌ نہیں۔"
-      }
+      "correct_index": 2
     },
     {
-      "id": "ch05-l01-ex06",
-      "type": "BUILD_SENTENCE",
+      "id": "ch05-l01-ex05",
       "xp_value": 1,
+      "type": "BUILD_SENTENCE",
       "target_translation": {
-        "en": "Build: 'This is Allah's she-camel.'",
-        "ur": "جملہ بنائیں: 'یہ اللہ کی اونٹنی ہے۔'"
+        "en": "This is Allah’s she-camel.",
+        "ur": "یہ اللہ کی اونٹنی ہے۔"
       },
       "tiles": [
         {
-          "ar": "هَٰذِهِ",
-          "ar_plain": "هذه",
-          "translit": "—",
-          "en": "هَٰذِهِ",
-          "ur": "هَٰذِهِ"
-        },
-        {
-          "ar": "نَاقَةُ",
+          "ar": "نَاقَةٌ",
+          "en": "a she-camel",
+          "ur": "ایک اونٹنی",
           "ar_plain": "ناقة",
-          "translit": "—",
-          "en": "نَاقَةُ",
-          "ur": "نَاقَةُ"
+          "translit": "nāqatun"
         },
         {
           "ar": "اللَّهِ",
+          "en": "Allah",
+          "ur": "اللہ",
           "ar_plain": "الله",
-          "translit": "—",
-          "en": "اللَّهِ",
-          "ur": "اللَّهِ"
-        },
-        {
-          "ar": "نَاقَةٌ",
-          "ar_plain": "ناقة",
-          "translit": "—",
-          "en": "نَاقَةٌ",
-          "ur": "نَاقَةٌ"
+          "translit": "allāhi"
         },
         {
           "ar": "هَٰذَا",
+          "en": "this (masculine)",
+          "ur": "یہ (مذکر)",
           "ar_plain": "هذا",
-          "translit": "—",
-          "en": "هَٰذَا",
-          "ur": "هَٰذَا"
+          "translit": "hādhā"
+        },
+        {
+          "ar": "نَاقَةُ",
+          "en": "the she-camel of",
+          "ur": "اونٹنی (اضافت)",
+          "ar_plain": "ناقة",
+          "translit": "nāqatu"
+        },
+        {
+          "ar": "هَٰذِهِ",
+          "en": "this (feminine)",
+          "ur": "یہ (مؤنث)",
+          "ar_plain": "هذه",
+          "translit": "hādhihi"
         }
       ],
       "correct_order": [
-        0,
-        1,
-        2
-      ],
-      "explanation_on_wrong": {
-        "en": "Order: هَٰذِهِ + نَاقَةُ اللَّهِ. In the Idafa the first noun has no tanween (نَاقَةُ), and اللَّهِ tells whose it is.",
-        "ur": "هَٰذِهِ + نَاقَةُ اللَّهِ۔ اضافت میں پہلے اسم پر تنوین نہیں ہوتی (نَاقَةُ)، اور اللَّهِ بتاتا ہے کہ کس کی ہے۔"
-      }
+        4,
+        3,
+        1
+      ]
     },
     {
-      "id": "ch05-l01-ex07",
-      "type": "TRUE_FALSE",
+      "id": "ch05-l01-ex06",
       "xp_value": 1,
+      "type": "TRUE_FALSE",
       "statement": {
-        "en": "In the phrase هَٰذِهِ نَاقَةُ اللَّهِ, the word اللَّهِ identifies the owner.",
-        "ur": "هَٰذِهِ نَاقَةُ اللَّهِ میں اللَّهِ مالک کی نشاندہی کرتا ہے۔",
-        "ar_example": {
-          "ar": "هَٰذِهِ نَاقَةُ اللَّهِ",
-          "ar_plain": "هذه ناقة الله",
-          "translit": "hādhihi nāqatu llāh",
-          "en": "This is Allah's she-camel.",
-          "ur": "یہ اللہ کی اونٹنی ہے۔"
-        }
+        "en": "نَاقَةُ in نَاقَةُ اللَّهِ has no tanween, because the owner comes after it.",
+        "ur": "نَاقَةُ اللَّهِ میں نَاقَةُ پر تنوین نہیں، کیونکہ اس کے بعد مالک آتا ہے۔"
       },
-      "correct_answer": true,
-      "explanation_on_wrong": {
-        "en": "True — نَاقَةُ اللَّهِ is an Idafa: the she-camel of Allah. اللَّهِ is the owner.",
-        "ur": "درست — نَاقَةُ اللَّهِ اضافت ہے: اللہ کی اونٹنی۔ اللَّهِ مالک ہے۔"
-      }
+      "correct_answer": true
     }
   ],
   "reveal": {
+    "ayah": {
+      "ar": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
+      "en": "This is Allah’s she-camel, a sign for you.",
+      "ur": "یہ اللہ کی اونٹنی ہے، تمہارے لیے ایک نشانی۔",
+      "ayah": 64,
+      "label": "Hud 11:64",
+      "surah": 11,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/011064.mp3"
+    },
     "concept_name": {
-      "en": "الإشارة in the Quran",
       "ar": "أسماء الإشارة فِي الْقُرْآن",
+      "en": "الإشارة in the Quran",
       "ur": "قرآن میں اسمائے اشارہ"
     },
-    "ayah": {
-      "surah": 7,
-      "ayah": 73,
-      "label": "Al-A'raf 7:73",
-      "ar": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
-      "en": "This is the she-camel of Allah, as a sign for you.",
-      "ur": "یہ اللہ کی اونٹنی ہے، تمہارے لیے نشانی۔",
-      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/007073.mp3"
+    "noor_explanation": {
+      "en": "هَٰذِهِ points to the camel, and اللَّهِ tells you whose it is. You will learn لَكُمْ in lesson 8.",
+      "ur": "هَٰذِهِ اونٹنی کی طرف اشارہ کرتا ہے اور اللَّهِ بتاتا ہے کہ وہ کس کی ہے۔ لَكُمْ آپ سبق 8 میں سیکھیں گے۔"
     },
-    "highlighted_word_indices": [
-      0,
-      1,
-      2
-    ],
     "highlighted_words": [
       "هَٰذِهِ",
       "نَاقَةُ",
       "اللَّهِ"
     ],
-    "noor_explanation": {
-      "en": "هَٰذِهِ | نَاقَةُ | اللَّهِ — this | she-camel | of Allah. هَٰذِهِ points to the feminine noun نَاقَةُ, and اللَّهِ tells whose she-camel it is. One pointer, one feminine noun, one Idafa — and you can now read all three.",
-      "ur": "هَٰذِهِ | نَاقَةُ | اللَّهِ — یہ | اونٹنی | اللہ کی۔ هَٰذِهِ مؤنث اسم نَاقَةُ کی طرف اشارہ کرتا ہے، اور اللَّهِ بتاتا ہے کہ اونٹنی کس کی ہے۔ ایک اشارہ، ایک مؤنث اسم، ایک اضافت — اور اب آپ تینوں پڑھ سکتے ہیں۔"
-    }
+    "highlighted_word_indices": [
+      0,
+      1,
+      2
+    ]
   },
   "close": {
     "noor_message": {
-      "en": "You did not merely recall هَٰذِهِ; you used it with a noun, an adjective, and an Idafa phrase.",
-      "ur": "آپ نے هَٰذِهِ صرف یاد نہیں کیا؛ آپ نے اسے اسم، صفت اور اضافت کی ترکیب کے ساتھ استعمال کیا۔"
+      "en": "You can now point to something, describe it, and say whose it is.",
+      "ur": "اب آپ کسی چیز کی طرف اشارہ کر سکتے ہیں، اس کی صفت بتا سکتے ہیں، اور یہ بھی کہ وہ کس کی ہے۔"
     }
   }
 }

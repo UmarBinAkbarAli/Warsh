@@ -1,0 +1,465 @@
+{
+  "_meta": {
+    "_note": "Chapter 5, display lesson 13 (ch05-test).",
+    "xp_reward": 20,
+    "lesson_order": 13,
+    "chapter_order": 5,
+    "estimated_minutes": 10,
+    "titleUr": "باب 5 کا آخری امتحان"
+  },
+  "schema_version": "1.0",
+  "template": "REVIEW",
+  "hook": {
+    "ayah": {
+      "ar": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
+      "en": "This is Allah’s she-camel, a sign for you.",
+      "ur": "یہ اللہ کی اونٹنی ہے، تمہارے لیے ایک نشانی۔",
+      "ayah": 64,
+      "label": "Hud 11:64",
+      "surah": 11,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/011064.mp3"
+    },
+    "autoplay": true,
+    "noor_intro": {
+      "en": "Complete this test to finish Chapter 5.",
+      "ur": "باب 5 مکمل کرنے کے لیے یہ امتحان دیں۔"
+    }
+  },
+  "discover_cards": [],
+  "exercises": [],
+  "reveal": {
+    "ayah": {
+      "ar": "هَٰذِهِ نَاقَةُ اللَّهِ لَكُمْ آيَةً",
+      "en": "This is Allah’s she-camel, a sign for you.",
+      "ur": "یہ اللہ کی اونٹنی ہے، تمہارے لیے ایک نشانی۔",
+      "ayah": 64,
+      "label": "Hud 11:64",
+      "surah": 11,
+      "audio_url": "https://everyayah.com/data/Alafasy_128kbps/011064.mp3"
+    },
+    "concept_name": {
+      "ar": "أسماء الإشارة فِي الْقُرْآن",
+      "en": "الإشارة in the Quran",
+      "ur": "قرآن میں اسمائے اشارہ"
+    },
+    "noor_explanation": {
+      "en": "You can now read all five words: هَٰذِهِ (this), نَاقَةُ اللَّهِ (Allah’s she-camel), لَكُمْ (for you all) and آيَةً (a sign).",
+      "ur": "اب آپ پانچوں لفظ پڑھ سکتے ہیں: هَٰذِهِ (یہ)، نَاقَةُ اللَّهِ (اللہ کی اونٹنی)، لَكُمْ (تم سب کے لیے) اور آيَةً (نشانی)۔"
+    },
+    "highlighted_words": [
+      "هَٰذِهِ",
+      "نَاقَةُ",
+      "اللَّهِ",
+      "لَكُمْ",
+      "آيَةً"
+    ],
+    "highlighted_word_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "close": {
+    "noor_message": {
+      "en": "Chapter 5 is complete. You can point, say who owns something, and say who went where.",
+      "ur": "باب 5 مکمل ہوا۔ اب آپ اشارہ کر سکتے ہیں، مالک بتا سکتے ہیں، اور یہ بھی کہ کون کہاں گیا۔"
+    }
+  },
+  "assessment": {
+    "type": "CHAPTER_TEST",
+    "chapter_order": 5,
+    "pass_score_percent": 80,
+    "questions": [
+      {
+        "id": "ch05-test-q01",
+        "topic": {
+          "en": "Near feminine application",
+          "ur": "قریب مؤنث کا اطلاق"
+        },
+        "prompt": {
+          "en": "Complete: ___ شَجَرَةٌ كَبِيرَةٌ (This is a big tree)",
+          "ur": "مکمل کریں: ___ شَجَرَةٌ كَبِيرَةٌ (یہ ایک بڑا درخت ہے)"
+        },
+        "options": [
+          {
+            "en": "هَٰذَا",
+            "ur": "هَٰذَا",
+            "arabic": "هَٰذَا"
+          },
+          {
+            "en": "هَٰذِهِ",
+            "ur": "هَٰذِهِ",
+            "arabic": "هَٰذِهِ"
+          },
+          {
+            "en": "تِلْكَ",
+            "ur": "تِلْكَ",
+            "arabic": "تِلْكَ"
+          },
+          {
+            "en": "ذَٰلِكَ",
+            "ur": "ذَٰلِكَ",
+            "arabic": "ذَٰلِكَ"
+          }
+        ],
+        "correct_index": 1
+      },
+      {
+        "id": "ch05-test-q02",
+        "topic": {
+          "en": "Far feminine application",
+          "ur": "دور مؤنث کا اطلاق"
+        },
+        "prompt": {
+          "en": "What does تِلْكَ مَدْرَسَةٌ mean?",
+          "ur": "تِلْكَ مَدْرَسَةٌ کا کیا مطلب ہے؟"
+        },
+        "options": [
+          {
+            "en": "This is a school.",
+            "ur": "یہ ایک اسکول ہے۔"
+          },
+          {
+            "en": "That is a tree.",
+            "ur": "وہ ایک درخت ہے۔"
+          },
+          {
+            "en": "That is a school.",
+            "ur": "وہ ایک اسکول ہے۔"
+          },
+          {
+            "en": "This is a new school.",
+            "ur": "یہ ایک نیا اسکول ہے۔"
+          }
+        ],
+        "correct_index": 2
+      },
+      {
+        "id": "ch05-test-q03",
+        "topic": {
+          "en": "Third-person possession",
+          "ur": "غائب کی ملکیت"
+        },
+        "prompt": {
+          "en": "What does لَهُ بَيْتٌ جَدِيدٌ mean?",
+          "ur": "لَهُ بَيْتٌ جَدِيدٌ کا کیا مطلب ہے؟"
+        },
+        "options": [
+          {
+            "en": "He has a new house.",
+            "ur": "اس کا ایک نیا گھر ہے۔ (مرد کا)"
+          },
+          {
+            "en": "She has a new house.",
+            "ur": "اس کا ایک نیا گھر ہے۔ (عورت کا)"
+          },
+          {
+            "en": "He has a big house.",
+            "ur": "اس کا ایک بڑا گھر ہے۔ (مرد کا)"
+          },
+          {
+            "en": "This is a new house.",
+            "ur": "یہ ایک نیا گھر ہے۔"
+          }
+        ],
+        "correct_index": 0
+      },
+      {
+        "id": "ch05-test-q04",
+        "topic": {
+          "en": "Idafa recognition",
+          "ur": "اضافت کی پہچان"
+        },
+        "prompt": {
+          "en": "What does آيَاتُ اللَّهِ mean?",
+          "ur": "آيَاتُ اللَّهِ کا کیا مطلب ہے؟"
+        },
+        "options": [
+          {
+            "en": "This is a sign.",
+            "ur": "یہ ایک نشانی ہے۔"
+          },
+          {
+            "en": "Allah’s she-camel",
+            "ur": "اللہ کی اونٹنی"
+          },
+          {
+            "en": "the limits set by Allah",
+            "ur": "اللہ کی مقرر کی ہوئی حدیں"
+          },
+          {
+            "en": "the verses of Allah",
+            "ur": "اللہ کی آیات"
+          }
+        ],
+        "correct_index": 3
+      },
+      {
+        "id": "ch05-test-q05",
+        "topic": {
+          "en": "First-person possession",
+          "ur": "متکلم کی ملکیت"
+        },
+        "prompt": {
+          "en": "What does لِي قَلَمٌ mean?",
+          "ur": "لِي قَلَمٌ کا کیا مطلب ہے؟"
+        },
+        "options": [
+          {
+            "en": "You have a pen. (to a man)",
+            "ur": "تمہارا ایک قلم ہے۔ (مرد سے)"
+          },
+          {
+            "en": "I have a pen.",
+            "ur": "میرا ایک قلم ہے۔"
+          },
+          {
+            "en": "He has a pen.",
+            "ur": "اس کا ایک قلم ہے۔ (مرد کا)"
+          },
+          {
+            "en": "She has a pen.",
+            "ur": "اس کا ایک قلم ہے۔ (عورت کا)"
+          }
+        ],
+        "correct_index": 1
+      },
+      {
+        "id": "ch05-test-q06",
+        "topic": {
+          "en": "Second-person masculine possession",
+          "ur": "مذکر مخاطب کی ملکیت"
+        },
+        "prompt": {
+          "en": "Which Arabic means “You have a book (to a man)”?",
+          "ur": "”تمہاری ایک کتاب ہے (مرد سے)“ کے لیے درست عربی کون سی ہے؟"
+        },
+        "options": [
+          {
+            "en": "لَكِ كِتَابٌ",
+            "ur": "لَكِ كِتَابٌ",
+            "arabic": "لَكِ كِتَابٌ"
+          },
+          {
+            "en": "لِي كِتَابٌ",
+            "ur": "لِي كِتَابٌ",
+            "arabic": "لِي كِتَابٌ"
+          },
+          {
+            "en": "لَهُ كِتَابٌ",
+            "ur": "لَهُ كِتَابٌ",
+            "arabic": "لَهُ كِتَابٌ"
+          },
+          {
+            "en": "لَكَ كِتَابٌ",
+            "ur": "لَكَ كِتَابٌ",
+            "arabic": "لَكَ كِتَابٌ"
+          }
+        ],
+        "correct_index": 3
+      },
+      {
+        "id": "ch05-test-q07",
+        "topic": {
+          "en": "Second-person feminine possession",
+          "ur": "مؤنث مخاطب کی ملکیت"
+        },
+        "prompt": {
+          "en": "Which Arabic means “You have a book (to a woman)”?",
+          "ur": "”تمہاری ایک کتاب ہے (عورت سے)“ کے لیے درست عربی کون سی ہے؟"
+        },
+        "options": [
+          {
+            "en": "لَكِ كِتَابٌ",
+            "ur": "لَكِ كِتَابٌ",
+            "arabic": "لَكِ كِتَابٌ"
+          },
+          {
+            "en": "لَكَ كِتَابٌ",
+            "ur": "لَكَ كِتَابٌ",
+            "arabic": "لَكَ كِتَابٌ"
+          },
+          {
+            "en": "لَهَا كِتَابٌ",
+            "ur": "لَهَا كِتَابٌ",
+            "arabic": "لَهَا كِتَابٌ"
+          },
+          {
+            "en": "لَكُمْ كِتَابٌ",
+            "ur": "لَكُمْ كِتَابٌ",
+            "arabic": "لَكُمْ كِتَابٌ"
+          }
+        ],
+        "correct_index": 0
+      },
+      {
+        "id": "ch05-test-q08",
+        "topic": {
+          "en": "Third-person possession",
+          "ur": "غائب کی ملکیت"
+        },
+        "prompt": {
+          "en": "Which Arabic means “She has a key”?",
+          "ur": "”اس کی ایک چابی ہے (عورت کی)“ کے لیے درست عربی کون سی ہے؟"
+        },
+        "options": [
+          {
+            "en": "لَهُ مِفْتَاحٌ",
+            "ur": "لَهُ مِفْتَاحٌ",
+            "arabic": "لَهُ مِفْتَاحٌ"
+          },
+          {
+            "en": "لَكِ مِفْتَاحٌ",
+            "ur": "لَكِ مِفْتَاحٌ",
+            "arabic": "لَكِ مِفْتَاحٌ"
+          },
+          {
+            "en": "لَهَا مِفْتَاحٌ",
+            "ur": "لَهَا مِفْتَاحٌ",
+            "arabic": "لَهَا مِفْتَاحٌ"
+          },
+          {
+            "en": "لِي مِفْتَاحٌ",
+            "ur": "لِي مِفْتَاحٌ",
+            "arabic": "لِي مِفْتَاحٌ"
+          }
+        ],
+        "correct_index": 2
+      },
+      {
+        "id": "ch05-test-q09",
+        "topic": {
+          "en": "Plural addressee",
+          "ur": "جمع مخاطب"
+        },
+        "prompt": {
+          "en": "Complete: ___ آيَةٌ (There is a sign for you all)",
+          "ur": "مکمل کریں: ___ آيَةٌ (تم سب کے لیے ایک نشانی ہے)"
+        },
+        "options": [
+          {
+            "en": "لَكَ",
+            "ur": "لَكَ",
+            "arabic": "لَكَ"
+          },
+          {
+            "en": "لَكُمْ",
+            "ur": "لَكُمْ",
+            "arabic": "لَكُمْ"
+          },
+          {
+            "en": "لَكِ",
+            "ur": "لَكِ",
+            "arabic": "لَكِ"
+          },
+          {
+            "en": "لَهَا",
+            "ur": "لَهَا",
+            "arabic": "لَهَا"
+          }
+        ],
+        "correct_index": 1
+      },
+      {
+        "id": "ch05-test-q10",
+        "topic": {
+          "en": "Verb meaning and parse",
+          "ur": "فعل کا معنی اور تجزیہ"
+        },
+        "prompt": {
+          "en": "In ذَهَبَ الطَّالِبُ, what is الطَّالِبُ?",
+          "ur": "ذَهَبَ الطَّالِبُ میں الطَّالِبُ کیا ہے؟"
+        },
+        "options": [
+          {
+            "en": "the action",
+            "ur": "کام (فعل)"
+          },
+          {
+            "en": "the description",
+            "ur": "صفت"
+          },
+          {
+            "en": "the place",
+            "ur": "جگہ"
+          },
+          {
+            "en": "the doer",
+            "ur": "کام کرنے والا (فاعل)"
+          }
+        ],
+        "correct_index": 3
+      },
+      {
+        "id": "ch05-test-q11",
+        "topic": {
+          "en": "Destination word",
+          "ur": "منزل کا لفظ"
+        },
+        "prompt": {
+          "en": "Complete: ذَهَبَ الْوَلَدُ ___ الْبَيْتِ (The boy went to the house)",
+          "ur": "مکمل کریں: ذَهَبَ الْوَلَدُ ___ الْبَيْتِ (لڑکا گھر گیا)"
+        },
+        "options": [
+          {
+            "en": "إِلَى",
+            "ur": "إِلَى",
+            "arabic": "إِلَى"
+          },
+          {
+            "en": "فِي",
+            "ur": "فِي",
+            "arabic": "فِي"
+          },
+          {
+            "en": "مِنَ",
+            "ur": "مِنَ",
+            "arabic": "مِنَ"
+          },
+          {
+            "en": "عَلَى",
+            "ur": "عَلَى",
+            "arabic": "عَلَى"
+          }
+        ],
+        "correct_index": 0
+      },
+      {
+        "id": "ch05-test-q12",
+        "topic": {
+          "en": "Cumulative production",
+          "ur": "جامع تشکیل"
+        },
+        "prompt": {
+          "en": "Which Arabic means “The man went to the mosque”?",
+          "ur": "”آدمی مسجد گیا“ کے لیے درست عربی کون سی ہے؟"
+        },
+        "options": [
+          {
+            "en": "ذَهَبَ الطَّالِبُ إِلَى الْمَسْجِدِ",
+            "ur": "ذَهَبَ الطَّالِبُ إِلَى الْمَسْجِدِ",
+            "arabic": "ذَهَبَ الطَّالِبُ إِلَى الْمَسْجِدِ"
+          },
+          {
+            "en": "ذَهَبَ الرَّجُلُ إِلَى الْمَدْرَسَةِ",
+            "ur": "ذَهَبَ الرَّجُلُ إِلَى الْمَدْرَسَةِ",
+            "arabic": "ذَهَبَ الرَّجُلُ إِلَى الْمَدْرَسَةِ"
+          },
+          {
+            "en": "ذَهَبَ الرَّجُلُ إِلَى الْمَسْجِدِ",
+            "ur": "ذَهَبَ الرَّجُلُ إِلَى الْمَسْجِدِ",
+            "arabic": "ذَهَبَ الرَّجُلُ إِلَى الْمَسْجِدِ"
+          },
+          {
+            "en": "الرَّجُلُ فِي الْمَسْجِدِ",
+            "ur": "الرَّجُلُ فِي الْمَسْجِدِ",
+            "arabic": "الرَّجُلُ فِي الْمَسْجِدِ"
+          }
+        ],
+        "correct_index": 2
+      }
+    ]
+  }
+}
